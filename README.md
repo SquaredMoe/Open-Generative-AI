@@ -8,8 +8,8 @@
 **Community:** Join [Discord](https://discord.com/invite/zpnuBRXhKg) for discussions and support
 
 
-<p align="center"><a href="https://youtu.be/pAdF_02qUPE"><img src="https://i.ytimg.com/vi/pAdF_02qUPE/maxresdefault.jpg" width="720"></a></p>
-<p align="center"><a href="https://youtu.be/pAdF_02qUPE"><b>▶ Watch: Seedance 3.0 API Free Guide: Seedance 3 Unlimited, How to access it </b></a></p>
+<p align="center"><a href="https://youtu.be/4dCT-V5xs4M"><img src="https://i.ytimg.com/vi/4dCT-V5xs4M/maxresdefault.jpg" width="720"></a></p>
+<p align="center"><a href="https://youtu.be/4dCT-V5xs4M"><b>▶ Watch: HappyWan API Free Guide: Happy-Wan Unlimited, How to Access It </b></a></p>
 
 <p align="center">
   <a href="https://github.com/Anil-matcha/awesome-generative-ai-apps">
@@ -266,6 +266,7 @@ Then switch **Video Studio** to **⚡ Local** and pick a model. Models your Wan2
 ### Hardware Notes
 
 - **sd.cpp** runs on CPU (all platforms) and **Metal GPU** on Apple Silicon (M1/M2/M3/M4); CUDA/Vulkan/ROCm on Linux/Windows.
+- On Windows, if the sd.cpp engine cannot start, select **Repair Engine** in **Settings → Local Models** to run the installer again.
 - Metal GPU acceleration is built into the macOS desktop binary — significantly faster than CPU-only.
 - Recommended for sd.cpp Z-Image: 16 GB RAM (7.4 GB weights + 2.4 GB compute buffer). On a base 8 GB M-series Mac, **Z-Image is known to hang the system** — stick to SD 1.5 there.
 - For SD 1.5 on M2: expect ~1–2 s/step with the Metal dylib active. If you see ~10 s/step instead, the binary may have fallen back to CPU — see verification below.
