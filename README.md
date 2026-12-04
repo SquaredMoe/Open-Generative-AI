@@ -8,8 +8,8 @@
 **Community:** Join [Discord](https://discord.com/invite/zpnuBRXhKg) for discussions and support
 
 
-<p align="center"><a href="https://youtu.be/4dCT-V5xs4M"><img src="https://i.ytimg.com/vi/4dCT-V5xs4M/maxresdefault.jpg" width="720"></a></p>
-<p align="center"><a href="https://youtu.be/4dCT-V5xs4M"><b>▶ Watch: HappyWan API Free Guide: Happy-Wan Unlimited, How to Access It </b></a></p>
+<p align="center"><a href="https://youtu.be/lHqOBts0HEo"><img src="https://i.ytimg.com/vi/lHqOBts0HEo/maxresdefault.jpg" width="720"></a></p>
+<p align="center"><a href="https://youtu.be/lHqOBts0HEo"><b>▶ Watch: Seedance 3.0 Uncensored (Spicy) API : No restrictions, Real Faces </b></a></p>
 
 <p align="center">
   <a href="https://github.com/Anil-matcha/awesome-generative-ai-apps">
@@ -53,6 +53,7 @@ Consumer AI image/video platforms almost all run on paid monthly subscriptions �
 - [OpenAI API examples](https://github.com/Anil-matcha/OpenAI-API) — GPT Image, Sora, and GPT endpoints through Muapi.
 - [Google Gemini Media API examples](https://github.com/Anil-matcha/Google-Gemini-Media-API) — Nano Banana, Imagen, Veo, Gemini Omni, and speech endpoints.
 - [MiniMax Media API examples](https://github.com/Anil-matcha/MiniMax-Media-API) — Hailuo, H3 Max, speech, and music workflows.
+- [MiniMax H4 API watchlist](https://github.com/Anil-matcha/MiniMax-H4-API) — H4 is unannounced; the client runs on the live MiniMax H3 video endpoints today.
 - [Kling Video API examples](https://github.com/Anil-matcha/Kling-Video-API) — Kling text-to-video, image-to-video, and motion control.
 - [Qwen Image API examples](https://github.com/Anil-matcha/Qwen-Image-API) — Qwen image generation, editing, and LoRA workflows through Muapi.
 
