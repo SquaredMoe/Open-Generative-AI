@@ -263,7 +263,9 @@ export const t2iModels = [
       }
     },
     "provider": "google",
-    "provider_name": "Google"
+    "provider_name": "Google",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/google-nano-banana.avif",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/google-nano-banana.avif"
   },
   {
     "id": "flux-dev",
@@ -311,7 +313,9 @@ export const t2iModels = [
       }
     },
     "provider": "blackforest",
-    "provider_name": "Black Forest Labs"
+    "provider_name": "Black Forest Labs",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/flux-dev.avif",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/flux-dev.avif"
   },
 
   {
@@ -358,7 +362,9 @@ export const t2iModels = [
       }
     },
     "provider": "blackforest",
-    "provider_name": "Black Forest Labs"
+    "provider_name": "Black Forest Labs",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/flux-kontext-dev-t2i.avif",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/flux-kontext-dev-t2i.avif"
   },
   {
     "id": "hidream-i1-fast",
@@ -406,7 +412,9 @@ export const t2iModels = [
       }
     },
     "provider": "hidream",
-    "provider_name": "Hidream"
+    "provider_name": "Hidream",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/hidream-i1-fast.avif",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/hidream-i1-fast.avif"
   },
   {
     "id": "hidream-i1-dev",
@@ -454,7 +462,9 @@ export const t2iModels = [
       }
     },
     "provider": "hidream",
-    "provider_name": "Hidream"
+    "provider_name": "Hidream",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/hidream-i1-dev.avif",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/hidream-i1-dev.avif"
   },
   {
     "id": "hidream-i1-full",
@@ -502,7 +512,9 @@ export const t2iModels = [
       }
     },
     "provider": "hidream",
-    "provider_name": "Hidream"
+    "provider_name": "Hidream",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/hidream-i1-full.avif",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/hidream-i1-full.avif"
   },
   {
     "id": "ai-anime-generator",
@@ -541,7 +553,9 @@ export const t2iModels = [
       }
     },
     "provider": "muapi",
-    "provider_name": "Muapi"
+    "provider_name": "Muapi",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/ai-anime-generator.avif",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/ai-anime-generator.avif"
   },
   {
     "id": "wan2.1-text-to-image",
@@ -578,7 +592,9 @@ export const t2iModels = [
       }
     },
     "provider": "alibaba",
-    "provider_name": "Alibaba"
+    "provider_name": "Alibaba",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/wan2.1-text-to-image.avif",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/wan2.1-text-to-image.avif"
   },
   {
     "id": "flux-kontext-pro-t2i",
@@ -611,7 +627,9 @@ export const t2iModels = [
       }
     },
     "provider": "blackforest",
-    "provider_name": "Black Forest Labs"
+    "provider_name": "Black Forest Labs",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/flux-kontext-pro-t2i.avif",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/flux-kontext-pro-t2i.avif"
   },
   {
     "id": "flux-kontext-max-t2i",
@@ -644,7 +662,9 @@ export const t2iModels = [
       }
     },
     "provider": "blackforest",
-    "provider_name": "Black Forest Labs"
+    "provider_name": "Black Forest Labs",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/flux-kontext-max-t2i.avif",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/flux-kontext-max-t2i.avif"
   },
   {
     "id": "gpt4o-text-to-image",
@@ -685,7 +705,9 @@ export const t2iModels = [
       }
     },
     "provider": "openai",
-    "provider_name": "OpenAI"
+    "provider_name": "OpenAI",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/gpt4o-text-to-image.avif",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/gpt4o-text-to-image.avif"
   },
 
   {
@@ -734,7 +756,9 @@ export const t2iModels = [
       }
     },
     "provider": "blackforest",
-    "provider_name": "Black Forest Labs"
+    "provider_name": "Black Forest Labs",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/flux-schnell.avif",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/flux-schnell.avif"
   },
   {
     "id": "bytedance-seedream-v3",
@@ -766,7 +790,9 @@ export const t2iModels = [
       }
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/bytedance-seedream.avif",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/bytedance-seedream.avif"
   },
   {
     "id": "qwen-image",
@@ -811,7 +837,9 @@ export const t2iModels = [
       }
     },
     "provider": "alibaba",
-    "provider_name": "Alibaba"
+    "provider_name": "Alibaba",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/qwen-image.avif",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/qwen-image.avif"
   },
   {
     "id": "flux-pulid",
@@ -852,7 +880,9 @@ export const t2iModels = [
       }
     },
     "provider": "blackforest",
-    "provider_name": "Black Forest Labs"
+    "provider_name": "Black Forest Labs",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/data/flux-pulid.avif",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/data/flux-pulid.avif"
   },
   {
     "id": "ideogram-v3-t2i",
@@ -919,7 +949,9 @@ export const t2iModels = [
       }
     },
     "provider": "ideogram",
-    "provider_name": "Ideogram"
+    "provider_name": "Ideogram",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/ideogram-v3.avif",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/ideogram-v3.avif"
   },
   {
     "id": "google-imagen4",
@@ -961,7 +993,9 @@ export const t2iModels = [
       }
     },
     "provider": "google",
-    "provider_name": "Google"
+    "provider_name": "Google",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/imagen4.png",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/imagen4.avif"
   },
   {
     "id": "google-imagen4-fast",
@@ -1003,7 +1037,9 @@ export const t2iModels = [
       }
     },
     "provider": "google",
-    "provider_name": "Google"
+    "provider_name": "Google",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/imagen4-fast.jpg",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/imagen4-fast.avif"
   },
   {
     "id": "google-imagen4-ultra",
@@ -1034,7 +1070,9 @@ export const t2iModels = [
       }
     },
     "provider": "google",
-    "provider_name": "Google"
+    "provider_name": "Google",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/imagen4-ultra.jpg",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/imagen4-ultra.avif"
   },
   {
     "id": "sdxl-image",
@@ -1071,7 +1109,9 @@ export const t2iModels = [
       }
     },
     "provider": "stability",
-    "provider_name": "Stability AI"
+    "provider_name": "Stability AI",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/sdxl-image.avif",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/sdxl-image.avif"
   },
   {
     "id": "bytedance-seedream-v4",
@@ -1127,7 +1167,9 @@ export const t2iModels = [
       }
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/seedream-v4-image.avif",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/seedream-v4-image.avif"
   },
   {
     "id": "hunyuan-image-2.1",
@@ -1164,7 +1206,9 @@ export const t2iModels = [
       }
     },
     "provider": "hunyuan",
-    "provider_name": "Hunyuan"
+    "provider_name": "Hunyuan",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/hunyuan-image.avif",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/hunyuan-image.avif"
   },
   {
     "id": "chroma-image",
@@ -1201,7 +1245,9 @@ export const t2iModels = [
       }
     },
     "provider": "stability",
-    "provider_name": "Stability AI"
+    "provider_name": "Stability AI",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/chroma-image.avif",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/chroma-image.avif"
   },
   {
     "id": "flux-redux",
@@ -1256,7 +1302,9 @@ export const t2iModels = [
       }
     },
     "provider": "blackforest",
-    "provider_name": "Black Forest Labs"
+    "provider_name": "Black Forest Labs",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/flux-redux-output.avif",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/flux-redux-output.avif"
   },
   {
     "id": "flux-krea-dev",
@@ -1301,7 +1349,9 @@ export const t2iModels = [
       }
     },
     "provider": "blackforest",
-    "provider_name": "Black Forest Labs"
+    "provider_name": "Black Forest Labs",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/flux-krea-dev.avif",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/flux-krea-dev.avif"
   },
   {
     "id": "perfect-pony-xl",
@@ -1338,7 +1388,9 @@ export const t2iModels = [
       }
     },
     "provider": "stability",
-    "provider_name": "Stability AI"
+    "provider_name": "Stability AI",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/perfect-pony-xl.avif",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/perfect-pony-xl.avif"
   },
   {
     "id": "neta-lumina",
@@ -1375,7 +1427,9 @@ export const t2iModels = [
       }
     },
     "provider": "stability",
-    "provider_name": "Stability AI"
+    "provider_name": "Stability AI",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/neta-lumina.avif",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/neta-lumina.avif"
   },
   {
     "id": "wan2.5-text-to-image",
@@ -1412,7 +1466,9 @@ export const t2iModels = [
       }
     },
     "provider": "alibaba",
-    "provider_name": "Alibaba"
+    "provider_name": "Alibaba",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/wan2.5-text-to-image.png",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/wan2.5-text-to-image.avif"
   },
   {
     "id": "hunyuan-image-3.0",
@@ -1449,7 +1505,9 @@ export const t2iModels = [
       }
     },
     "provider": "hunyuan",
-    "provider_name": "Hunyuan"
+    "provider_name": "Hunyuan",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/hunyuan-image-3.jpg",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/hunyuan-image-3.avif"
   },
   {
     "id": "leonardoai-phoenix-1.0",
@@ -1484,7 +1542,9 @@ export const t2iModels = [
       }
     },
     "provider": "leonardoai",
-    "provider_name": "Leonardo AI"
+    "provider_name": "Leonardo AI",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/leonardoai-phoenix.png",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/leonardoai-phoenix.avif"
   },
   {
     "id": "leonardoai-lucid-origin",
@@ -1519,7 +1579,9 @@ export const t2iModels = [
       }
     },
     "provider": "leonardoai",
-    "provider_name": "Leonardo AI"
+    "provider_name": "Leonardo AI",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/leonardoai-lucid-origin.png",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/leonardoai-lucid-origin.avif"
   },
   {
     "id": "reve-text-to-image",
@@ -1552,7 +1614,9 @@ export const t2iModels = [
       }
     },
     "provider": "reve",
-    "provider_name": "Reve"
+    "provider_name": "Reve",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/reve-text-to-image.avif",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/reve-text-to-image.avif"
   },
   {
     "id": "grok-imagine-text-to-image",
@@ -1583,7 +1647,9 @@ export const t2iModels = [
       }
     },
     "provider": "grok",
-    "provider_name": "xAI"
+    "provider_name": "xAI",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/grok-imagine1.png",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/grok-imagine1.avif"
   },
   {
     "id": "nano-banana-pro",
@@ -1632,7 +1698,9 @@ export const t2iModels = [
       }
     },
     "provider": "google",
-    "provider_name": "Google"
+    "provider_name": "Google",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/nano-banana-2.jpg",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/nano-banana-2.avif"
   },
   {
     "id": "kling-o1-text-to-image",
@@ -1687,7 +1755,9 @@ export const t2iModels = [
       }
     },
     "provider": "kling",
-    "provider_name": "Kling AI"
+    "provider_name": "Kling AI",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/kling-o1-text-to-image.png",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/kling-o1-text-to-image.avif"
   },
   {
     "id": "z-image-turbo",
@@ -1724,7 +1794,9 @@ export const t2iModels = [
       }
     },
     "provider": "alibaba",
-    "provider_name": "Alibaba"
+    "provider_name": "Alibaba",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/z-image-turbo.jpeg",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/z-image-turbo.avif"
   },
   {
     "id": "flux-2-dev",
@@ -1761,7 +1833,9 @@ export const t2iModels = [
       }
     },
     "provider": "blackforest",
-    "provider_name": "Black Forest Labs"
+    "provider_name": "Black Forest Labs",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/flux-2-dev.jpeg",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/flux-2-dev.avif"
   },
   {
     "id": "flux-2-flex",
@@ -1805,7 +1879,9 @@ export const t2iModels = [
       }
     },
     "provider": "blackforest",
-    "provider_name": "Black Forest Labs"
+    "provider_name": "Black Forest Labs",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/flux-2-flex.png",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/flux-2-flex.avif"
   },
   {
     "id": "flux-2-pro",
@@ -1849,7 +1925,9 @@ export const t2iModels = [
       }
     },
     "provider": "blackforest",
-    "provider_name": "Black Forest Labs"
+    "provider_name": "Black Forest Labs",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/flux-2-pro.jpg",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/flux-2-pro.avif"
   },
   {
     "id": "vidu-q2-text-to-image",
@@ -1895,7 +1973,9 @@ export const t2iModels = [
       }
     },
     "provider": "vidu",
-    "provider_name": "Vidu"
+    "provider_name": "Vidu",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/vidu-q2-text-to-image.png",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/vidu-q2-text-to-image.avif"
   },
   {
     "id": "bytedance-seedream-v4.5",
@@ -1940,7 +2020,9 @@ export const t2iModels = [
       }
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/seedream-v4.5.jpeg",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/seedream-v4.5.avif"
   },
   {
     "id": "gpt-image-1.5",
@@ -1981,7 +2063,9 @@ export const t2iModels = [
       }
     },
     "provider": "openai",
-    "provider_name": "OpenAI"
+    "provider_name": "OpenAI",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/gpt-image-1.5.png",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/gpt-image-1.5.avif"
   },
   {
     "id": "gpt-image-2",
@@ -2027,7 +2111,9 @@ export const t2iModels = [
       }
     },
     "provider": "openai",
-    "provider_name": "OpenAI"
+    "provider_name": "OpenAI",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/gpt-image-2-text-to-image.jpg",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/gpt-image-2-text-to-image.avif"
   },
   {
     "id": "wan2.6-text-to-image",
@@ -2064,7 +2150,9 @@ export const t2iModels = [
       }
     },
     "provider": "alibaba",
-    "provider_name": "Alibaba"
+    "provider_name": "Alibaba",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/wan2.6-text-to-image.png",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/wan2.6-text-to-image.avif"
   },
   {
     "id": "qwen-text-to-image-2512",
@@ -2101,7 +2189,9 @@ export const t2iModels = [
       }
     },
     "provider": "alibaba",
-    "provider_name": "Alibaba"
+    "provider_name": "Alibaba",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/qwen-text-to-image-2512.jpg",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/qwen-text-to-image-2512.avif"
   },
   {
     "id": "flux-2-klein-4b",
@@ -2134,7 +2224,9 @@ export const t2iModels = [
       }
     },
     "provider": "blackforest",
-    "provider_name": "Black Forest Labs"
+    "provider_name": "Black Forest Labs",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/flux-2-klein-4b.jpeg",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/flux-2-klein-4b.avif"
   },
   {
     "id": "flux-2-klein-9b",
@@ -2167,7 +2259,9 @@ export const t2iModels = [
       }
     },
     "provider": "blackforest",
-    "provider_name": "Black Forest Labs"
+    "provider_name": "Black Forest Labs",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/flux-2-klein-9b.jpeg",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/flux-2-klein-9b.avif"
   },
   {
     "id": "flux-3-klein-text-to-image",
@@ -2228,7 +2322,9 @@ export const t2iModels = [
       }
     },
     "provider": "blackforest",
-    "provider_name": "Black Forest Labs"
+    "provider_name": "Black Forest Labs",
+    "example_url": "https://cdn.muapi.ai/assets/7046a561-8a1f-441b-a8d6-167850657352.avif",
+    "image_url": "https://cdn.muapi.ai/assets/7046a561-8a1f-441b-a8d6-167850657352.avif"
   },
   {
     "id": "z-image-base",
@@ -2281,7 +2377,9 @@ export const t2iModels = [
       }
     },
     "provider": "alibaba",
-    "provider_name": "Alibaba"
+    "provider_name": "Alibaba",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/z-image-base.jpeg",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/z-image-base.avif"
   },
   {
     "id": "nano-banana-2",
@@ -2354,7 +2452,9 @@ export const t2iModels = [
       }
     },
     "provider": "google",
-    "provider_name": "Google"
+    "provider_name": "Google",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/nano-banana-2.0.avif",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/nano-banana-2.0.avif"
   },
   {
     "id": "nano-banana-2-1",
@@ -2420,7 +2520,9 @@ export const t2iModels = [
       }
     },
     "provider": "google",
-    "provider_name": "Google"
+    "provider_name": "Google",
+    "example_url": "https://cdn.muapi.ai/assets/1f54b397-b736-4d91-b4de-b4bc27cd67bd.avif",
+    "image_url": "https://cdn.muapi.ai/assets/1f54b397-b736-4d91-b4de-b4bc27cd67bd.avif"
   },
   {
     "id": "seedream-5.0",
@@ -2514,7 +2616,9 @@ export const t2iModels = [
       }
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/seedream-5.0.jpg",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/seedream-5.0.avif"
   },
   {
     "id": "z-image-p",
@@ -2586,7 +2690,9 @@ export const t2iModels = [
       }
     },
     "provider": "alibaba",
-    "provider_name": "Alibaba"
+    "provider_name": "Alibaba",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/z-image-p.jpg",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/z-image-p.avif"
   },
   {
     "id": "qwen-image-2.0",
@@ -2620,7 +2726,9 @@ export const t2iModels = [
       }
     },
     "provider": "alibaba",
-    "provider_name": "Alibaba"
+    "provider_name": "Alibaba",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/qwen-image-2.0.jpg",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/qwen-image-2.0.avif"
   },
   {
     "id": "qwen-image-2.0-pro",
@@ -2654,7 +2762,9 @@ export const t2iModels = [
       }
     },
     "provider": "alibaba",
-    "provider_name": "Alibaba"
+    "provider_name": "Alibaba",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/qwen-image-2.0-pro.jpg",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/qwen-image-2.0-pro.avif"
   },
   {
     "id": "flux-2-klein-4b-turbo",
@@ -2688,7 +2798,9 @@ export const t2iModels = [
       }
     },
     "provider": "blackforest",
-    "provider_name": "Black Forest Labs"
+    "provider_name": "Black Forest Labs",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/flux-2-klein-4b.jpeg",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/flux-2-klein-4b.avif"
   },
   {
     "id": "flux-2-klein-9b-turbo",
@@ -2722,7 +2834,9 @@ export const t2iModels = [
       }
     },
     "provider": "blackforest",
-    "provider_name": "Black Forest Labs"
+    "provider_name": "Black Forest Labs",
+    "example_url": "https://cdn.muapi.ai/assets/98d33c59-c1c0-42fd-8f92-0fa292f3297e.avif",
+    "image_url": "https://cdn.muapi.ai/assets/98d33c59-c1c0-42fd-8f92-0fa292f3297e.avif"
   },
   {
     "id": "wan2.7-text-to-image",
@@ -2765,7 +2879,9 @@ export const t2iModels = [
       }
     },
     "provider": "alibaba",
-    "provider_name": "Alibaba"
+    "provider_name": "Alibaba",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/wan2.7-text-to-image.jpg",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/wan2.7-text-to-image.avif"
   },
   {
     "id": "wan2.7-text-to-image-pro",
@@ -2808,7 +2924,9 @@ export const t2iModels = [
       }
     },
     "provider": "alibaba",
-    "provider_name": "Alibaba"
+    "provider_name": "Alibaba",
+    "example_url": "https://cdn.muapi.ai/assets/e4e5ad7a-b22c-424a-b557-a3fb4adcfe45.avif",
+    "image_url": "https://cdn.muapi.ai/assets/e4e5ad7a-b22c-424a-b557-a3fb4adcfe45.avif"
   },
   {
     "id": "midjourney-v7",
@@ -2898,7 +3016,9 @@ export const t2iModels = [
       }
     },
     "provider": "midjourney",
-    "provider_name": "Midjourney"
+    "provider_name": "Midjourney",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/midjourney-v71.jpg",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/midjourney-v71.avif"
   },
   {
     "id": "midjourney-v8",
@@ -2988,7 +3108,9 @@ export const t2iModels = [
       }
     },
     "provider": "midjourney",
-    "provider_name": "Midjourney"
+    "provider_name": "Midjourney",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/midjourney-v81.jpg",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/midjourney-v81.avif"
   },
   {
     "id": "midjourney-niji",
@@ -3078,7 +3200,9 @@ export const t2iModels = [
       }
     },
     "provider": "midjourney",
-    "provider_name": "Midjourney"
+    "provider_name": "Midjourney",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/midjourney-niji1.jpg",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/midjourney-niji1.avif"
   },
   {
     "id": "grok-imagine-text-to-image-quality",
@@ -3110,7 +3234,9 @@ export const t2iModels = [
       }
     },
     "provider": "grok",
-    "provider_name": "xAI"
+    "provider_name": "xAI",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/grok-imagine1.png",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/grok-imagine1.avif"
   },
   {
     "id": "flux-2-klein-4b-text-to-image-lora",
@@ -3179,7 +3305,9 @@ export const t2iModels = [
       }
     },
     "provider": "blackforest",
-    "provider_name": "Black Forest Labs"
+    "provider_name": "Black Forest Labs",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/flux-2-klein-4b.jpeg",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/flux-2-klein-4b.avif"
   },
   {
     "id": "flux-2-klein-9b-text-to-image-lora",
@@ -3248,7 +3376,9 @@ export const t2iModels = [
       }
     },
     "provider": "blackforest",
-    "provider_name": "Black Forest Labs"
+    "provider_name": "Black Forest Labs",
+    "example_url": "https://cdn.muapi.ai/assets/85aab37e-c522-4b6b-b56b-affe5b058ab0.avif",
+    "image_url": "https://cdn.muapi.ai/assets/85aab37e-c522-4b6b-b56b-affe5b058ab0.avif"
   },
   {
     "id": "kling-o3-image",
@@ -3305,7 +3435,9 @@ export const t2iModels = [
       }
     },
     "provider": "kling",
-    "provider_name": "Kling AI"
+    "provider_name": "Kling AI",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/kling-o3-image.jpg",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/kling-o3-image.avif"
   },
   {
     "id": "nano-banana-2-lite",
@@ -3342,7 +3474,9 @@ export const t2iModels = [
       }
     },
     "provider": "google",
-    "provider_name": "Google"
+    "provider_name": "Google",
+    "example_url": "https://cdn.muapi.ai/assets/nano-banana-2-lite__1_.avif",
+    "image_url": "https://cdn.muapi.ai/assets/nano-banana-2-lite__1_.avif"
   },
   {
     "id": "bytedance-seedream-5.0-pro",
@@ -3387,7 +3521,9 @@ export const t2iModels = [
       }
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/2d089b7e-0bbd-43b1-87b0-1b25516d9c41.avif",
+    "image_url": "https://cdn.muapi.ai/assets/2d089b7e-0bbd-43b1-87b0-1b25516d9c41.avif"
   },
   {
     "id": "qwen3-text-to-image",
@@ -3434,7 +3570,9 @@ export const t2iModels = [
       }
     },
     "provider": "alibaba",
-    "provider_name": "Alibaba"
+    "provider_name": "Alibaba",
+    "example_url": "https://cdn.muapi.ai/assets/image_download_8.avif",
+    "image_url": "https://cdn.muapi.ai/assets/image_download_8.avif"
   },
   {
     "id": "qwen3-pro-text-to-image",
@@ -3481,7 +3619,9 @@ export const t2iModels = [
       }
     },
     "provider": "alibaba",
-    "provider_name": "Alibaba"
+    "provider_name": "Alibaba",
+    "example_url": "https://cdn.muapi.ai/assets/image_download_6.avif",
+    "image_url": "https://cdn.muapi.ai/assets/image_download_6.avif"
   },
   {
     "id": "z-image-base-text-to-image-lora",
@@ -3574,7 +3714,9 @@ export const t2iModels = [
       }
     },
     "provider": "alibaba",
-    "provider_name": "Alibaba"
+    "provider_name": "Alibaba",
+    "example_url": "https://cdn.muapi.ai/assets/image_download_3.avif",
+    "image_url": "https://cdn.muapi.ai/assets/image_download_3.avif"
   },
   {
     "id": "z-image-turbo-text-to-image-lora",
@@ -3735,7 +3877,9 @@ export const t2iModels = [
       }
     },
     "provider": "blackforest",
-    "provider_name": "Black Forest Labs"
+    "provider_name": "Black Forest Labs",
+    "example_url": "https://cdn.muapi.ai/assets/image_download_15.avif",
+    "image_url": "https://cdn.muapi.ai/assets/image_download_15.avif"
   },
   {
     "id": "krea-v2-turbo",
@@ -3818,7 +3962,9 @@ export const t2iModels = [
       }
     },
     "provider": "krea",
-    "provider_name": "Krea"
+    "provider_name": "Krea",
+    "example_url": "https://cdn.muapi.ai/assets/40ce4220-2f17-4a83-8bae-67ba11e67991.avif",
+    "image_url": "https://cdn.muapi.ai/assets/40ce4220-2f17-4a83-8bae-67ba11e67991.avif"
   },
   {
     "id": "krea-v2-turbo-lora",
@@ -3929,7 +4075,9 @@ export const t2iModels = [
       }
     },
     "provider": "krea",
-    "provider_name": "Krea"
+    "provider_name": "Krea",
+    "example_url": "https://cdn.muapi.ai/assets/18364e07-1fc6-4378-a011-3df360c91c91.avif",
+    "image_url": "https://cdn.muapi.ai/assets/18364e07-1fc6-4378-a011-3df360c91c91.avif"
   },
   {
     "id": "muse-image-text-to-image",
@@ -3974,7 +4122,9 @@ export const t2iModels = [
       }
     },
     "provider": "meta",
-    "provider_name": "Meta"
+    "provider_name": "Meta",
+    "example_url": "https://cdn.muapi.ai/assets/2481d01b-df12-4e7e-ac0b-32acb29c32b3.avif",
+    "image_url": "https://cdn.muapi.ai/assets/2481d01b-df12-4e7e-ac0b-32acb29c32b3.avif"
   },
   {
     "id": "qwen-image-text-to-image-lora",
@@ -4152,7 +4302,9 @@ export const t2iModels = [
       }
     },
     "provider": "alibaba",
-    "provider_name": "Alibaba"
+    "provider_name": "Alibaba",
+    "example_url": "https://cdn.muapi.ai/assets/41f27d89-692c-4568-a5ac-7a4655ff46be.avif",
+    "image_url": "https://cdn.muapi.ai/assets/41f27d89-692c-4568-a5ac-7a4655ff46be.avif"
   },
 
   {
@@ -4295,9 +4447,7 @@ export const t2iModels = [
     },
     "provider": "openai",
     "provider_name": "OpenAI",
-    "description": "Generate high-fidelity images from text prompts using GPT-Image-2.5 Sunburst, OpenAI's slower, higher-precision GPT Image 2.5 tier, tuned for maximum edit precision on premium creative work.",
-    "example_url": "https://cdn.muapi.ai/assets/d0d4707f-33e4-40bb-899d-e3265ae23670.avif",
-    "image_url": "https://cdn.muapi.ai/assets/d0d4707f-33e4-40bb-899d-e3265ae23670.avif"
+    "description": "Generate high-fidelity images from text prompts using GPT-Image-2.5 Sunburst, OpenAI's slower, higher-precision GPT Image 2.5 tier, tuned for maximum edit precision on premium creative work."
   },
   {
     "id": "qwen2-1-text-to-image",
@@ -4493,7 +4643,9 @@ export const t2iModels = [
       }
     },
     "provider": "ideogram",
-    "provider_name": "Ideogram"
+    "provider_name": "Ideogram",
+    "example_url": "https://cdn.muapi.ai/assets/40f85d04-c5df-4f2c-9c9f-78a5485f9de6.avif",
+    "image_url": "https://cdn.muapi.ai/assets/40f85d04-c5df-4f2c-9c9f-78a5485f9de6.avif"
   }
 ,
 {
@@ -4795,8 +4947,8 @@ export const t2iModels = [
   "promptRequired": true,
   "provider": "openai",
   "provider_name": "OpenAI",
-  "example_url": "https://cdn.muapi.ai/assets/97abf8ec-65f6-4057-92df-2c5a4f1a29df.avif",
-  "image_url": "https://cdn.muapi.ai/assets/97abf8ec-65f6-4057-92df-2c5a4f1a29df.avif"
+  "example_url": "https://cdn.muapi.ai/assets/4d75be3c-225e-454d-8243-37b42f9a04d9.avif",
+  "image_url": "https://cdn.muapi.ai/assets/4d75be3c-225e-454d-8243-37b42f9a04d9.avif"
 },
 {
   "id": "gpt-image-2.6-sunburst-text-to-image",
@@ -4908,8 +5060,8 @@ export const t2iModels = [
   "promptRequired": true,
   "provider": "openai",
   "provider_name": "OpenAI",
-  "example_url": "https://cdn.muapi.ai/assets/d0d4707f-33e4-40bb-899d-e3265ae23670.avif",
-  "image_url": "https://cdn.muapi.ai/assets/d0d4707f-33e4-40bb-899d-e3265ae23670.avif"
+  "example_url": "https://cdn.muapi.ai/assets/3f5cdd54-5ee8-409f-a374-9ad723e4159f.avif",
+  "image_url": "https://cdn.muapi.ai/assets/3f5cdd54-5ee8-409f-a374-9ad723e4159f.avif"
 }
 ,
   {
@@ -5206,7 +5358,9 @@ export const t2vModels = [
       }
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/videos/186/954281813717/a521eb80-071a-4b22-8f94-389bb400d272.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/seedance-lite-t2v.avif"
   },
   {
     "id": "seedance-2.6-spicy-text-to-video",
@@ -5287,7 +5441,9 @@ export const t2vModels = [
       }
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "image_url": "https://cdn.muapi.ai/assets/62927cef-9122-4d34-8007-502a06543221.avif",
+    "example_url": "https://cdn.muapi.ai/assets/62927cef-9122-4d34-8007-502a06543221.avif"
   },
   {
     "id": "happywan-spicy-text-to-video",
@@ -5351,7 +5507,9 @@ export const t2vModels = [
       }
     },
     "provider": "muapi",
-    "provider_name": "MuAPI"
+    "provider_name": "MuAPI",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/wan2.6-text-to-video.avif",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/wan2.6-text-to-video.mp4"
   },
   {
     "id": "seedance-pro-t2v",
@@ -5402,7 +5560,9 @@ export const t2vModels = [
       }
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/videos/186/578282961745/a810aa28-b523-4428-9d33-d2a3c91a6305.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/seedance-pro-t2v.avif"
   },
   {
     "id": "seedance-pro-t2v-fast",
@@ -5453,7 +5613,9 @@ export const t2vModels = [
       }
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/seedance-pro-fast-t2v.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/seedance-pro-fast-t2v.avif"
   },
   {
     "id": "seedance-v1.5-pro-t2v",
@@ -5504,7 +5666,9 @@ export const t2vModels = [
       }
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/seedance-v1.5-pro-t2v.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/seedance-v1.5-pro-t2v.avif"
   },
   {
     "id": "seedance-v1.5-pro-t2v-fast",
@@ -5554,7 +5718,9 @@ export const t2vModels = [
       }
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/seedance-v1.5-pro-t2v-fast.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/seedance-v1.5-pro-t2v-fast.avif"
   },
   {
     "id": "seedance-v2.0-t2v",
@@ -5604,7 +5770,9 @@ export const t2vModels = [
       }
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/seedance-v2.0-t2v.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/seedance-v2.0-t2v.avif"
   },
   {
     "id": "seedance-v2.0-extend",
@@ -5663,7 +5831,9 @@ export const t2vModels = [
       }
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/seedance-v2.0-extend.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/seedance-v2.0-t2v.avif"
   },
   {
     "id": "kling-v2.1-master-t2v",
@@ -5700,7 +5870,9 @@ export const t2vModels = [
       }
     },
     "provider": "kling",
-    "provider_name": "Kling AI"
+    "provider_name": "Kling AI",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/videos/186/793604955857/622e5b9e-fe64-486d-97cc-36ee90a1776b.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/kling-v2.1-master-t2v.avif"
   },
   {
     "id": "kling-v2.5-turbo-pro-t2v",
@@ -5736,7 +5908,9 @@ export const t2vModels = [
       }
     },
     "provider": "kling",
-    "provider_name": "Kling AI"
+    "provider_name": "Kling AI",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/kling-turbo-pro-t2v.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/kling-turbo-pro-t2v.avif"
   },
   {
     "id": "kling-v2.6-pro-t2v",
@@ -5774,7 +5948,9 @@ export const t2vModels = [
       }
     },
     "provider": "kling",
-    "provider_name": "Kling AI"
+    "provider_name": "Kling AI",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/kling-v2.6-pro-t2v.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/kling-v2.6-pro-t2v.avif"
   },
   {
     "id": "kling-o1-text-to-video",
@@ -5811,7 +5987,9 @@ export const t2vModels = [
       }
     },
     "provider": "kling",
-    "provider_name": "Kling AI"
+    "provider_name": "Kling AI",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/kling-o1-text-to-video.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/kling-o1-text-to-video.avif"
   },
   {
     "id": "kling-v3.0-pro-text-to-video",
@@ -5849,7 +6027,9 @@ export const t2vModels = [
       }
     },
     "provider": "kling",
-    "provider_name": "Kling AI"
+    "provider_name": "Kling AI",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/kling-v3.0-pro-text-to-video.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/kling-v3.0-pro-text-to-video.avif"
   },
   {
     "id": "kling-v3.0-standard-text-to-video",
@@ -5887,7 +6067,9 @@ export const t2vModels = [
       }
     },
     "provider": "kling",
-    "provider_name": "Kling AI"
+    "provider_name": "Kling AI",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/kling-v3.0-standard-text-to-video.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/kling-v3.0-standard-text-to-video.avif"
   },
   {
     "id": "veo3-text-to-video",
@@ -5912,7 +6094,9 @@ export const t2vModels = [
       }
     },
     "provider": "google",
-    "provider_name": "Google"
+    "provider_name": "Google",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/videos/186/709697351626/45a76f18-5049-4c95-9f8f-cb40e802759f.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/veo3-text-to-video.avif"
   },
   {
     "id": "veo3-fast-text-to-video",
@@ -5937,7 +6121,9 @@ export const t2vModels = [
       }
     },
     "provider": "google",
-    "provider_name": "Google"
+    "provider_name": "Google",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/videos/186/580859423945/5c925b1f-9dfa-4e11-9a27-8397cde76e2c.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/veo3-fast-text-to-video.avif"
   },
   {
     "id": "veo3.1-text-to-video",
@@ -5984,7 +6170,9 @@ export const t2vModels = [
       }
     },
     "provider": "google",
-    "provider_name": "Google"
+    "provider_name": "Google",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/veo3.1-text-to-video.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/veo3.1-text-to-video.avif"
   },
   {
     "id": "veo3.1-fast-text-to-video",
@@ -6031,7 +6219,9 @@ export const t2vModels = [
       }
     },
     "provider": "google",
-    "provider_name": "Google"
+    "provider_name": "Google",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/veo3.1-fast-text-to-video.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/veo3.1-fast-text-to-video.avif"
   },
   {
     "id": "veo3.1-lite-text-to-video",
@@ -6078,7 +6268,9 @@ export const t2vModels = [
       }
     },
     "provider": "google",
-    "provider_name": "Google"
+    "provider_name": "Google",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/veo3.1-lite-text-to-video.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/veo3.1-lite-text-to-video.avif"
   },
   {
     "id": "runway-text-to-video",
@@ -6128,7 +6320,9 @@ export const t2vModels = [
       }
     },
     "provider": "runway",
-    "provider_name": "RunwayML"
+    "provider_name": "RunwayML",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/videos/186/191427300418/a6745f2e-df64-40c8-be33-3e54bba7d913.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/runway-text-to-video.avif"
   },
   {
     "id": "wan2.1-text-to-video",
@@ -6185,7 +6379,9 @@ export const t2vModels = [
       }
     },
     "provider": "alibaba",
-    "provider_name": "Alibaba"
+    "provider_name": "Alibaba",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/videos/186/790256914741/cc603692-7b82-4433-9260-3ef00c3dc9cd.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/wan2.1-text-to-video.avif"
   },
   {
     "id": "wan2.2-text-to-video",
@@ -6242,7 +6438,9 @@ export const t2vModels = [
       }
     },
     "provider": "alibaba",
-    "provider_name": "Alibaba"
+    "provider_name": "Alibaba",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/videos/186/642868068665/04bed36b-93c3-49ef-a501-1bcb2b3a5da1.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/wan2.2-text-to-video.avif"
   },
   {
     "id": "wan2.2-5b-fast-t2v",
@@ -6280,7 +6478,9 @@ export const t2vModels = [
       }
     },
     "provider": "alibaba",
-    "provider_name": "Alibaba"
+    "provider_name": "Alibaba",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/Xkp29VZT471rS8gc8dtMO_49337c06-65fe-47e6-8766-e0f4a7f37c90.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/fast-wan-5b.avif"
   },
   {
     "id": "wan2.5-text-to-video",
@@ -6328,7 +6528,9 @@ export const t2vModels = [
       }
     },
     "provider": "alibaba",
-    "provider_name": "Alibaba"
+    "provider_name": "Alibaba",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/wan2.5-text-to-video.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/wan2.5-text-to-video.avif"
   },
   {
     "id": "wan2.5-text-to-video-fast",
@@ -6375,7 +6577,9 @@ export const t2vModels = [
       }
     },
     "provider": "alibaba",
-    "provider_name": "Alibaba"
+    "provider_name": "Alibaba",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/wan2.5-text-to-video.avif",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/wan2.5-text-to-video-fast.mp4"
   },
   {
     "id": "wan2.6-text-to-video",
@@ -6428,7 +6632,9 @@ export const t2vModels = [
       }
     },
     "provider": "alibaba",
-    "provider_name": "Alibaba"
+    "provider_name": "Alibaba",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/wan2.6-text-to-video.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/wan2.6-text-to-video.avif"
   },
   {
     "id": "hunyuan-text-to-video",
@@ -6454,7 +6660,9 @@ export const t2vModels = [
       }
     },
     "provider": "hunyuan",
-    "provider_name": "Hunyuan"
+    "provider_name": "Hunyuan",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/videos/186/526463918675/3798d993-16ac-4837-927c-155b4116a192.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/hunyuan-text-to-video.avif"
   },
   {
     "id": "hunyuan-fast-text-to-video",
@@ -6480,7 +6688,9 @@ export const t2vModels = [
       }
     },
     "provider": "hunyuan",
-    "provider_name": "Hunyuan"
+    "provider_name": "Hunyuan",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/videos/186/458695461389/6f2e7c4d-d26d-4618-89e2-e2981cf5876e.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/hunyuan-fast-text-to-video.avif"
   },
   {
     "id": "pixverse-v4.5-t2v",
@@ -6542,7 +6752,9 @@ export const t2vModels = [
       }
     },
     "provider": "pixverse",
-    "provider_name": "Pixverse"
+    "provider_name": "Pixverse",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/videos/186/185125353223/58f8224b-d8dd-4f84-9bd9-748ee95583dc.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/pixverse-v4.5-t2v.avif"
   },
   {
     "id": "pixverse-v5-t2v",
@@ -6593,7 +6805,9 @@ export const t2vModels = [
       }
     },
     "provider": "pixverse",
-    "provider_name": "Pixverse"
+    "provider_name": "Pixverse",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/pixverse-v5-t2v.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/pixverse-v5-t2v.avif"
   },
   {
     "id": "pixverse-v5.5-t2v",
@@ -6657,7 +6871,9 @@ export const t2vModels = [
       }
     },
     "provider": "pixverse",
-    "provider_name": "Pixverse"
+    "provider_name": "Pixverse",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/pixverse-v5.5-t2v.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/pixverse-v5.5-t2v.avif"
   },
   {
     "id": "minimax-hailuo-02-standard-t2v",
@@ -6692,7 +6908,9 @@ export const t2vModels = [
       }
     },
     "provider": "minimax",
-    "provider_name": "Minimax"
+    "provider_name": "Minimax",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/videos/186/352332399784/7a03a827-7b53-4caf-a2ed-b73e54a6c794.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/hailuo-std-t2v.avif"
   },
   {
     "id": "minimax-hailuo-02-pro-t2v",
@@ -6726,7 +6944,9 @@ export const t2vModels = [
       }
     },
     "provider": "minimax",
-    "provider_name": "Minimax"
+    "provider_name": "Minimax",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/videos/186/289400672472/07e3926f-9b3a-43dc-b28f-41e1c2adb5a9.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/hailuo-pro-t2v.avif"
   },
   {
     "id": "minimax-hailuo-2.3-pro-t2v",
@@ -6753,7 +6973,9 @@ export const t2vModels = [
       }
     },
     "provider": "minimax",
-    "provider_name": "Minimax"
+    "provider_name": "Minimax",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/hailuo-2.3-pro-t2v.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/hailuo-2.3-pro-t2v.avif"
   },
   {
     "id": "minimax-hailuo-2.3-standard-t2v",
@@ -6780,7 +7002,9 @@ export const t2vModels = [
       }
     },
     "provider": "minimax",
-    "provider_name": "Minimax"
+    "provider_name": "Minimax",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/hailuo-2.3-standard-t2v.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/hailuo-2.3-standard-t2v.avif"
   },
   {
     "id": "openai-sora",
@@ -6818,7 +7042,9 @@ export const t2vModels = [
       }
     },
     "provider": "openai",
-    "provider_name": "OpenAI"
+    "provider_name": "OpenAI",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/openai-sora.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/openai-sora.avif"
   },
   {
     "id": "openai-sora-2-text-to-video",
@@ -6857,7 +7083,9 @@ export const t2vModels = [
       }
     },
     "provider": "openai",
-    "provider_name": "OpenAI"
+    "provider_name": "OpenAI",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/openai-sora-2-t2v.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/openai-sora-2-t2v.avif"
   },
   {
     "id": "openai-sora-2-pro-text-to-video",
@@ -6907,7 +7135,9 @@ export const t2vModels = [
       }
     },
     "provider": "openai",
-    "provider_name": "OpenAI"
+    "provider_name": "OpenAI",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/sora-2-pro-t2v.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/sora-2-pro-t2v.avif"
   },
   {
     "id": "vidu-v2.0-t2v",
@@ -6951,7 +7181,9 @@ export const t2vModels = [
       }
     },
     "provider": "vidu",
-    "provider_name": "Vidu"
+    "provider_name": "Vidu",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/videos/186/254555535676/773d5042-376b-4550-9518-f3e1198edf34.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/vidu-v2.0-t2v.avif"
   },
   {
     "id": "ovi-text-to-video",
@@ -6976,7 +7208,9 @@ export const t2vModels = [
       }
     },
     "provider": "muapi",
-    "provider_name": "Muapi"
+    "provider_name": "Muapi",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/ovi-text-to-video.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/ovi-text-to-video.avif"
   },
   {
     "id": "grok-imagine-text-to-video",
@@ -6994,7 +7228,9 @@ export const t2vModels = [
       "duration": GROK_DURATION_INPUT
     },
     "provider": "grok",
-    "provider_name": "xAI"
+    "provider_name": "xAI",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/grok-imagine-t2v.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/grok-imagine-t2v.avif"
   },
   {
     "id": "ltx-2-pro-text-to-video",
@@ -7021,7 +7257,9 @@ export const t2vModels = [
       }
     },
     "provider": "lightricks",
-    "provider_name": "Lightricks"
+    "provider_name": "Lightricks",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/ltx-2-pro-t2v.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/ltx-2-pro-t2v.avif"
   },
   {
     "id": "ltx-2-fast-text-to-video",
@@ -7053,7 +7291,9 @@ export const t2vModels = [
       }
     },
     "provider": "lightricks",
-    "provider_name": "Lightricks"
+    "provider_name": "Lightricks",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/ltx-2-fast-t2v.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/ltx-2-fast-t2v.avif"
   },
   {
     "id": "ltx-2-19b-text-to-video",
@@ -7100,7 +7340,9 @@ export const t2vModels = [
       }
     },
     "provider": "lightricks",
-    "provider_name": "Lightricks"
+    "provider_name": "Lightricks",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/ltx-2-pro-t2v.avif",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/ltx-2-pro-t2v.mp4"
   }
 ,
   {
@@ -7131,7 +7373,9 @@ export const t2vModels = [
       }
     },
     "provider": "google",
-    "provider_name": "Google"
+    "provider_name": "Google",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/og_extended.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/og_extended.avif"
   },
   {
     "id": "veo3.1-4k-video",
@@ -7152,7 +7396,9 @@ export const t2vModels = [
       }
     },
     "provider": "google",
-    "provider_name": "Google"
+    "provider_name": "Google",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/veo3.1-4k.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/veo3.1-4k.avif"
   },
   {
     "id": "seedance-2-t2v",
@@ -7199,7 +7445,9 @@ export const t2vModels = [
       }
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/seedance-v2.0-t2v.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/seedance-v2.0-t2v.avif"
   },
   {
     "id": "seedance-2-extend",
@@ -7300,7 +7548,9 @@ export const t2vModels = [
       }
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/seedance-v2.0-extend.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/seedance-v2.0-t2v.avif"
   },
   {
     "id": "ltx-2.3-text-to-video",
@@ -7358,7 +7608,9 @@ export const t2vModels = [
       }
     },
     "provider": "lightricks",
-    "provider_name": "Lightricks"
+    "provider_name": "Lightricks",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/ltx-2.3-text-to-video.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/ltx-2.3-text-to-video.avif"
   },
 
   {
@@ -7413,7 +7665,9 @@ export const t2vModels = [
       }
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/videos/186/574629063902/c10717ee-2830-41d8-946d-61b5b0e9e8c9.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/ai-video-effects.avif"
   },
   {
     "id": "grok-imagine-extend",
@@ -7456,7 +7710,9 @@ export const t2vModels = [
       "resolution": GROK_RESOLUTION_INPUT
     },
     "provider": "grok",
-    "provider_name": "xAI"
+    "provider_name": "xAI",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/grok-imagine.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/grok-imagine.avif"
   },
   {
     "id": "pixverse-v6-t2v",
@@ -7521,7 +7777,9 @@ export const t2vModels = [
       }
     },
     "provider": "pixverse",
-    "provider_name": "Pixverse"
+    "provider_name": "Pixverse",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/pixverse-v6-t2v.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/pixverse-v6-t2v.avif"
   },
   {
     "id": "wan2.7-text-to-video",
@@ -7590,7 +7848,9 @@ export const t2vModels = [
       }
     },
     "provider": "alibaba",
-    "provider_name": "Alibaba"
+    "provider_name": "Alibaba",
+    "example_url": "https://cdn.muapi.ai/assets/70d28538-c316-4a72-a94c-6f0ca1ede8c0.avif",
+    "image_url": "https://cdn.muapi.ai/assets/70d28538-c316-4a72-a94c-6f0ca1ede8c0.avif"
   },
   {
     "id": "seedance-2-t2v-480p",
@@ -7641,7 +7901,9 @@ export const t2vModels = [
       }
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/544ca377-6ecb-4ad0-a86e-7805f977685a.avif",
+    "image_url": "https://cdn.muapi.ai/assets/544ca377-6ecb-4ad0-a86e-7805f977685a.avif"
   },
   {
     "id": "seedance-2-text-to-video",
@@ -7685,7 +7947,9 @@ export const t2vModels = [
       "high_bitrate": SEEDANCE_HIGH_BITRATE_INPUT
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/d1b3ddf3-caf0-46d4-8e93-82b07a0fcfa9.avif",
+    "image_url": "https://cdn.muapi.ai/assets/d1b3ddf3-caf0-46d4-8e93-82b07a0fcfa9.avif"
   },
   {
     "id": "seedance-2-text-to-video-fast",
@@ -7729,7 +7993,9 @@ export const t2vModels = [
       "high_bitrate": SEEDANCE_HIGH_BITRATE_INPUT
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/c7a69830-bd9d-449f-86f7-4c5d850f9780.avif",
+    "image_url": "https://cdn.muapi.ai/assets/c7a69830-bd9d-449f-86f7-4c5d850f9780.avif"
   },
   {
     "id": "seedance-2-vip-text-to-video",
@@ -7779,7 +8045,9 @@ export const t2vModels = [
       }
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/08b8673a-38d9-40ed-9532-89de99d907c0.avif",
+    "image_url": "https://cdn.muapi.ai/assets/08b8673a-38d9-40ed-9532-89de99d907c0.avif"
   },
   {
     "id": "seedance-2-vip-text-to-video-fast",
@@ -7829,7 +8097,9 @@ export const t2vModels = [
       }
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/7fb98ca9-8aad-4a14-9273-a9971d6e05cf.avif",
+    "image_url": "https://cdn.muapi.ai/assets/7fb98ca9-8aad-4a14-9273-a9971d6e05cf.avif"
   },
   {
     "id": "happy-horse-1-text-to-video-1080p",
@@ -7872,7 +8142,9 @@ export const t2vModels = [
       }
     },
     "provider": "happy-horse",
-    "provider_name": "Happy Horse"
+    "provider_name": "Happy Horse",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/happy-horse-1-text-to-video-1080p.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/happy-horse-1-text-to-video-1080p.avif"
   },
   {
     "id": "happy-horse-1-text-to-video-720p",
@@ -7915,7 +8187,9 @@ export const t2vModels = [
       }
     },
     "provider": "happy-horse",
-    "provider_name": "Happy Horse"
+    "provider_name": "Happy Horse",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/happy-horse-1-text-to-video-720p.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/happy-horse-1-text-to-video-720p.avif"
   },
   {
     "id": "veo-4-text-to-video",
@@ -7955,7 +8229,9 @@ export const t2vModels = [
       }
     },
     "provider": "google",
-    "provider_name": "Google"
+    "provider_name": "Google",
+    "example_url": "https://cdn.muapi.ai/assets/a938c9e8-b713-47a5-8808-da9bc28c4bbd.avif",
+    "image_url": "https://cdn.muapi.ai/assets/a938c9e8-b713-47a5-8808-da9bc28c4bbd.avif"
   },
   {
     "id": "seedance-2-vip-text-to-video-1080p",
@@ -7999,7 +8275,9 @@ export const t2vModels = [
       "high_bitrate": SEEDANCE_HIGH_BITRATE_INPUT
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/97977a5d-1887-48a7-96b0-7f0a1ddad82c.avif",
+    "image_url": "https://cdn.muapi.ai/assets/97977a5d-1887-48a7-96b0-7f0a1ddad82c.avif"
   },
   {
     "id": "seedance-2-vip-text-to-video-fast-1080p",
@@ -8043,7 +8321,9 @@ export const t2vModels = [
       "high_bitrate": SEEDANCE_HIGH_BITRATE_INPUT
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/8b6992da-fdd9-464e-87e0-26ae366e79fd.avif",
+    "image_url": "https://cdn.muapi.ai/assets/8b6992da-fdd9-464e-87e0-26ae366e79fd.avif"
   },
   {
     "id": "kling-v3.0-4k-text-to-video",
@@ -8085,7 +8365,9 @@ export const t2vModels = [
       "generate_audio": KLING_AUDIO_INPUT
     },
     "provider": "kling",
-    "provider_name": "Kling AI"
+    "provider_name": "Kling AI",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/kling-v3.0-pro-text-to-video.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/kling-v3.0-pro-text-to-video.avif"
   },
   {
     "id": "vidu-q3-pro-text-to-video",
@@ -8147,7 +8429,9 @@ export const t2vModels = [
       }
     },
     "provider": "vidu",
-    "provider_name": "Vidu"
+    "provider_name": "Vidu",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/vidu-q3-pro-text-to-video.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/vidu-q3-pro-text-to-video.avif"
   },
   {
     "id": "vidu-q3-turbo-text-to-video",
@@ -8209,7 +8493,9 @@ export const t2vModels = [
       }
     },
     "provider": "vidu",
-    "provider_name": "Vidu"
+    "provider_name": "Vidu",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/vidu-q3-turbo-text-to-video.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/vidu-q3-turbo-text-to-video.avif"
   },
   {
     "id": "vidu-q2-pro-text-to-video",
@@ -8275,7 +8561,9 @@ export const t2vModels = [
       }
     },
     "provider": "vidu",
-    "provider_name": "Vidu"
+    "provider_name": "Vidu",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/vidu-q2-reference.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/vidu-q2-reference.avif"
   },
   {
     "id": "vidu-q2-turbo-text-to-video",
@@ -8341,7 +8629,9 @@ export const t2vModels = [
       }
     },
     "provider": "vidu",
-    "provider_name": "Vidu"
+    "provider_name": "Vidu",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/vidu-q2-reference.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/vidu-q2-reference.avif"
   },
   {
     "id": "seedance-2-vip-extend",
@@ -8442,7 +8732,9 @@ export const t2vModels = [
       }
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/2269b50e-ba4a-4c3c-95f5-20b6f17a4cf3.avif",
+    "image_url": "https://cdn.muapi.ai/assets/2269b50e-ba4a-4c3c-95f5-20b6f17a4cf3.avif"
   },
   {
     "id": "seedance-2-vip-extend-1080p",
@@ -8543,7 +8835,9 @@ export const t2vModels = [
       }
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/b61a2c2d-a3d6-4c97-b892-047aca6aef6a.avif",
+    "image_url": "https://cdn.muapi.ai/assets/b61a2c2d-a3d6-4c97-b892-047aca6aef6a.avif"
   },
   {
     "id": "kling-v3.0-omni-standard-text-to-video",
@@ -8603,7 +8897,9 @@ export const t2vModels = [
       }
     },
     "provider": "kling",
-    "provider_name": "Kling AI"
+    "provider_name": "Kling AI",
+    "example_url": "https://cdn.muapi.ai/assets/kling-v3.0-omni-standard-text-to-video.mp4",
+    "image_url": "https://cdn.muapi.ai/assets/kling-v3.0-omni-standard-text-to-video.avif"
   },
   {
     "id": "kling-v3.0-omni-pro-text-to-video",
@@ -8663,7 +8959,9 @@ export const t2vModels = [
       }
     },
     "provider": "kling",
-    "provider_name": "Kling AI"
+    "provider_name": "Kling AI",
+    "image_url": "https://cdn.muapi.ai/assets/kling-v3.0-omni-standard-text-to-video.avif",
+    "example_url": "https://cdn.muapi.ai/assets/kling-v3.0-omni-pro-text-to-video.mp4"
   },
   {
     "id": "kling-v3.0-omni-4k-text-to-video",
@@ -8716,7 +9014,9 @@ export const t2vModels = [
       }
     },
     "provider": "kling",
-    "provider_name": "Kling AI"
+    "provider_name": "Kling AI",
+    "image_url": "https://cdn.muapi.ai/assets/kling-v3.0-omni-standard-text-to-video.avif",
+    "example_url": "https://cdn.muapi.ai/assets/kling-v3.0-omni-pro-text-to-video.mp4"
   },
   {
     "id": "gemini-omni-text-to-video",
@@ -8799,7 +9099,9 @@ export const t2vModels = [
       }
     },
     "provider": "google",
-    "provider_name": "Google"
+    "provider_name": "Google",
+    "example_url": "https://cdn.muapi.ai/assets/gemini-omni-text-to-video.mp4",
+    "image_url": "https://cdn.muapi.ai/assets/gemini-omni-text-to-video.avif"
   },
   {
     "id": "kling-v3-turbo-standard-text-to-video",
@@ -8840,7 +9142,9 @@ export const t2vModels = [
       }
     },
     "provider": "kling",
-    "provider_name": "Kling AI"
+    "provider_name": "Kling AI",
+    "example_url": "https://cdn.muapi.ai/assets/kling-v3-turbo-standard-text-to-video.mp4",
+    "image_url": "https://cdn.muapi.ai/assets/kling-v3-turbo-standard-text-to-video.avif"
   },
   {
     "id": "kling-v3-turbo-pro-text-to-video",
@@ -8881,7 +9185,9 @@ export const t2vModels = [
       }
     },
     "provider": "kling",
-    "provider_name": "Kling AI"
+    "provider_name": "Kling AI",
+    "example_url": "https://cdn.muapi.ai/assets/kling-v3-turbo-pro-text-to-video.mp4",
+    "image_url": "https://cdn.muapi.ai/assets/kling-v3-turbo-pro-text-to-video.avif"
   },
 
     {
@@ -8929,7 +9235,9 @@ export const t2vModels = [
       }
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/seedance-v1.5-pro-t2v.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/seedance-v1.5-pro-t2v.avif"
   },
     {
     "id": "seedance-2.5-text-to-video-480p",
@@ -8976,7 +9284,9 @@ export const t2vModels = [
       }
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/86fd7718-9508-4687-8287-e3b65d5aeab5.avif",
+    "image_url": "https://cdn.muapi.ai/assets/86fd7718-9508-4687-8287-e3b65d5aeab5.avif"
   },
   {
     "id": "seedance-2-mini-text-to-video",
@@ -9044,7 +9354,9 @@ export const t2vModels = [
       }
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/f341fa83-1b4f-4a2e-b805-af6c0aa5b5ad.avif",
+    "image_url": "https://cdn.muapi.ai/assets/f341fa83-1b4f-4a2e-b805-af6c0aa5b5ad.avif"
   },
   {
     "id": "happy-horse-1.1-text-to-video-1080p",
@@ -9087,7 +9399,9 @@ export const t2vModels = [
       }
     },
     "provider": "happy-horse",
-    "provider_name": "Happy Horse"
+    "provider_name": "Happy Horse",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/happy-horse-1-text-to-video-1080p.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/happy-horse-1-text-to-video-1080p.avif"
   },
   {
     "id": "happy-horse-1.1-text-to-video-720p",
@@ -9130,7 +9444,9 @@ export const t2vModels = [
       }
     },
     "provider": "happy-horse",
-    "provider_name": "Happy Horse"
+    "provider_name": "Happy Horse",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/happy-horse-1-text-to-video-1080p.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/happy-horse-1-text-to-video-1080p.avif"
   },
   {
     "id": "seedance-2-mini-omni-reference",
@@ -9241,7 +9557,9 @@ export const t2vModels = [
       }
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/2d77df89-9492-4c7d-b434-7684d0ce3bb8.avif",
+    "image_url": "https://cdn.muapi.ai/assets/2d77df89-9492-4c7d-b434-7684d0ce3bb8.avif"
   },
   {
     "id": "seedance-2-vip-text-to-video-4k",
@@ -9285,7 +9603,9 @@ export const t2vModels = [
       "high_bitrate": SEEDANCE_HIGH_BITRATE_INPUT
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/0d2fbffd-93c4-4449-a0d3-fa28ce8daabf.avif",
+    "image_url": "https://cdn.muapi.ai/assets/0d2fbffd-93c4-4449-a0d3-fa28ce8daabf.avif"
   },
     {
     "id": "seedance-2.5-spicy-text-to-video",
@@ -9324,7 +9644,9 @@ export const t2vModels = [
       "seed": SEEDANCE_25_SEED_INPUT
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/62927cef-9122-4d34-8007-502a06543221.avif",
+    "image_url": "https://cdn.muapi.ai/assets/62927cef-9122-4d34-8007-502a06543221.avif"
   },
   {
     "id": "seedance-2-spicy-text-to-video",
@@ -9374,7 +9696,9 @@ export const t2vModels = [
       }
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/c44e9ee3-2aa0-46c1-a385-3afe837abd85.avif",
+    "image_url": "https://cdn.muapi.ai/assets/c44e9ee3-2aa0-46c1-a385-3afe837abd85.avif"
   },
   {
     "id": "seedance-2-spicy-text-to-video-fast",
@@ -9424,7 +9748,9 @@ export const t2vModels = [
       }
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/f942abeb-835a-4bfd-bb91-f6e1db44ede1.avif",
+    "image_url": "https://cdn.muapi.ai/assets/f942abeb-835a-4bfd-bb91-f6e1db44ede1.avif"
   },
   {
     "id": "seedance-2-mini-spicy-text-to-video",
@@ -9492,7 +9818,9 @@ export const t2vModels = [
       }
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/334f7eee-3e7a-4002-a59a-a39c73ceca92.avif",
+    "image_url": "https://cdn.muapi.ai/assets/334f7eee-3e7a-4002-a59a-a39c73ceca92.avif"
   },
   {
     "id": "minimax-h3-text-to-video",
@@ -9529,7 +9857,9 @@ export const t2vModels = [
       }
     },
     "provider": "minimax",
-    "provider_name": "Minimax"
+    "provider_name": "Minimax",
+    "example_url": "https://cdn.muapi.ai/assets/image_download_28.avif",
+    "image_url": "https://cdn.muapi.ai/assets/image_download_28.avif"
   },
   {
     "id": "minimax-h3-open-text-to-video",
@@ -9567,7 +9897,9 @@ export const t2vModels = [
       "seed": MINIMAX_H3_OPEN_SEED_INPUT
     },
     "provider": "minimax",
-    "provider_name": "Minimax"
+    "provider_name": "Minimax",
+    "example_url": "https://cdn.muapi.ai/assets/image_download_12.avif",
+    "image_url": "https://cdn.muapi.ai/assets/image_download_12.avif"
   },
   {
     "id": "flux-3-text-to-video",
@@ -9628,7 +9960,9 @@ export const t2vModels = [
       }
     },
     "provider": "blackforest",
-    "provider_name": "Black Forest Labs"
+    "provider_name": "Black Forest Labs",
+    "example_url": "https://cdn.muapi.ai/assets/8e67b3c6-c60a-4750-8491-ad168a7561d0.avif",
+    "image_url": "https://cdn.muapi.ai/assets/8e67b3c6-c60a-4750-8491-ad168a7561d0.avif"
   },
   {
     "id": "wan3.0-text-to-video",
@@ -9703,7 +10037,9 @@ export const t2vModels = [
       }
     },
     "provider": "alibaba",
-    "provider_name": "Alibaba"
+    "provider_name": "Alibaba",
+    "example_url": "https://cdn.muapi.ai/assets/a53c9e85-385d-4b3f-b890-7fcd18e94c35.avif",
+    "image_url": "https://cdn.muapi.ai/assets/a53c9e85-385d-4b3f-b890-7fcd18e94c35.avif"
   },
   {
     "id": "wan3.0-spicy-text-to-video",
@@ -9778,7 +10114,9 @@ export const t2vModels = [
       }
     },
     "provider": "alibaba",
-    "provider_name": "Alibaba"
+    "provider_name": "Alibaba",
+    "image_url": "https://cdn.muapi.ai/assets/a53c9e85-385d-4b3f-b890-7fcd18e94c35.avif",
+    "example_url": "https://cdn.muapi.ai/assets/a53c9e85-385d-4b3f-b890-7fcd18e94c35.avif"
   },
   {
     "id": "seedance-2.5-text-to-video-1080p",
@@ -9825,7 +10163,9 @@ export const t2vModels = [
       }
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/86fd7718-9508-4687-8287-e3b65d5aeab5.avif",
+    "image_url": "https://cdn.muapi.ai/assets/86fd7718-9508-4687-8287-e3b65d5aeab5.avif"
   },
   {
     "id": "seedance-2.5-text-to-video-4k",
@@ -9872,7 +10212,9 @@ export const t2vModels = [
       }
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/86fd7718-9508-4687-8287-e3b65d5aeab5.avif",
+    "image_url": "https://cdn.muapi.ai/assets/86fd7718-9508-4687-8287-e3b65d5aeab5.avif"
   },
   {
     "id": "seedance-2.5-intl-text-to-video",
@@ -9919,7 +10261,9 @@ export const t2vModels = [
       }
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/5426541d-c81d-47cc-a631-d9a0463849e3.avif",
+    "image_url": "https://cdn.muapi.ai/assets/5426541d-c81d-47cc-a631-d9a0463849e3.avif"
   },
   {
     "id": "seedance-2.5-intl-text-to-video-480p",
@@ -9966,7 +10310,9 @@ export const t2vModels = [
       }
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/5426541d-c81d-47cc-a631-d9a0463849e3.avif",
+    "image_url": "https://cdn.muapi.ai/assets/5426541d-c81d-47cc-a631-d9a0463849e3.avif"
   },
   {
     "id": "seedance-2.5-spicy-text-to-video-480p",
@@ -10013,7 +10359,9 @@ export const t2vModels = [
       }
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/62927cef-9122-4d34-8007-502a06543221.avif",
+    "image_url": "https://cdn.muapi.ai/assets/62927cef-9122-4d34-8007-502a06543221.avif"
   },
   {
     "id": "seedance-2.5-intl-text-to-video-1080p",
@@ -10060,7 +10408,9 @@ export const t2vModels = [
       }
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/70217094-3599-4dc2-b636-4aaeadd7ce06.avif",
+    "image_url": "https://cdn.muapi.ai/assets/70217094-3599-4dc2-b636-4aaeadd7ce06.avif"
   },
   {
     "id": "seedance-2.5-spicy-text-to-video-1080p",
@@ -10107,7 +10457,9 @@ export const t2vModels = [
       }
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/1241bfd4-2395-406c-ac82-0a2f91fde7d3.avif",
+    "image_url": "https://cdn.muapi.ai/assets/1241bfd4-2395-406c-ac82-0a2f91fde7d3.avif"
   },
   {
     "id": "seedance-2.5-intl-text-to-video-4k",
@@ -10154,7 +10506,9 @@ export const t2vModels = [
       }
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/93f3b323-1f97-4356-a8df-a78fde9c2ae6.avif",
+    "image_url": "https://cdn.muapi.ai/assets/93f3b323-1f97-4356-a8df-a78fde9c2ae6.avif"
   },
   {
     "id": "seedance-2.5-spicy-text-to-video-4k",
@@ -10201,7 +10555,9 @@ export const t2vModels = [
       }
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/b297634a-77f2-4ce4-8ed3-77c87e8085e6.avif",
+    "image_url": "https://cdn.muapi.ai/assets/b297634a-77f2-4ce4-8ed3-77c87e8085e6.avif"
   },
   {
     "id": "minimax-h3-text-to-video-lora",
@@ -10293,7 +10649,9 @@ export const t2vModels = [
       }
     },
     "provider": "minimax",
-    "provider_name": "Minimax"
+    "provider_name": "Minimax",
+    "example_url": "https://cdn.muapi.ai/assets/e3d113f2-b230-44d8-81ac-9068657a9efd.avif",
+    "image_url": "https://cdn.muapi.ai/assets/e3d113f2-b230-44d8-81ac-9068657a9efd.avif"
   },
   {
     "id": "ltx-2.5-text-to-video",
@@ -10352,7 +10710,9 @@ export const t2vModels = [
       }
     },
     "provider": "lightricks",
-    "provider_name": "Lightricks"
+    "provider_name": "Lightricks",
+    "example_url": "https://cdn.muapi.ai/assets/983d2719-bc54-4135-9a1d-9aa8a76c0d59.avif",
+    "image_url": "https://cdn.muapi.ai/assets/983d2719-bc54-4135-9a1d-9aa8a76c0d59.avif"
   },
   {
     "id": "wan3.0-prime-text-to-video",
@@ -10427,7 +10787,9 @@ export const t2vModels = [
       }
     },
     "provider": "alibaba",
-    "provider_name": "Alibaba"
+    "provider_name": "Alibaba",
+    "example_url": "https://cdn.muapi.ai/assets/6112d7de-eacc-4162-846e-3d66589c791b.avif",
+    "image_url": "https://cdn.muapi.ai/assets/6112d7de-eacc-4162-846e-3d66589c791b.avif"
   },
   {
     "id": "flux-3-text-to-video-draft",
@@ -10477,7 +10839,9 @@ export const t2vModels = [
       }
     },
     "provider": "blackforest",
-    "provider_name": "Black Forest Labs"
+    "provider_name": "Black Forest Labs",
+    "example_url": "https://cdn.muapi.ai/assets/d29645dd-8e86-4fad-8e72-98e73a1add78.avif",
+    "image_url": "https://cdn.muapi.ai/assets/d29645dd-8e86-4fad-8e72-98e73a1add78.avif"
   },
   {
     "id": "gemini-omni-flash-1-1-text-to-video",
@@ -10592,7 +10956,9 @@ export const t2vModels = [
       }
     },
     "provider": "google",
-    "provider_name": "Google"
+    "provider_name": "Google",
+    "example_url": "https://cdn.muapi.ai/assets/142f635d-31aa-43c1-8532-6eb89863532d.avif",
+    "image_url": "https://cdn.muapi.ai/assets/142f635d-31aa-43c1-8532-6eb89863532d.avif"
   },
   {
     "id": "gemini-omni-flash-1-2-text-to-video",
@@ -10652,7 +11018,9 @@ export const t2vModels = [
       }
     },
     "provider": "google",
-    "provider_name": "Google"
+    "provider_name": "Google",
+    "example_url": "https://cdn.muapi.ai/assets/9821cff0-de41-4f86-ae82-4ff4ebba9d6d.avif",
+    "image_url": "https://cdn.muapi.ai/assets/9821cff0-de41-4f86-ae82-4ff4ebba9d6d.avif"
   },
   {
     "id": "openai-sora-2-pro-storyboard",
@@ -10937,8 +11305,8 @@ export const t2vModels = [
     "provider": "minimax",
     "provider_name": "Minimax",
     "description": "MiniMax H3 Max Text to Video creates high-fidelity video up to 1080p from a written prompt through the Muapi API.",
-    "example_url": "https://cdn.muapi.ai/assets/image_download_28.avif",
-    "image_url": "https://cdn.muapi.ai/assets/image_download_28.avif"
+    "example_url": "https://cdn.muapi.ai/assets/17d3dd33-dafb-4068-b10d-d4f71bf74cf5.avif",
+    "image_url": "https://cdn.muapi.ai/assets/17d3dd33-dafb-4068-b10d-d4f71bf74cf5.avif"
   },
   {
     "id": "minimax-h3-max-turbo-text-to-video",
@@ -11018,8 +11386,8 @@ export const t2vModels = [
     "provider": "minimax",
     "provider_name": "Minimax",
     "description": "MiniMax H3 Max Turbo Text to Video is a faster, lower-cost H3 Max mode that creates video up to 1080p from a written prompt through the Muapi API.",
-    "example_url": "https://cdn.muapi.ai/assets/image_download_28.avif",
-    "image_url": "https://cdn.muapi.ai/assets/image_download_28.avif"
+    "example_url": "https://cdn.muapi.ai/assets/029eb085-ca89-4aee-86e1-2366dc978206.avif",
+    "image_url": "https://cdn.muapi.ai/assets/029eb085-ca89-4aee-86e1-2366dc978206.avif"
   },
   {
     "id": "seedance-2-mini-spicy-omni-reference",
@@ -11391,8 +11759,8 @@ export const t2vModels = [
   "promptRequired": true,
   "provider": "grok",
   "provider_name": "xAI",
-  "example_url": "https://cdn.muapi.ai/assets/grok-imagine-video-1-5-text-to-video.mp4",
-  "image_url": "https://cdn.muapi.ai/assets/grok-imagine-video-1-5-text-to-video.avif"
+  "example_url": "https://cdn.muapi.ai/assets/592da57c-ade5-4c6f-9d4d-6a24128197d7.avif",
+  "image_url": "https://cdn.muapi.ai/assets/592da57c-ade5-4c6f-9d4d-6a24128197d7.avif"
 },
 {
   "id": "grok-imagine-video-1-5-lite-text-to-video",
@@ -11465,8 +11833,8 @@ export const t2vModels = [
   "promptRequired": true,
   "provider": "grok",
   "provider_name": "xAI",
-  "example_url": "https://cdn.muapi.ai/assets/grok-imagine-video-1-5-lite-text-to-video.mp4",
-  "image_url": "https://cdn.muapi.ai/assets/grok-imagine-video-1-5-lite-text-to-video.avif"
+  "example_url": "https://cdn.muapi.ai/assets/71aa5c42-dd45-496d-8b03-f8018c881699.avif",
+  "image_url": "https://cdn.muapi.ai/assets/71aa5c42-dd45-496d-8b03-f8018c881699.avif"
 },
 {
   "id": "kling-4.0-text-to-video",
@@ -11526,8 +11894,8 @@ export const t2vModels = [
   "promptRequired": true,
   "provider": "kling",
   "provider_name": "Kling AI",
-  "example_url": "https://cdn.muapi.ai/assets/kling-v3.0-omni-pro-text-to-video.mp4",
-  "image_url": "https://cdn.muapi.ai/assets/kling-v3.0-omni-pro-text-to-video.avif"
+  "example_url": "https://cdn.muapi.ai/assets/ec29a4ee-71ed-479f-b7db-b7afdcac8cb8.avif",
+  "image_url": "https://cdn.muapi.ai/assets/ec29a4ee-71ed-479f-b7db-b7afdcac8cb8.avif"
 },
 {
   "id": "pixverse-v6-max-text-to-video",
@@ -11608,8 +11976,8 @@ export const t2vModels = [
   "promptRequired": true,
   "provider": "pixverse",
   "provider_name": "Pixverse",
-  "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/pixverse-v6-t2v.mp4",
-  "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/pixverse-v6-t2v.avif"
+  "example_url": "https://cdn.muapi.ai/assets/56afd959-d528-4b05-a988-944cd79edb36.avif",
+  "image_url": "https://cdn.muapi.ai/assets/56afd959-d528-4b05-a988-944cd79edb36.avif"
 },
 {
   "id": "kling-4.0-flash-text-to-video",
@@ -11668,8 +12036,8 @@ export const t2vModels = [
   "promptRequired": true,
   "provider": "kling",
   "provider_name": "Kling AI",
-  "example_url": "https://cdn.muapi.ai/assets/kling-v3.0-omni-pro-text-to-video.mp4",
-  "image_url": "https://cdn.muapi.ai/assets/kling-v3.0-omni-pro-text-to-video.avif"
+  "example_url": "https://cdn.muapi.ai/assets/8610fa20-4b6c-4795-97c4-4d950e32a4ab.avif",
+  "image_url": "https://cdn.muapi.ai/assets/8610fa20-4b6c-4795-97c4-4d950e32a4ab.avif"
 },
   {
     "id": "minimax-h3-max-spicy-text-to-video",
@@ -11737,8 +12105,8 @@ export const t2vModels = [
     "provider": "minimax",
     "provider_name": "Minimax",
     "description": "MiniMax H3 Max Spicy Text to Video is the relaxed-moderation tier of MiniMax H3 Max, generating video from text with native audio at 480p or 768p through the Muapi API.",
-    "example_url": "https://cdn.muapi.ai/assets/image_download_28.avif",
-    "image_url": "https://cdn.muapi.ai/assets/image_download_28.avif"
+    "example_url": "https://cdn.muapi.ai/assets/23e6519e-6150-4697-beef-8cccb94c748f.avif",
+    "image_url": "https://cdn.muapi.ai/assets/23e6519e-6150-4697-beef-8cccb94c748f.avif"
   },
   {
     "id": "minimax-h3-max-turbo-spicy-text-to-video",
@@ -11805,8 +12173,8 @@ export const t2vModels = [
     "provider": "minimax",
     "provider_name": "Minimax",
     "description": "MiniMax H3 Max Turbo Spicy Text to Video is the relaxed-moderation tier of MiniMax H3 Max Turbo, generating video from text at low cost at 480p or 768p through the Muapi API.",
-    "example_url": "https://cdn.muapi.ai/assets/image_download_28.avif",
-    "image_url": "https://cdn.muapi.ai/assets/image_download_28.avif"
+    "example_url": "https://cdn.muapi.ai/assets/3471da10-f0ff-4c1c-a6b8-9913822f87f0.avif",
+    "image_url": "https://cdn.muapi.ai/assets/3471da10-f0ff-4c1c-a6b8-9913822f87f0.avif"
   },
   {
     "id": "ltx-2.5-fast-text-to-video",
@@ -11888,7 +12256,9 @@ export const t2vModels = [
       }
     },
     "provider": "lightricks",
-    "provider_name": "Lightricks"
+    "provider_name": "Lightricks",
+    "example_url": "https://cdn.muapi.ai/assets/b0d50806-1f40-45a9-8baa-df67adf9a920.avif",
+    "image_url": "https://cdn.muapi.ai/assets/b0d50806-1f40-45a9-8baa-df67adf9a920.avif"
   },
   {
     "id": "ltx-2.5-pro-text-to-video",
@@ -11964,7 +12334,9 @@ export const t2vModels = [
       }
     },
     "provider": "lightricks",
-    "provider_name": "Lightricks"
+    "provider_name": "Lightricks",
+    "example_url": "https://cdn.muapi.ai/assets/b2f0ff88-e6c6-43d5-b1b5-2e4cfc31270b.avif",
+    "image_url": "https://cdn.muapi.ai/assets/b2f0ff88-e6c6-43d5-b1b5-2e4cfc31270b.avif"
   }
 ,
   {
@@ -12344,7 +12716,9 @@ export const t2vModels = [
       }
     },
     "provider": "vidu",
-    "provider_name": "Vidu"
+    "provider_name": "Vidu",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/vidu-q3-pro-text-to-video.avif",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/vidu-q3-pro-text-to-video.mp4"
   },
   {
     "id": "vidu-q3-turbo-spicy-text-to-video",
@@ -12406,7 +12780,9 @@ export const t2vModels = [
       }
     },
     "provider": "vidu",
-    "provider_name": "Vidu"
+    "provider_name": "Vidu",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/vidu-q3-turbo-text-to-video.avif",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/vidu-q3-turbo-text-to-video.mp4"
   }
 ];
 
@@ -12476,7 +12852,9 @@ export const i2iModels = [
     "hasPrompt": false,
     "inputs": {},
     "provider": "muapi",
-    "provider_name": "Muapi"
+    "provider_name": "Muapi",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/image-upscaler.avif",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/image-upscaler.avif"
   },
   {
     "id": "ai-image-face-swap",
@@ -12499,7 +12877,9 @@ export const i2iModels = [
       }
     },
     "provider": "muapi",
-    "provider_name": "Muapi"
+    "provider_name": "Muapi",
+    "example_url": "https://cdn.muapi.ai/assets/face-swap-target-portrait-v1.png",
+    "image_url": "https://cdn.muapi.ai/assets/face-swap-target-portrait-v1.png"
   },
   {
     "id": "ai-dress-change",
@@ -12510,7 +12890,9 @@ export const i2iModels = [
     "hasPrompt": false,
     "inputs": {},
     "provider": "muapi",
-    "provider_name": "Muapi"
+    "provider_name": "Muapi",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/ai-dress-change.avif",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/ai-dress-change.avif"
   },
   {
     "id": "ai-background-remover",
@@ -12522,7 +12904,9 @@ export const i2iModels = [
     "inputs": {},
     "cost": 0.01,
     "provider": "muapi",
-    "provider_name": "Muapi"
+    "provider_name": "Muapi",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/ai-background-remover.avif",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/ai-background-remover.avif"
   },
   {
     "id": "ai-image-extension",
@@ -12534,7 +12918,9 @@ export const i2iModels = [
     "inputs": {},
     "cost": 0.03,
     "provider": "muapi",
-    "provider_name": "Muapi"
+    "provider_name": "Muapi",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/ai-image-extension.avif",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/ai-image-extension.avif"
   },
 
   {
@@ -12556,7 +12942,9 @@ export const i2iModels = [
       }
     },
     "provider": "muapi",
-    "provider_name": "Muapi"
+    "provider_name": "Muapi",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/ai-product-shot.avif",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/ai-product-shot.avif"
   },
   {
     "id": "ai-skin-enhancer",
@@ -12567,7 +12955,9 @@ export const i2iModels = [
     "hasPrompt": false,
     "inputs": {},
     "provider": "muapi",
-    "provider_name": "Muapi"
+    "provider_name": "Muapi",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/ai-skin-enhancer.avif",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/ai-skin-enhancer.avif"
   },
   {
     "id": "ai-color-photo",
@@ -12578,7 +12968,9 @@ export const i2iModels = [
     "hasPrompt": false,
     "inputs": {},
     "provider": "muapi",
-    "provider_name": "Muapi"
+    "provider_name": "Muapi",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/ai-color-photo.avif",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/ai-color-photo.avif"
   },
   {
     "id": "flux-kontext-dev-i2i",
@@ -12628,7 +13020,9 @@ export const i2iModels = [
       }
     },
     "provider": "blackforest",
-    "provider_name": "Black Forest Labs"
+    "provider_name": "Black Forest Labs",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/flux-kontext-dev-i2i.avif",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/flux-kontext-dev-i2i.avif"
   },
   {
     "id": "ai-product-photography",
@@ -12649,7 +13043,9 @@ export const i2iModels = [
       }
     },
     "provider": "muapi",
-    "provider_name": "Muapi"
+    "provider_name": "Muapi",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/ai-product-photography.avif",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/ai-product-photography.avif"
   },
   {
     "id": "ai-ghibli-style",
@@ -12660,7 +13056,9 @@ export const i2iModels = [
     "hasPrompt": false,
     "inputs": {},
     "provider": "muapi",
-    "provider_name": "Muapi"
+    "provider_name": "Muapi",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/ai-ghibli-style.avif",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/ai-ghibli-style.avif"
   },
   {
     "id": "ai-object-eraser",
@@ -12671,7 +13069,9 @@ export const i2iModels = [
     "hasPrompt": false,
     "inputs": {},
     "provider": "muapi",
-    "provider_name": "Muapi"
+    "provider_name": "Muapi",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/ai-object-eraser.avif",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/ai-object-eraser.avif"
   },
   {
     "id": "flux-kontext-pro-i2i",
@@ -12709,7 +13109,9 @@ export const i2iModels = [
       }
     },
     "provider": "blackforest",
-    "provider_name": "Black Forest Labs"
+    "provider_name": "Black Forest Labs",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/flux-kontext-pro-i2i.avif",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/flux-kontext-pro-i2i.avif"
   },
   {
     "id": "flux-kontext-max-i2i",
@@ -12747,7 +13149,9 @@ export const i2iModels = [
       }
     },
     "provider": "blackforest",
-    "provider_name": "Black Forest Labs"
+    "provider_name": "Black Forest Labs",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/flux-kontext-max-i2i.avif",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/flux-kontext-max-i2i.avif"
   },
   {
     "id": "gpt4o-image-to-image",
@@ -12793,7 +13197,9 @@ export const i2iModels = [
       }
     },
     "provider": "openai",
-    "provider_name": "OpenAI"
+    "provider_name": "OpenAI",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/gpt4o-image-to-image.avif",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/gpt4o-image-to-image.avif"
   },
   {
     "id": "gpt4o-edit",
@@ -12838,7 +13244,9 @@ export const i2iModels = [
       }
     },
     "provider": "openai",
-    "provider_name": "OpenAI"
+    "provider_name": "OpenAI",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/gpt4o-edit.avif",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/gpt4o-edit.avif"
   },
 
   {
@@ -12860,7 +13268,9 @@ export const i2iModels = [
       }
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/bytedance-seededit.avif",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/bytedance-seededit.avif"
   },
 
 
@@ -12910,7 +13320,9 @@ export const i2iModels = [
       }
     },
     "provider": "minimax",
-    "provider_name": "Minimax"
+    "provider_name": "Minimax",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/data/minimax-01.avif",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/data/minimax-01.avif"
   },
   {
     "id": "ideogram-character",
@@ -12979,7 +13391,9 @@ export const i2iModels = [
       }
     },
     "provider": "ideogram",
-    "provider_name": "Ideogram"
+    "provider_name": "Ideogram",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/data/ideogram-02.avif",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/data/ideogram-02.avif"
   },
   {
     "id": "flux-pulid",
@@ -13014,7 +13428,9 @@ export const i2iModels = [
       }
     },
     "provider": "blackforest",
-    "provider_name": "Black Forest Labs"
+    "provider_name": "Black Forest Labs",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/data/flux-pulid.avif",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/data/flux-pulid.avif"
   },
   {
     "id": "qwen-image-edit",
@@ -13053,7 +13469,9 @@ export const i2iModels = [
       }
     },
     "provider": "alibaba",
-    "provider_name": "Alibaba"
+    "provider_name": "Alibaba",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/qwen-image.avif",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/qwen-image.avif"
   },
   {
     "id": "image-effects",
@@ -13092,7 +13510,9 @@ export const i2iModels = [
       }
     },
     "provider": "muapi",
-    "provider_name": "Muapi"
+    "provider_name": "Muapi",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/ai_effects/angel-figurine.avif",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/ai_effects/angel-figurine.avif"
   },
   {
     "id": "nano-banana-edit",
@@ -13134,7 +13554,9 @@ export const i2iModels = [
       }
     },
     "provider": "google",
-    "provider_name": "Google"
+    "provider_name": "Google",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/nano-banana.avif",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/nano-banana.avif"
   },
   {
     "id": "ideogram-v3-reframe",
@@ -13195,7 +13617,9 @@ export const i2iModels = [
       }
     },
     "provider": "ideogram",
-    "provider_name": "Ideogram"
+    "provider_name": "Ideogram",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/v3-reframe-result.avif",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/v3-reframe-result.avif"
   },
   {
     "id": "bytedance-seedream-edit-v4",
@@ -13314,7 +13738,9 @@ export const i2iModels = [
       }
     },
     "provider": "google",
-    "provider_name": "Google"
+    "provider_name": "Google",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/nano-banana-effects.avif",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/nano-banana-effects.avif"
   },
   {
     "id": "flux-kontext-effects",
@@ -13357,7 +13783,9 @@ export const i2iModels = [
       }
     },
     "provider": "blackforest",
-    "provider_name": "Black Forest Labs"
+    "provider_name": "Black Forest Labs",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/flux-kontext-default.avif",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/flux-kontext-default.avif"
   },
   {
     "id": "flux-redux",
@@ -13406,7 +13834,9 @@ export const i2iModels = [
       }
     },
     "provider": "blackforest",
-    "provider_name": "Black Forest Labs"
+    "provider_name": "Black Forest Labs",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/flux-redux-output.avif",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/flux-redux-output.avif"
   },
   {
     "id": "qwen-image-edit-plus",
@@ -13448,7 +13878,9 @@ export const i2iModels = [
       }
     },
     "provider": "alibaba",
-    "provider_name": "Alibaba"
+    "provider_name": "Alibaba",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/qwen-edit-plus.jpeg",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/qwen-edit-plus.avif"
   },
   {
     "id": "wan2.5-image-edit",
@@ -13490,7 +13922,9 @@ export const i2iModels = [
       }
     },
     "provider": "alibaba",
-    "provider_name": "Alibaba"
+    "provider_name": "Alibaba",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/wan2.5-image-edit.png",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/wan2.5-image-edit.avif"
   },
   {
     "id": "reve-image-edit",
@@ -13511,7 +13945,9 @@ export const i2iModels = [
       }
     },
     "provider": "reve",
-    "provider_name": "Reve"
+    "provider_name": "Reve",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/reve-image-edit-photo.avif",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/reve-image-edit-photo.avif"
   },
   {
     "id": "topaz-image-upscale",
@@ -13536,7 +13972,9 @@ export const i2iModels = [
       }
     },
     "provider": "openai",
-    "provider_name": "OpenAI"
+    "provider_name": "OpenAI",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/topaz-output-image.jpg",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/topaz-output-image.avif"
   },
   {
     "id": "seedvr2-image-upscale",
@@ -13560,7 +13998,9 @@ export const i2iModels = [
       }
     },
     "provider": "muapi",
-    "provider_name": "Muapi"
+    "provider_name": "Muapi",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/seedvr2-output.jpg",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/seedvr2-output.avif"
   },
   {
     "id": "qwen-image-edit-plus-lora",
@@ -13630,7 +14070,9 @@ export const i2iModels = [
       }
     },
     "provider": "alibaba",
-    "provider_name": "Alibaba"
+    "provider_name": "Alibaba",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/qwen-image-edit-plus-lora-out.jpeg",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/qwen-image-edit-plus-lora-out.avif"
   },
   {
     "id": "nano-banana-pro-edit",
@@ -13683,7 +14125,9 @@ export const i2iModels = [
       }
     },
     "provider": "google",
-    "provider_name": "Google"
+    "provider_name": "Google",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/nano-banana-2-edit-out.jpg",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/nano-banana-2-edit-out.avif"
   },
   {
     "id": "image-passthrough",
@@ -13752,7 +14196,9 @@ export const i2iModels = [
       }
     },
     "provider": "kling",
-    "provider_name": "Kling AI"
+    "provider_name": "Kling AI",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/kling-o1-edit-image.png",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/kling-o1-edit-image.avif"
   },
   {
     "id": "flux-2-dev-edit",
@@ -13794,7 +14240,9 @@ export const i2iModels = [
       }
     },
     "provider": "blackforest",
-    "provider_name": "Black Forest Labs"
+    "provider_name": "Black Forest Labs",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/flux-2-dev-edit.jpeg",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/flux-2-dev-edit.avif"
   },
   {
     "id": "flux-2-flex-edit",
@@ -13844,7 +14292,9 @@ export const i2iModels = [
       }
     },
     "provider": "blackforest",
-    "provider_name": "Black Forest Labs"
+    "provider_name": "Black Forest Labs",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/flux-2-flex-edit.png",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/flux-2-flex-edit.avif"
   },
   {
     "id": "flux-2-pro-edit",
@@ -13894,7 +14344,9 @@ export const i2iModels = [
       }
     },
     "provider": "blackforest",
-    "provider_name": "Black Forest Labs"
+    "provider_name": "Black Forest Labs",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/flux-2-pro-edit.jpg",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/flux-2-pro-edit.avif"
   },
   {
     "id": "vidu-q2-reference-to-image",
@@ -13946,7 +14398,9 @@ export const i2iModels = [
       }
     },
     "provider": "vidu",
-    "provider_name": "Vidu"
+    "provider_name": "Vidu",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/vidu-q2-reference-to-image.png",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/vidu-q2-reference-to-image.avif"
   },
   {
     "id": "bytedance-seedream-v4.5-edit",
@@ -13996,7 +14450,9 @@ export const i2iModels = [
       }
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/seedream-v4.5-edit.jpeg",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/seedream-v4.5-edit.avif"
   },
   {
     "id": "qwen-image-edit-2511",
@@ -14038,7 +14494,9 @@ export const i2iModels = [
       }
     },
     "provider": "alibaba",
-    "provider_name": "Alibaba"
+    "provider_name": "Alibaba",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/qwen-image-edit-2511.jpg",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/qwen-image-edit-2511.avif"
   },
   {
     "id": "wan2.6-image-edit",
@@ -14060,7 +14518,9 @@ export const i2iModels = [
       }
     },
     "provider": "alibaba",
-    "provider_name": "Alibaba"
+    "provider_name": "Alibaba",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/wan2.6-image-edit.png",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/wan2.6-image-edit.avif"
   },
   {
     "id": "qwen-text-to-image-2512",
@@ -14100,7 +14560,9 @@ export const i2iModels = [
       }
     },
     "provider": "alibaba",
-    "provider_name": "Alibaba"
+    "provider_name": "Alibaba",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/qwen-text-to-image-2512.jpg",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/qwen-text-to-image-2512.avif"
   },
   {
     "id": "gpt-image-2-edit",
@@ -14149,7 +14611,8 @@ export const i2iModels = [
       }
     },
     "provider": "openai",
-    "provider_name": "OpenAI"
+    "provider_name": "OpenAI",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/gpt-image-2-image-to-image.jpg"
   },
   {
     "id": "gpt-image-1.5-edit",
@@ -14195,7 +14658,9 @@ export const i2iModels = [
       }
     },
     "provider": "openai",
-    "provider_name": "OpenAI"
+    "provider_name": "OpenAI",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/gpt-image-1.5-edit.png",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/gpt-image-1.5-edit.avif"
   },
   {
     "id": "grok-imagine-image-to-image",
@@ -14216,7 +14681,9 @@ export const i2iModels = [
       }
     },
     "provider": "grok",
-    "provider_name": "xAI"
+    "provider_name": "xAI",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/grok-imagine-edit1.jpg",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/grok-imagine-edit1.avif"
   },
   {
     "id": "Api Node",
@@ -14284,7 +14751,9 @@ export const i2iModels = [
       }
     },
     "provider": "blackforest",
-    "provider_name": "Black Forest Labs"
+    "provider_name": "Black Forest Labs",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/flux-2-klein-4b-edit.jpeg",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/flux-2-klein-4b-edit.avif"
   },
   {
     "id": "flux-2-klein-9b-edit",
@@ -14322,7 +14791,9 @@ export const i2iModels = [
       }
     },
     "provider": "blackforest",
-    "provider_name": "Black Forest Labs"
+    "provider_name": "Black Forest Labs",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/flux-2-klein-9b-edit.jpeg",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/flux-2-klein-9b-edit.avif"
   },
   {
     "id": "flux-3-klein-edit-image",
@@ -14394,7 +14865,9 @@ export const i2iModels = [
       }
     },
     "provider": "blackforest",
-    "provider_name": "Black Forest Labs"
+    "provider_name": "Black Forest Labs",
+    "example_url": "https://cdn.muapi.ai/assets/0936d2cd-cef3-4ec5-8c36-2050001074d3.avif",
+    "image_url": "https://cdn.muapi.ai/assets/0936d2cd-cef3-4ec5-8c36-2050001074d3.avif"
   },
   {
     "id": "add-image-watermark",
@@ -14434,7 +14907,9 @@ export const i2iModels = [
       }
     },
     "provider": "muapi",
-    "provider_name": "Muapi"
+    "provider_name": "Muapi",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/add-image-watermark.jpg",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/add-image-watermark.avif"
   },
   {
     "id": "nano-banana-2-edit",
@@ -14510,7 +14985,9 @@ export const i2iModels = [
       }
     },
     "provider": "google",
-    "provider_name": "Google"
+    "provider_name": "Google",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/nano-banana-2.0-edit.avif",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/nano-banana-2.0-edit.avif"
   },
   {
     "id": "nano-banana-2-1-edit",
@@ -14579,7 +15056,9 @@ export const i2iModels = [
       }
     },
     "provider": "google",
-    "provider_name": "Google"
+    "provider_name": "Google",
+    "example_url": "https://cdn.muapi.ai/assets/30abf000-99d3-4a42-a281-1401a7269ba5.avif",
+    "image_url": "https://cdn.muapi.ai/assets/30abf000-99d3-4a42-a281-1401a7269ba5.avif"
   },
   {
     "id": "seedream-5.0-edit",
@@ -14628,7 +15107,9 @@ export const i2iModels = [
       }
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/seedance-v2.0-i2v.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/seedance-v2.0-i2v.avif"
   }
 ,
   {
@@ -14701,7 +15182,9 @@ export const i2iModels = [
       }
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/seedream-v4-edit.avif",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/seedream-v4-edit.avif"
   },
   {
     "id": "bytedance-seedream-v5.0-edit",
@@ -14762,7 +15245,9 @@ export const i2iModels = [
       }
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/seedream-5.0-edit.avif",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/seedream-5.0-edit.avif"
   },
   {
     "id": "qwen-image-2.0-edit",
@@ -14811,7 +15296,9 @@ export const i2iModels = [
       }
     },
     "provider": "alibaba",
-    "provider_name": "Alibaba"
+    "provider_name": "Alibaba",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/qwen-image-2.0-edit.jpg",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/qwen-image-2.0-edit.avif"
   },
   {
     "id": "qwen-image-2.0-pro-edit",
@@ -14860,7 +15347,9 @@ export const i2iModels = [
       }
     },
     "provider": "alibaba",
-    "provider_name": "Alibaba"
+    "provider_name": "Alibaba",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/qwen-image-2.0-pro-edit.jpg",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/qwen-image-2.0-pro-edit.avif"
   },
   {
     "id": "flux-2-klein-4b-turbo-edit",
@@ -14909,7 +15398,9 @@ export const i2iModels = [
       }
     },
     "provider": "blackforest",
-    "provider_name": "Black Forest Labs"
+    "provider_name": "Black Forest Labs",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/flux-2-klein-4b-edit.jpeg",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/flux-2-klein-4b-edit.avif"
   },
   {
     "id": "flux-2-klein-9b-turbo-edit",
@@ -14958,7 +15449,9 @@ export const i2iModels = [
       }
     },
     "provider": "blackforest",
-    "provider_name": "Black Forest Labs"
+    "provider_name": "Black Forest Labs",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/flux-2-klein-9b-edit.jpeg",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/flux-2-klein-9b-edit.avif"
   },
   {
     "id": "portrait-stylist",
@@ -15064,7 +15557,9 @@ export const i2iModels = [
       }
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/nano-banana-2.jpg",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/nano-banana-2.avif"
   },
   {
     "id": "wan2.7-image-edit",
@@ -15115,7 +15610,9 @@ export const i2iModels = [
       }
     },
     "provider": "alibaba",
-    "provider_name": "Alibaba"
+    "provider_name": "Alibaba",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/wan2.7-image-edit.jpg",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/wan2.7-image-edit.avif"
   },
   {
     "id": "wan2.7-image-edit-pro",
@@ -15166,7 +15663,9 @@ export const i2iModels = [
       }
     },
     "provider": "alibaba",
-    "provider_name": "Alibaba"
+    "provider_name": "Alibaba",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/wan2.7-image-edit-pro.jpg",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/wan2.7-image-edit-pro.avif"
   },
   {
     "id": "flux-2-klein-4b-edit-lora",
@@ -15250,7 +15749,9 @@ export const i2iModels = [
       }
     },
     "provider": "blackforest",
-    "provider_name": "Black Forest Labs"
+    "provider_name": "Black Forest Labs",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/flux-2-klein-4b-edit.jpeg",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/flux-2-klein-4b-edit.avif"
   },
   {
     "id": "flux-2-klein-9b-edit-lora",
@@ -15334,7 +15835,9 @@ export const i2iModels = [
       }
     },
     "provider": "blackforest",
-    "provider_name": "Black Forest Labs"
+    "provider_name": "Black Forest Labs",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/flux-2-klein-9b-edit.jpeg",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/flux-2-klein-9b-edit.avif"
   },
   {
     "id": "kling-o3-image-edit",
@@ -15407,7 +15910,9 @@ export const i2iModels = [
       }
     },
     "provider": "kling",
-    "provider_name": "Kling AI"
+    "provider_name": "Kling AI",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/kling-o3-image-edit.jpg",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/kling-o3-image-edit.avif"
   },
   {
     "id": "nano-banana-2-lite-edit",
@@ -15459,7 +15964,9 @@ export const i2iModels = [
       }
     },
     "provider": "google",
-    "provider_name": "Google"
+    "provider_name": "Google",
+    "example_url": "https://cdn.muapi.ai/assets/nano-banana-2-lite-edit.jpg",
+    "image_url": "https://cdn.muapi.ai/assets/nano-banana-2-lite-edit__1_.avif"
   },
   {
     "id": "bytedance-seedream-5.0-pro-edit",
@@ -15577,7 +16084,9 @@ export const i2iModels = [
       }
     },
     "provider": "alibaba",
-    "provider_name": "Alibaba"
+    "provider_name": "Alibaba",
+    "example_url": "https://cdn.muapi.ai/assets/image_download_7.avif",
+    "image_url": "https://cdn.muapi.ai/assets/image_download_7.avif"
   },
   {
     "id": "qwen3-pro-image-to-image",
@@ -15635,7 +16144,9 @@ export const i2iModels = [
       }
     },
     "provider": "alibaba",
-    "provider_name": "Alibaba"
+    "provider_name": "Alibaba",
+    "example_url": "https://cdn.muapi.ai/assets/image_download_5.avif",
+    "image_url": "https://cdn.muapi.ai/assets/image_download_5.avif"
   },
   {
     "id": "z-image-turbo-image-to-image-lora",
@@ -15730,7 +16241,9 @@ export const i2iModels = [
       }
     },
     "provider": "alibaba",
-    "provider_name": "Alibaba"
+    "provider_name": "Alibaba",
+    "example_url": "https://cdn.muapi.ai/assets/image_download_1.avif",
+    "image_url": "https://cdn.muapi.ai/assets/image_download_1.avif"
   },
   {
     "id": "qwen-image-edit-2511-lora",
@@ -15835,7 +16348,9 @@ export const i2iModels = [
       }
     },
     "provider": "alibaba",
-    "provider_name": "Alibaba"
+    "provider_name": "Alibaba",
+    "example_url": "https://cdn.muapi.ai/assets/image_download_30.avif",
+    "image_url": "https://cdn.muapi.ai/assets/image_download_30.avif"
   },
   {
     "id": "qwen-image-edit-lora",
@@ -15939,7 +16454,9 @@ export const i2iModels = [
       }
     },
     "provider": "alibaba",
-    "provider_name": "Alibaba"
+    "provider_name": "Alibaba",
+    "example_url": "https://cdn.muapi.ai/assets/image_download_29.avif",
+    "image_url": "https://cdn.muapi.ai/assets/image_download_29.avif"
   },
   {
     "id": "face-expression-change",
@@ -16033,7 +16550,9 @@ export const i2iModels = [
       }
     },
     "provider": "alibaba",
-    "provider_name": "Alibaba"
+    "provider_name": "Alibaba",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/qwen-image-edit-plus-lora-out.jpeg",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/qwen-image-edit-plus-lora-out.avif"
   },
   {
     "id": "muse-image-edit",
@@ -16093,7 +16612,9 @@ export const i2iModels = [
       }
     },
     "provider": "meta",
-    "provider_name": "Meta"
+    "provider_name": "Meta",
+    "example_url": "https://cdn.muapi.ai/assets/60e8d252-ced3-4f58-8357-98b912afb034.avif",
+    "image_url": "https://cdn.muapi.ai/assets/60e8d252-ced3-4f58-8357-98b912afb034.avif"
   },
 
   {
@@ -16151,9 +16672,7 @@ export const i2iModels = [
     },
     "provider": "google",
     "provider_name": "Google",
-    "description": "Generate a reusable character from a single reference image and a text description. Optionally attach a voice profile created with Gemini Omni Audio to give the character a consistent voice in future video generations.",
-    "example_url": "https://cdn.muapi.ai/assets/1df8a9c3-7c30-4fe7-bf2b-d89f2a5e40f1.avif",
-    "image_url": "https://cdn.muapi.ai/assets/1df8a9c3-7c30-4fe7-bf2b-d89f2a5e40f1.avif"
+    "description": "Generate a reusable character from a single reference image and a text description. Optionally attach a voice profile created with Gemini Omni Audio to give the character a consistent voice in future video generations."
   },
   {
     "id": "bytedance-seedream-5.0-pro-layer",
@@ -16211,8 +16730,8 @@ export const i2iModels = [
     "provider": "bytedance",
     "provider_name": "ByteDance",
     "description": "Decompose complex images into clean, editable multi-layer assets with ByteDance Seedream 5 Pro Layer Decomposition.",
-    "example_url": "https://cdn.muapi.ai/assets/9c8cc044-ed81-4990-a437-e15405ab130c.avif",
-    "image_url": "https://cdn.muapi.ai/assets/9c8cc044-ed81-4990-a437-e15405ab130c.avif"
+    "example_url": "https://cdn.muapi.ai/assets/35e6a958-67c4-4714-a480-13ef5439680b.avif",
+    "image_url": "https://cdn.muapi.ai/assets/35e6a958-67c4-4714-a480-13ef5439680b.avif"
   },
   {
     "id": "grok-imagine-image-2-edit",
@@ -16511,8 +17030,8 @@ export const i2iModels = [
     "provider": "topaz",
     "provider_name": "Topaz Labs",
     "description": "Upscale an image with Topaz's creative/generative-detail model, adding plausible new fine detail while enlarging up to 4x.",
-    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/imagemodels/topaz-upscaler.jpg",
-    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/imagemodels/topaz-upscaler.jpg"
+    "example_url": "https://cdn.muapi.ai/assets/efc4d64d-5beb-4ab5-a8a9-d989739d9807.avif",
+    "image_url": "https://cdn.muapi.ai/assets/efc4d64d-5beb-4ab5-a8a9-d989739d9807.avif"
   },
   {
     "id": "topaz-upscale-image-generative",
@@ -16672,8 +17191,8 @@ export const i2iModels = [
     "provider": "topaz",
     "provider_name": "Topaz Labs",
     "description": "Upscale an image with Topaz's Wonder/Recover generative models, reconstructing realistic fine detail, textures, and faces at high resolution.",
-    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/imagemodels/topaz-upscaler.jpg",
-    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/imagemodels/topaz-upscaler.jpg"
+    "example_url": "https://cdn.muapi.ai/assets/f3f1de24-b482-4299-8d0f-32a587ca1930.avif",
+    "image_url": "https://cdn.muapi.ai/assets/f3f1de24-b482-4299-8d0f-32a587ca1930.avif"
   },
   {
     "id": "topaz-upscale-image-precision",
@@ -16795,8 +17314,8 @@ export const i2iModels = [
     "provider": "topaz",
     "provider_name": "Topaz Labs",
     "description": "Upscale an image faithfully with Topaz's precision models (Standard/High Fidelity/CGI/Text Refine/Faces), preserving the original look while sharpening fine detail.",
-    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/imagemodels/topaz-upscaler.jpg",
-    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/imagemodels/topaz-upscaler.jpg"
+    "example_url": "https://cdn.muapi.ai/assets/e347c995-e428-46d6-b793-d49e25788417.avif",
+    "image_url": "https://cdn.muapi.ai/assets/e347c995-e428-46d6-b793-d49e25788417.avif"
   },
   {
     "id": "qwen2-1-image-to-image",
@@ -16984,8 +17503,8 @@ export const i2iModels = [
     "provider": "bytedance",
     "provider_name": "ByteDance",
     "description": "Seedream 5.0 Flash Edit is ByteDance's fast, low-cost image-to-image tier, editing or combining up to 10 reference images from a text instruction at 1K or 2K.",
-    "example_url": "https://cdn.muapi.ai/assets/fb9474e2-d72d-4179-b769-5c516622e245.avif",
-    "image_url": "https://cdn.muapi.ai/assets/fb9474e2-d72d-4179-b769-5c516622e245.avif"
+    "example_url": "https://cdn.muapi.ai/assets/39ce87ee-80d9-43de-bd3b-a0bc2aa0d0aa.avif",
+    "image_url": "https://cdn.muapi.ai/assets/39ce87ee-80d9-43de-bd3b-a0bc2aa0d0aa.avif"
   },
   {
     "id": "seedream-5.0-flash-layerize",
@@ -17043,8 +17562,8 @@ export const i2iModels = [
     "provider": "bytedance",
     "provider_name": "ByteDance",
     "description": "Decompose a composite image into a base image plus clean, separate layer assets with Seedream 5.0 Flash Layer Decomposition. Optionally target elements with prompts or <bbox> regions.",
-    "example_url": "https://cdn.muapi.ai/assets/9c8cc044-ed81-4990-a437-e15405ab130c.avif",
-    "image_url": "https://cdn.muapi.ai/assets/9c8cc044-ed81-4990-a437-e15405ab130c.avif"
+    "example_url": "https://cdn.muapi.ai/assets/34aca20a-199f-4404-8a12-0ad5b44cbb2f.avif",
+    "image_url": "https://cdn.muapi.ai/assets/34aca20a-199f-4404-8a12-0ad5b44cbb2f.avif"
   }
 ,
 {
@@ -17153,9 +17672,7 @@ export const i2iModels = [
   "imageField": "image_url",
   "imageOptional": false,
   "provider": "google",
-  "provider_name": "Google",
-  "example_url": "https://cdn.muapi.ai/outputs/1343723e9655485e95a71ba55b652732.jpg",
-  "image_url": "https://cdn.muapi.ai/outputs/1343723e9655485e95a71ba55b652732.jpg"
+  "provider_name": "Google"
 },
 {
   "id": "flux-3-image-to-image",
@@ -17227,9 +17744,7 @@ export const i2iModels = [
   "maxImages": 4,
   "imageOptional": false,
   "provider": "blackforest",
-  "provider_name": "Black Forest Labs",
-  "example_url": "https://cdn.muapi.ai/assets/fa0367e9-beb6-4927-bf81-741170302e37.avif",
-  "image_url": "https://cdn.muapi.ai/assets/fa0367e9-beb6-4927-bf81-741170302e37.avif"
+  "provider_name": "Black Forest Labs"
 },
 {
   "id": "wan3.0-image-edit",
@@ -17397,8 +17912,8 @@ export const i2iModels = [
   "imageOptional": false,
   "provider": "openai",
   "provider_name": "OpenAI",
-  "example_url": "https://cdn.muapi.ai/assets/dc2079a3-b9d9-4654-86d6-81974fa9d0f1.avif",
-  "image_url": "https://cdn.muapi.ai/assets/dc2079a3-b9d9-4654-86d6-81974fa9d0f1.avif"
+  "example_url": "https://cdn.muapi.ai/assets/4b744d33-9ee6-4157-bc53-844eca7d1a88.avif",
+  "image_url": "https://cdn.muapi.ai/assets/4b744d33-9ee6-4157-bc53-844eca7d1a88.avif"
 },
 {
   "id": "gpt-image-2.6-sunburst-image-to-image",
@@ -17528,8 +18043,8 @@ export const i2iModels = [
   "imageOptional": false,
   "provider": "openai",
   "provider_name": "OpenAI",
-  "example_url": "https://cdn.muapi.ai/assets/17776e8a-5679-4c77-9db6-f24025642bdf.avif",
-  "image_url": "https://cdn.muapi.ai/assets/17776e8a-5679-4c77-9db6-f24025642bdf.avif"
+  "example_url": "https://cdn.muapi.ai/assets/0dcf836b-2c95-4db3-a32b-61b68740306e.avif",
+  "image_url": "https://cdn.muapi.ai/assets/0dcf836b-2c95-4db3-a32b-61b68740306e.avif"
 }
 ,
   {
@@ -17831,6 +18346,7 @@ export const i2vModels = [
     "family": "effects",
     "imageField": "image_url",
     "hasPrompt": true,
+    "promptRequired": true,
     "inputs": {
       "prompt": {
         "type": "string",
@@ -17960,7 +18476,9 @@ export const i2vModels = [
       }
     },
     "provider": "muapi",
-    "provider_name": "Muapi"
+    "provider_name": "Muapi",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/videos/186/574629063902/c10717ee-2830-41d8-946d-61b5b0e9e8c9.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/ai-video-effects.avif"
   },
   {
     "id": "seedance-2.6-spicy-image-to-video",
@@ -18039,7 +18557,9 @@ export const i2vModels = [
       }
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "image_url": "https://cdn.muapi.ai/assets/b9ab0ae9-fe57-4792-968d-6987f5975d75.avif",
+    "example_url": "https://cdn.muapi.ai/assets/b9ab0ae9-fe57-4792-968d-6987f5975d75.avif"
   },
   {
     "id": "happywan-spicy-image-to-video",
@@ -18121,7 +18641,9 @@ export const i2vModels = [
       }
     },
     "provider": "muapi",
-    "provider_name": "MuAPI"
+    "provider_name": "MuAPI",
+    "image_url": "https://cdn.muapi.ai/assets/aecebab9-1721-4790-99a2-42ecb99830f1.avif",
+    "example_url": "https://cdn.muapi.ai/assets/aecebab9-1721-4790-99a2-42ecb99830f1.avif"
   },
   {
     "id": "motion-controls",
@@ -18130,6 +18652,7 @@ export const i2vModels = [
     "family": "effects",
     "imageField": "image_url",
     "hasPrompt": true,
+    "promptRequired": true,
     "inputs": {
       "prompt": {
         "type": "string",
@@ -18242,7 +18765,9 @@ export const i2vModels = [
       }
     },
     "provider": "muapi",
-    "provider_name": "Muapi"
+    "provider_name": "Muapi",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/videos/186/682836289527/23490425-839b-4049-b4f1-ff58ee27f91a.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/motion-controls.avif"
   },
   {
     "id": "vfx",
@@ -18251,6 +18776,7 @@ export const i2vModels = [
     "family": "effects",
     "imageField": "image_url",
     "hasPrompt": true,
+    "promptRequired": true,
     "inputs": {
       "prompt": {
         "type": "string",
@@ -18325,7 +18851,9 @@ export const i2vModels = [
       }
     },
     "provider": "muapi",
-    "provider_name": "Muapi"
+    "provider_name": "Muapi",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/videos/186/224655648893/08b5cfa6-a03f-4c44-8a8e-f70f33a8ae3b.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/vfx.avif"
   },
   {
     "id": "veo3-image-to-video",
@@ -18358,7 +18886,9 @@ export const i2vModels = [
       }
     },
     "provider": "google",
-    "provider_name": "Google"
+    "provider_name": "Google",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/videos/186/484225725490/cbaa8bf2-f533-4eec-a039-5f4733c0c670.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/veo3-image-to-video.avif"
   },
   {
     "id": "veo3-fast-image-to-video",
@@ -18391,7 +18921,9 @@ export const i2vModels = [
       }
     },
     "provider": "google",
-    "provider_name": "Google"
+    "provider_name": "Google",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/videos/186/974204505964/4e7ccbbe-dde1-4b1f-b31a-9b2ce6402c37.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/veo3-fast-image-to-video.avif"
   },
   {
     "id": "runway-image-to-video",
@@ -18448,7 +18980,9 @@ export const i2vModels = [
       }
     },
     "provider": "runway",
-    "provider_name": "RunwayML"
+    "provider_name": "RunwayML",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/videos/186/183586710774/8d9fa8a2-19d7-4c7f-ae97-57ec7aca0370.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/runway-image-to-video.avif"
   },
   {
     "id": "wan2.1-image-to-video",
@@ -18513,7 +19047,9 @@ export const i2vModels = [
       }
     },
     "provider": "alibaba",
-    "provider_name": "Alibaba"
+    "provider_name": "Alibaba",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/videos/186/250971757111/a770b967-ee8c-40fc-9032-b43ec9b4d95a.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/wan2.1-image-to-video.avif"
   },
 
   {
@@ -18547,7 +19083,9 @@ export const i2vModels = [
       }
     },
     "provider": "hunyuan",
-    "provider_name": "Hunyuan"
+    "provider_name": "Hunyuan",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/videos/186/418766878810/6a8eb9b0-9421-4de8-bcf4-4217336f7f80.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/hunyuan-image-to-video.avif"
   },
   {
     "id": "kling-v2.1-master-i2v",
@@ -18592,7 +19130,9 @@ export const i2vModels = [
       }
     },
     "provider": "kling",
-    "provider_name": "Kling AI"
+    "provider_name": "Kling AI",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/videos/186/531427433672/997d67c0-e55d-455c-bafc-6fef7be6f0c3.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/kling-v2.1-master-i2v.avif"
   },
   {
     "id": "kling-v2.1-standard-i2v",
@@ -18637,7 +19177,9 @@ export const i2vModels = [
       }
     },
     "provider": "kling",
-    "provider_name": "Kling AI"
+    "provider_name": "Kling AI",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/videos/186/960027578737/38469c9c-de09-4549-af93-ed54bfdb06e8.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/kling-v2.1-standard-i2v.avif"
   },
   {
     "id": "kling-v2.1-pro-i2v",
@@ -18683,7 +19225,9 @@ export const i2vModels = [
       }
     },
     "provider": "kling",
-    "provider_name": "Kling AI"
+    "provider_name": "Kling AI",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/videos/186/870174106372/73e33cd5-af1a-452b-9865-45bd0322b7ff.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/kling-v2.1-pro-i2v.avif"
   },
   {
     "id": "wan2.2-image-to-video",
@@ -18749,7 +19293,9 @@ export const i2vModels = [
       }
     },
     "provider": "alibaba",
-    "provider_name": "Alibaba"
+    "provider_name": "Alibaba",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/videos/186/281496147990/31f2761a-4b6e-41cd-930a-5a04e0dc96c4.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/wan2.2-image-to-video.avif"
   },
   {
     "id": "runway-act-two-i2v",
@@ -18776,7 +19322,9 @@ export const i2vModels = [
       }
     },
     "provider": "runway",
-    "provider_name": "Runway"
+    "provider_name": "Runway",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/runway-act-two-i2v.avif",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/runway-act-two-i2v.avif"
   },
   {
     "id": "pixverse-v4.5-i2v",
@@ -18847,7 +19395,9 @@ export const i2vModels = [
       }
     },
     "provider": "pixverse",
-    "provider_name": "Pixverse"
+    "provider_name": "Pixverse",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/videos/186/388755914495/ef6378ba-2bbc-426d-a5a0-8c3c97f5282d.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/pixverse-v4.5-i2v.avif"
   },
   {
     "id": "vidu-v2.0-i2v",
@@ -18904,7 +19454,9 @@ export const i2vModels = [
       }
     },
     "provider": "vidu",
-    "provider_name": "Vidu"
+    "provider_name": "Vidu",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/videos/186/239380458012/acdb6e79-792a-48ab-8b85-feec213be770.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/vidu-v2.0-i2v.avif"
   },
   {
     "id": "vidu-q1-reference",
@@ -18940,7 +19492,9 @@ export const i2vModels = [
       }
     },
     "provider": "vidu",
-    "provider_name": "Vidu"
+    "provider_name": "Vidu",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/185daeea-b73f-4302-9073-1e65fcd36256.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/vidu-q1.avif"
   },
   {
     "id": "minimax-hailuo-02-standard-i2v",
@@ -18985,7 +19539,9 @@ export const i2vModels = [
       }
     },
     "provider": "minimax",
-    "provider_name": "Minimax"
+    "provider_name": "Minimax",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/videos/186/631225168717/a9d45bda-834f-4ab2-ae0e-f4f84459858d.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/hailuo-std-i2v.avif"
   },
   {
     "id": "minimax-hailuo-02-pro-i2v",
@@ -19028,7 +19584,9 @@ export const i2vModels = [
       }
     },
     "provider": "minimax",
-    "provider_name": "Minimax"
+    "provider_name": "Minimax",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/videos/186/581605510849/2eefc4a0-2ae0-4a0c-a99d-a7d83a6730a2.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/hailuo-pro-i2v.avif"
   },
   {
     "id": "video-effects",
@@ -19090,7 +19648,9 @@ export const i2vModels = [
       }
     },
     "provider": "muapi",
-    "provider_name": "Muapi"
+    "provider_name": "Muapi",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/balloon-flyaway.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/balloon-flyaway.avif"
   },
   {
     "id": "seedance-lite-i2v",
@@ -19143,7 +19703,9 @@ export const i2vModels = [
       }
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/videos/186/925687405661/a0228481-f020-4bcf-93ff-ab01cdc2b997.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/seedance-lite-i2v.avif"
   },
   {
     "id": "seedance-pro-i2v",
@@ -19194,7 +19756,9 @@ export const i2vModels = [
       }
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/videos/186/247602629572/fba45c48-3dfd-47a5-9ff0-e309516197b7.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/seedance-pro-i2v.avif"
   },
   {
     "id": "pixverse-v5-i2v",
@@ -19254,7 +19818,9 @@ export const i2vModels = [
       }
     },
     "provider": "pixverse",
-    "provider_name": "Pixverse"
+    "provider_name": "Pixverse",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/pixverse-v5-i2v.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/pixverse-v5-i2v.avif"
   },
   {
     "id": "seedance-lite-reference-video",
@@ -19298,7 +19864,9 @@ export const i2vModels = [
       }
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/seedance-reference-video.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/seedance-lite-ref-video.avif"
   },
   {
     "id": "wan2.1-reference-video",
@@ -19353,7 +19921,9 @@ export const i2vModels = [
       }
     },
     "provider": "alibaba",
-    "provider_name": "Alibaba"
+    "provider_name": "Alibaba",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/wan21-result.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/wan21-thumbnail.avif"
   },
   {
     "id": "kling-v2.5-turbo-pro-i2v",
@@ -19386,7 +19956,9 @@ export const i2vModels = [
       }
     },
     "provider": "kling",
-    "provider_name": "Kling AI"
+    "provider_name": "Kling AI",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/kling-turbo-pro-i2v.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/kling-turbo-pro-i2v.avif"
   },
   {
     "id": "wan2.5-image-to-video",
@@ -19432,7 +20004,9 @@ export const i2vModels = [
       }
     },
     "provider": "alibaba",
-    "provider_name": "Alibaba"
+    "provider_name": "Alibaba",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/wan2.5-image-to-video.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/wan2.5-image-to-video.avif"
   },
   {
     "id": "wan2.5-image-to-video-fast",
@@ -19477,7 +20051,9 @@ export const i2vModels = [
       }
     },
     "provider": "alibaba",
-    "provider_name": "Alibaba"
+    "provider_name": "Alibaba",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/wan2.5-image-to-video-fast.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/wan2.5-image-to-video-fast.avif"
   },
   {
     "id": "openai-sora-2-image-to-video",
@@ -19525,7 +20101,9 @@ export const i2vModels = [
       }
     },
     "provider": "openai",
-    "provider_name": "OpenAI"
+    "provider_name": "OpenAI",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/openai-sora-2-i2v.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/openai-sora-2-i2v.avif"
   },
   {
     "id": "ovi-image-to-video",
@@ -19546,7 +20124,9 @@ export const i2vModels = [
       }
     },
     "provider": "muapi",
-    "provider_name": "Muapi"
+    "provider_name": "Muapi",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/ovi-image-to-video.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/ovi-image-to-video.avif"
   },
   {
     "id": "openai-sora-2-pro-image-to-video",
@@ -19605,7 +20185,9 @@ export const i2vModels = [
       }
     },
     "provider": "openai",
-    "provider_name": "OpenAI"
+    "provider_name": "OpenAI",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/sora-2-pro-i2v.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/sora-2-pro-i2v.avif"
   },
   {
     "id": "leonardoai-motion-2.0",
@@ -19637,7 +20219,9 @@ export const i2vModels = [
       }
     },
     "provider": "leonardoai",
-    "provider_name": "Leonardo AI"
+    "provider_name": "Leonardo AI",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/leonardoai-motion-2.0.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/leonardoai-motion-2.0.avif"
   },
   {
     "id": "veo3.1-image-to-video",
@@ -19693,7 +20277,9 @@ export const i2vModels = [
       }
     },
     "provider": "google",
-    "provider_name": "Google"
+    "provider_name": "Google",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/veo3.1-image-to-video.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/veo3.1-image-to-video.avif"
   },
   {
     "id": "veo3.1-fast-image-to-video",
@@ -19749,7 +20335,9 @@ export const i2vModels = [
       }
     },
     "provider": "google",
-    "provider_name": "Google"
+    "provider_name": "Google",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/veo3.1-fast-image-to-video.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/veo3.1-fast-image-to-video.avif"
   },
   {
     "id": "veo3.1-lite-image-to-video",
@@ -19802,7 +20390,9 @@ export const i2vModels = [
       }
     },
     "provider": "google",
-    "provider_name": "Google"
+    "provider_name": "Google",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/veo3.1-lite-image-to-video.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/veo3.1-lite-image-to-video.avif"
   },
   {
     "id": "veo3.1-reference-to-video",
@@ -19854,7 +20444,9 @@ export const i2vModels = [
       }
     },
     "provider": "google",
-    "provider_name": "Google"
+    "provider_name": "Google",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/veo3.1-reference-to-video.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/veo3.1-reference-to-video.avif"
   },
   {
     "id": "seedance-pro-i2v-fast",
@@ -19905,7 +20497,9 @@ export const i2vModels = [
       }
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/seedance-pro-fast-i2v.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/seedance-pro-fast-i2v.avif"
   },
   {
     "id": "ltx-2-pro-image-to-video",
@@ -19940,7 +20534,9 @@ export const i2vModels = [
       "generate_audio": LTX_GENERATE_AUDIO_INPUT
     },
     "provider": "lightricks",
-    "provider_name": "Lightricks"
+    "provider_name": "Lightricks",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/ltx-2-pro-i2v.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/ltx-2-pro-i2v.avif"
   },
   {
     "id": "ltx-2-fast-image-to-video",
@@ -19980,7 +20576,9 @@ export const i2vModels = [
       "generate_audio": LTX_GENERATE_AUDIO_INPUT
     },
     "provider": "lightricks",
-    "provider_name": "Lightricks"
+    "provider_name": "Lightricks",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/ltx-2-fast-i2v.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/ltx-2-fast-i2v.avif"
   },
   {
     "id": "vidu-q2-reference",
@@ -20054,7 +20652,9 @@ export const i2vModels = [
       }
     },
     "provider": "vidu",
-    "provider_name": "Vidu"
+    "provider_name": "Vidu",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/vidu-q2-reference.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/vidu-q2-reference.avif"
   },
   {
     "id": "vidu-q2-turbo-start-end-video",
@@ -20118,7 +20718,9 @@ export const i2vModels = [
       }
     },
     "provider": "vidu",
-    "provider_name": "Vidu"
+    "provider_name": "Vidu",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/vidu-q2-turbo.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/vidu-q2-turbo.avif"
   },
   {
     "id": "vidu-q2-pro-start-end-video",
@@ -20183,7 +20785,9 @@ export const i2vModels = [
       }
     },
     "provider": "vidu",
-    "provider_name": "Vidu"
+    "provider_name": "Vidu",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/vidu-q2-turbo.avif",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/vidu-q2-pro.mp4"
   },
   {
     "id": "minimax-hailuo-2.3-pro-i2v",
@@ -20216,7 +20820,9 @@ export const i2vModels = [
       }
     },
     "provider": "minimax",
-    "provider_name": "Minimax"
+    "provider_name": "Minimax",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/hailuo-2.3-pro-i2v.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/hailuo-2.3-pro-i2v.avif"
   },
   {
     "id": "minimax-hailuo-2.3-standard-i2v",
@@ -20250,7 +20856,9 @@ export const i2vModels = [
       }
     },
     "provider": "minimax",
-    "provider_name": "Minimax"
+    "provider_name": "Minimax",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/hailuo-2.3-standard-i2v.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/hailuo-2.3-standard-i2v.avif"
   },
   {
     "id": "minimax-hailuo-2.3-fast",
@@ -20291,7 +20899,9 @@ export const i2vModels = [
       }
     },
     "provider": "minimax",
-    "provider_name": "Minimax"
+    "provider_name": "Minimax",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/hailuo-2.3-fast.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/hailuo-2.3-fast.avif"
   },
   {
     "id": "kling-v2.5-turbo-std-i2v",
@@ -20324,7 +20934,9 @@ export const i2vModels = [
       }
     },
     "provider": "kling",
-    "provider_name": "Kling AI"
+    "provider_name": "Kling AI",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/kling-v25-turbo-standard-video.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/kling-v25-turbo-standard-thumbnail.avif"
   },
   {
     "id": "grok-imagine-image-to-video",
@@ -20351,7 +20963,9 @@ export const i2vModels = [
       "duration": GROK_DURATION_INPUT
     },
     "provider": "grok",
-    "provider_name": "xAI"
+    "provider_name": "xAI",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/grok-imagine.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/grok-imagine.avif"
   },
   {
     "id": "kling-o1-image-to-video",
@@ -20397,7 +21011,9 @@ export const i2vModels = [
       }
     },
     "provider": "kling",
-    "provider_name": "Kling AI"
+    "provider_name": "Kling AI",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/kling-o1-image-to-video.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/kling-o1-image-to-video.avif"
   },
   {
     "id": "kling-o1-reference-to-video",
@@ -20449,7 +21065,9 @@ export const i2vModels = [
       "keep_original_sound": KLING_KEEP_SOUND_INPUT
     },
     "provider": "kling",
-    "provider_name": "Kling AI"
+    "provider_name": "Kling AI",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/kling-o1-reference-to-video.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/kling-o1-reference-to-video.avif"
   },
   {
     "id": "kling-v2.6-pro-i2v",
@@ -20484,7 +21102,9 @@ export const i2vModels = [
       "sound": KLING_SOUND_INPUT
     },
     "provider": "kling",
-    "provider_name": "Kling AI"
+    "provider_name": "Kling AI",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/kling-v2.6-pro-i2v.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/kling-v2.6-pro-i2v.avif"
   },
   {
     "id": "pixverse-v5.5-i2v",
@@ -20557,7 +21177,9 @@ export const i2vModels = [
       }
     },
     "provider": "pixverse",
-    "provider_name": "Pixverse"
+    "provider_name": "Pixverse",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/pixverse-v5.5-i2v.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/pixverse-v5.5-i2v.avif"
   },
   {
     "id": "wan2.2-spicy-image-to-video",
@@ -20602,7 +21224,9 @@ export const i2vModels = [
       }
     },
     "provider": "alibaba",
-    "provider_name": "Alibaba"
+    "provider_name": "Alibaba",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/wan2.2-spicy-i2v.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/wan2.2-spicy-i2v.avif"
   },
   {
     "id": "wan2.6-image-to-video",
@@ -20660,7 +21284,9 @@ export const i2vModels = [
       }
     },
     "provider": "alibaba",
-    "provider_name": "Alibaba"
+    "provider_name": "Alibaba",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/wan2.6-image-to-video.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/wan2.6-image-to-video.avif"
   },
   {
     "id": "kling-o1-standard-image-to-video",
@@ -20695,7 +21321,9 @@ export const i2vModels = [
       }
     },
     "provider": "kling",
-    "provider_name": "Kling AI"
+    "provider_name": "Kling AI",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/kling-o1-image-to-video.avif",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/kling-o1-standard-image-to-video.mp4"
   },
   {
     "id": "kling-o1-standard-reference-to-video",
@@ -20746,7 +21374,9 @@ export const i2vModels = [
       }
     },
     "provider": "kling",
-    "provider_name": "Kling AI"
+    "provider_name": "Kling AI",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/kling-o1-standard-reference-to-video.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/kling-o1-standard-reference-to-video.avif"
   },
   {
     "id": "seedance-v1.5-pro-i2v",
@@ -20822,7 +21452,9 @@ export const i2vModels = [
       }
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/seedance-v1.5-pro-i2v.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/seedance-v1.5-pro-i2v.avif"
   },
   {
     "id": "seedance-v1.5-pro-i2v-fast",
@@ -20897,7 +21529,9 @@ export const i2vModels = [
       }
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/seedance-v1.5-pro-i2v-fast.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/seedance-v1.5-pro-i2v-fast.avif"
   },
   {
     "id": "ltx-2-19b-image-to-video",
@@ -20941,7 +21575,9 @@ export const i2vModels = [
       }
     },
     "provider": "lightricks",
-    "provider_name": "Lightricks"
+    "provider_name": "Lightricks",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/ltx-2-pro-i2v.avif",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/ltx-2-pro-i2v.mp4"
   },
   {
     "id": "kling-v3.0-omni-standard-image-to-video",
@@ -21007,7 +21643,9 @@ export const i2vModels = [
       }
     },
     "provider": "kling",
-    "provider_name": "Kling AI"
+    "provider_name": "Kling AI",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/kling-v3.0-omni-standard-image-to-video.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/kling-v3.0-omni-standard-image-to-video.avif"
   },
   {
     "id": "kling-v3.0-omni-pro-image-to-video",
@@ -21073,7 +21711,9 @@ export const i2vModels = [
       }
     },
     "provider": "kling",
-    "provider_name": "Kling AI"
+    "provider_name": "Kling AI",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/kling-v3.0-omni-pro-image-to-video.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/kling-v3.0-omni-pro-image-to-video.avif"
   },
   {
     "id": "kling-v3.0-omni-4k-image-to-video",
@@ -21132,7 +21772,9 @@ export const i2vModels = [
       }
     },
     "provider": "kling",
-    "provider_name": "Kling AI"
+    "provider_name": "Kling AI",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/kling-v3.0-omni-pro-image-to-video.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/kling-v3.0-omni-pro-image-to-video.avif"
   },
   {
     "id": "kling-v3.0-pro-image-to-video",
@@ -21168,7 +21810,9 @@ export const i2vModels = [
       "generate_audio": KLING_AUDIO_INPUT
     },
     "provider": "kling",
-    "provider_name": "Kling AI"
+    "provider_name": "Kling AI",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/kling-v3.0-standard-image-to-video.avif",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/kling-v3.0-pro-image-to-video.mp4"
   },
   {
     "id": "kling-v3.0-standard-image-to-video",
@@ -21204,7 +21848,9 @@ export const i2vModels = [
       "generate_audio": KLING_AUDIO_INPUT
     },
     "provider": "kling",
-    "provider_name": "Kling AI"
+    "provider_name": "Kling AI",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/kling-v3.0-standard-image-to-video.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/kling-v3.0-standard-image-to-video.avif"
   },
   {
     "id": "seedance-v2.0-i2v",
@@ -21260,7 +21906,9 @@ export const i2vModels = [
       }
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/seedance-v2.0-i2v.avif",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/seedance-v2.0-i2v.mp4"
   }
 ,
   {
@@ -21326,7 +21974,9 @@ export const i2vModels = [
       }
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/seedance-v2.0-i2v.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/seedance-v2.0-i2v.avif"
   },
   {
     "id": "ltx-2.3-image-to-video",
@@ -21387,7 +22037,9 @@ export const i2vModels = [
       }
     },
     "provider": "lightricks",
-    "provider_name": "Lightricks"
+    "provider_name": "Lightricks",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/ltx-2.3-image-to-video.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/ltx-2.3-image-to-video.avif"
   },
 
   {
@@ -21459,7 +22111,9 @@ export const i2vModels = [
       }
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/videos/186/574629063902/c10717ee-2830-41d8-946d-61b5b0e9e8c9.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/ai-video-effects.avif"
   },
   {
     "id": "seedance-2-omni-reference",
@@ -21555,7 +22209,9 @@ export const i2vModels = [
       }
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/seedance-v2.0-omni-reference.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/seedance-v2.0-omni-reference-in.avif"
   },
   {
     "id": "pixverse-v6-i2v",
@@ -21633,7 +22289,9 @@ export const i2vModels = [
       }
     },
     "provider": "pixverse",
-    "provider_name": "Pixverse"
+    "provider_name": "Pixverse",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/pixverse-v6-i2v.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/pixverse-v6-i2v.avif"
   },
   {
     "id": "pixverse-v6-transition",
@@ -21752,7 +22410,9 @@ export const i2vModels = [
       }
     },
     "provider": "pixverse",
-    "provider_name": "Pixverse"
+    "provider_name": "Pixverse",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/pixverse-v6-transition.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/pixverse-v6-transition.avif"
   },
   {
     "id": "wan2.7-image-to-video",
@@ -21825,7 +22485,9 @@ export const i2vModels = [
       }
     },
     "provider": "alibaba",
-    "provider_name": "Alibaba"
+    "provider_name": "Alibaba",
+    "example_url": "https://cdn.muapi.ai/assets/d4823873-0cfb-4f76-bd52-88f2d70514bc.avif",
+    "image_url": "https://cdn.muapi.ai/assets/d4823873-0cfb-4f76-bd52-88f2d70514bc.avif"
   },
   {
     "id": "wan2.7-reference-to-video",
@@ -21923,7 +22585,9 @@ export const i2vModels = [
       }
     },
     "provider": "alibaba",
-    "provider_name": "Alibaba"
+    "provider_name": "Alibaba",
+    "example_url": "https://cdn.muapi.ai/assets/0ac9c55e-7c84-4f8d-a997-c29c64afeb83.avif",
+    "image_url": "https://cdn.muapi.ai/assets/0ac9c55e-7c84-4f8d-a997-c29c64afeb83.avif"
   },
   {
     "id": "seedance-2-i2v-480p",
@@ -21992,7 +22656,9 @@ export const i2vModels = [
       }
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/seedance-v2.0-i2v.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/seedance-v2.0-i2v.avif"
   },
   {
     "id": "seedance-2-omni-reference-480p",
@@ -22086,7 +22752,9 @@ export const i2vModels = [
       }
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/427ceadb-a987-489a-8f3f-73c16bcc6690.avif",
+    "image_url": "https://cdn.muapi.ai/assets/427ceadb-a987-489a-8f3f-73c16bcc6690.avif"
   },
   {
     "id": "seedance-2-image-to-video",
@@ -22148,7 +22816,9 @@ export const i2vModels = [
       "high_bitrate": SEEDANCE_HIGH_BITRATE_INPUT
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/seedance-v2.0-t2v.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/seedance-v2.0-t2v.avif"
   },
   {
     "id": "seedance-2-image-to-video-fast",
@@ -22210,7 +22880,9 @@ export const i2vModels = [
       "high_bitrate": SEEDANCE_HIGH_BITRATE_INPUT
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/seedance-v2.0-i2v.avif",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/seedance-v2.0-i2v.avif"
   },
   {
     "id": "seedance-2-first-last-frame",
@@ -22273,7 +22945,9 @@ export const i2vModels = [
       "high_bitrate": SEEDANCE_HIGH_BITRATE_INPUT
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/b300e34a-5c84-4e5f-9c55-71738b3b7751.avif",
+    "image_url": "https://cdn.muapi.ai/assets/b300e34a-5c84-4e5f-9c55-71738b3b7751.avif"
   },
   {
     "id": "seedance-2-first-last-frame-fast",
@@ -22338,7 +23012,9 @@ export const i2vModels = [
       "high_bitrate": SEEDANCE_HIGH_BITRATE_INPUT
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/seedance-v2.0-i2v.avif",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/seedance-v2.0-i2v.avif"
   },
   {
     "id": "seedance-2-omni-reference-no-video",
@@ -22410,7 +23086,9 @@ export const i2vModels = [
       }
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/9a070395-134b-40e7-9f04-90271f1bb529.avif",
+    "image_url": "https://cdn.muapi.ai/assets/9a070395-134b-40e7-9f04-90271f1bb529.avif"
   },
   {
     "id": "seedance-2-omni-reference-no-video-fast",
@@ -22482,7 +23160,9 @@ export const i2vModels = [
       }
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/bc0168b8-2b8a-4119-b519-70ef496294e7.avif",
+    "image_url": "https://cdn.muapi.ai/assets/bc0168b8-2b8a-4119-b519-70ef496294e7.avif"
   },
   {
     "id": "seedance-2-vip-image-to-video",
@@ -22550,7 +23230,9 @@ export const i2vModels = [
       }
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/seedance-v2.0-t2v.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/seedance-v2.0-t2v.avif"
   },
   {
     "id": "seedance-2-vip-image-to-video-fast",
@@ -22618,7 +23300,9 @@ export const i2vModels = [
       }
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/e80e574a-b31f-4f5a-9d5c-a29b308a5a16.avif",
+    "image_url": "https://cdn.muapi.ai/assets/e80e574a-b31f-4f5a-9d5c-a29b308a5a16.avif"
   },
   {
     "id": "seedance-2-vip-first-last-frame",
@@ -22689,7 +23373,9 @@ export const i2vModels = [
       }
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/aa6938dc-410b-4de1-8137-1afe530a723e.avif",
+    "image_url": "https://cdn.muapi.ai/assets/aa6938dc-410b-4de1-8137-1afe530a723e.avif"
   },
   {
     "id": "seedance-2-vip-first-last-frame-fast",
@@ -22760,7 +23446,9 @@ export const i2vModels = [
       }
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/fbc9f6fa-4ef6-44f6-9962-0f60279f163d.avif",
+    "image_url": "https://cdn.muapi.ai/assets/fbc9f6fa-4ef6-44f6-9962-0f60279f163d.avif"
   },
   {
     "id": "seedance-2-vip-omni-reference",
@@ -22846,7 +23534,9 @@ export const i2vModels = [
       "high_bitrate": SEEDANCE_HIGH_BITRATE_INPUT
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/2ebc8932-8698-4adc-a3bf-ea2dc624ad68.avif",
+    "image_url": "https://cdn.muapi.ai/assets/2ebc8932-8698-4adc-a3bf-ea2dc624ad68.avif"
   },
   {
     "id": "seedance-2-vip-omni-reference-fast",
@@ -22932,7 +23622,9 @@ export const i2vModels = [
       "high_bitrate": SEEDANCE_HIGH_BITRATE_INPUT
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/75c82e2e-3772-4289-9f7b-2cb794643bea.avif",
+    "image_url": "https://cdn.muapi.ai/assets/75c82e2e-3772-4289-9f7b-2cb794643bea.avif"
   },
   {
     "id": "happy-horse-1-image-to-video-1080p",
@@ -22992,7 +23684,9 @@ export const i2vModels = [
       }
     },
     "provider": "happy-horse",
-    "provider_name": "Happy Horse"
+    "provider_name": "Happy Horse",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/happy-horse-1-image-to-video-1080p.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/happy-horse-1-image-to-video-1080p.avif"
   },
   {
     "id": "happy-horse-1-image-to-video-720p",
@@ -23052,7 +23746,9 @@ export const i2vModels = [
       }
     },
     "provider": "happy-horse",
-    "provider_name": "Happy Horse"
+    "provider_name": "Happy Horse",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/happy-horse-1-image-to-video-720p.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/happy-horse-1-image-to-video-720p.avif"
   },
   {
     "id": "veo-4-image-to-video",
@@ -23109,7 +23805,9 @@ export const i2vModels = [
       }
     },
     "provider": "google",
-    "provider_name": "Google"
+    "provider_name": "Google",
+    "example_url": "https://cdn.muapi.ai/assets/a938c9e8-b713-47a5-8808-da9bc28c4bbd.avif",
+    "image_url": "https://cdn.muapi.ai/assets/a938c9e8-b713-47a5-8808-da9bc28c4bbd.avif"
   },
   {
     "id": "seedance-2-vip-image-to-video-1080p",
@@ -23171,7 +23869,9 @@ export const i2vModels = [
       "high_bitrate": SEEDANCE_HIGH_BITRATE_INPUT
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/seedance-v2.0-i2v.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/seedance-v2.0-i2v.avif"
   },
   {
     "id": "seedance-2-vip-image-to-video-fast-1080p",
@@ -23233,7 +23933,9 @@ export const i2vModels = [
       "high_bitrate": SEEDANCE_HIGH_BITRATE_INPUT
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/seedance-v2.0-i2v.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/seedance-v2.0-i2v.avif"
   },
   {
     "id": "seedance-2-vip-omni-reference-1080p",
@@ -23319,7 +24021,9 @@ export const i2vModels = [
       "high_bitrate": SEEDANCE_HIGH_BITRATE_INPUT
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/6bbf8a8f-4f29-4a8a-b1b2-dde79585f054.avif",
+    "image_url": "https://cdn.muapi.ai/assets/6bbf8a8f-4f29-4a8a-b1b2-dde79585f054.avif"
   },
   {
     "id": "seedance-2-vip-omni-reference-fast-1080p",
@@ -23405,7 +24109,9 @@ export const i2vModels = [
       "high_bitrate": SEEDANCE_HIGH_BITRATE_INPUT
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/8b7cc4ba-22d6-4f76-b1bc-6573e5a8e9ed.avif",
+    "image_url": "https://cdn.muapi.ai/assets/8b7cc4ba-22d6-4f76-b1bc-6573e5a8e9ed.avif"
   },
   {
     "id": "seedance-2-vip-first-last-frame-1080p",
@@ -23468,7 +24174,9 @@ export const i2vModels = [
       "high_bitrate": SEEDANCE_HIGH_BITRATE_INPUT
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/d292a391-66c0-46ca-833a-99afeaf2d720.avif",
+    "image_url": "https://cdn.muapi.ai/assets/d292a391-66c0-46ca-833a-99afeaf2d720.avif"
   },
   {
     "id": "kling-v3.0-4k-image-to-video",
@@ -23524,7 +24232,9 @@ export const i2vModels = [
       "generate_audio": KLING_AUDIO_INPUT
     },
     "provider": "kling",
-    "provider_name": "Kling AI"
+    "provider_name": "Kling AI",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/kling-v3.0-standard-image-to-video.avif",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/kling-v3.0-pro-image-to-video.mp4"
   },
   {
     "id": "vidu-q3-pro-image-to-video",
@@ -23600,7 +24310,9 @@ export const i2vModels = [
       }
     },
     "provider": "vidu",
-    "provider_name": "Vidu"
+    "provider_name": "Vidu",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/vidu-q3-pro-image-to-video.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/vidu-q3-pro-image-to-video.avif"
   },
   {
     "id": "vidu-q3-pro-first-last-frames",
@@ -23686,7 +24398,9 @@ export const i2vModels = [
       }
     },
     "provider": "vidu",
-    "provider_name": "Vidu"
+    "provider_name": "Vidu",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/vidu-q3-pro-first-last-frames.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/vidu-q3-pro-first-last-frames-1.avif"
   },
   {
     "id": "vidu-q3-turbo-image-to-video",
@@ -23762,7 +24476,9 @@ export const i2vModels = [
       }
     },
     "provider": "vidu",
-    "provider_name": "Vidu"
+    "provider_name": "Vidu",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/vidu-q3-turbo-image-to-video.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/vidu-q3-turbo-image-to-video.avif"
   },
   {
     "id": "vidu-q3-turbo-first-last-frames",
@@ -23849,7 +24565,9 @@ export const i2vModels = [
       }
     },
     "provider": "vidu",
-    "provider_name": "Vidu"
+    "provider_name": "Vidu",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/vidu-q3-turbo-first-last-frames.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/vidu-q3-turbo-first-last-frames-1.avif"
   },
   {
     "id": "vidu-q4-image-to-video",
@@ -23912,7 +24630,9 @@ export const i2vModels = [
       }
     },
     "provider": "vidu",
-    "provider_name": "Vidu"
+    "provider_name": "Vidu",
+    "example_url": "https://cdn.muapi.ai/assets/3e7f23e7-27b7-4bd2-9ea2-4e0e662f2be4.avif",
+    "image_url": "https://cdn.muapi.ai/assets/3e7f23e7-27b7-4bd2-9ea2-4e0e662f2be4.avif"
   },
   {
     "id": "vidu-q4-reference-to-video",
@@ -23992,7 +24712,9 @@ export const i2vModels = [
       }
     },
     "provider": "vidu",
-    "provider_name": "Vidu"
+    "provider_name": "Vidu",
+    "example_url": "https://cdn.muapi.ai/assets/3cdf0a3b-de34-4bbe-8df1-c32b0f374a09.avif",
+    "image_url": "https://cdn.muapi.ai/assets/3cdf0a3b-de34-4bbe-8df1-c32b0f374a09.avif"
   },
   {
     "id": "vidu-q2-pro-image-to-video",
@@ -24072,7 +24794,9 @@ export const i2vModels = [
       }
     },
     "provider": "vidu",
-    "provider_name": "Vidu"
+    "provider_name": "Vidu",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/vidu-q2-turbo.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/vidu-q2-turbo.avif"
   },
   {
     "id": "vidu-q2-turbo-image-to-video",
@@ -24152,7 +24876,9 @@ export const i2vModels = [
       }
     },
     "provider": "vidu",
-    "provider_name": "Vidu"
+    "provider_name": "Vidu",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/vidu-q2-turbo.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/vidu-q2-turbo.avif"
   },
   {
     "id": "happy-horse-1-reference-to-video-1080p",
@@ -24216,7 +24942,9 @@ export const i2vModels = [
       "seed": HAPPY_HORSE_SEED_INPUT
     },
     "provider": "happy-horse",
-    "provider_name": "Happy Horse"
+    "provider_name": "Happy Horse",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/happy-horse-1-reference-to-video-1080p.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/happy-horse-1-reference-to-video-1080p.avif"
   },
   {
     "id": "happy-horse-1-reference-to-video-720p",
@@ -24280,7 +25008,9 @@ export const i2vModels = [
       "seed": HAPPY_HORSE_SEED_INPUT
     },
     "provider": "happy-horse",
-    "provider_name": "Happy Horse"
+    "provider_name": "Happy Horse",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/happy-horse-1-reference-to-video-720p.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/happy-horse-1-reference-to-video-720p.avif"
   },
   {
     "id": "gemini-omni-image-to-video",
@@ -24381,7 +25111,9 @@ export const i2vModels = [
       }
     },
     "provider": "google",
-    "provider_name": "Google"
+    "provider_name": "Google",
+    "example_url": "https://cdn.muapi.ai/assets/gemini-omni-image-to-video.mp4",
+    "image_url": "https://cdn.muapi.ai/assets/gemini-omni-image-to-video.avif"
   },
     {
     "id": "grok-imagine-video-1-5-preview",
@@ -24431,7 +25163,9 @@ export const i2vModels = [
       }
     },
     "provider": "grok",
-    "provider_name": "xAI"
+    "provider_name": "xAI",
+    "example_url": "https://cdn.muapi.ai/assets/grok-imagine-video-1-5-preview.mp4",
+    "image_url": "https://cdn.muapi.ai/assets/grok-imagine-video-1-5-preview.avif"
   },
   {
     "id": "kling-v3-turbo-standard-image-to-video",
@@ -24475,7 +25209,9 @@ export const i2vModels = [
       }
     },
     "provider": "kling",
-    "provider_name": "Kling AI"
+    "provider_name": "Kling AI",
+    "example_url": "https://cdn.muapi.ai/assets/kling-v3-turbo-standard-image-to-video.mp4",
+    "image_url": "https://cdn.muapi.ai/assets/kling-v3-turbo-standard-image-to-video.avif"
   },
   {
     "id": "kling-v3-turbo-pro-image-to-video",
@@ -24519,7 +25255,9 @@ export const i2vModels = [
       }
     },
     "provider": "kling",
-    "provider_name": "Kling AI"
+    "provider_name": "Kling AI",
+    "example_url": "https://cdn.muapi.ai/assets/kling-v3-turbo-pro-image-to-video.mp4",
+    "image_url": "https://cdn.muapi.ai/assets/kling-v3-turbo-pro-image-to-video.avif"
   },
 
     {
@@ -24581,7 +25319,9 @@ export const i2vModels = [
       "aspect_ratio": SEEDANCE_25_ASPECT_RATIO_INPUT
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/1da03bd1-8f72-451d-8e42-405b601b7c2d.avif",
+    "image_url": "https://cdn.muapi.ai/assets/1da03bd1-8f72-451d-8e42-405b601b7c2d.avif"
   },
   {
     "id": "seedance-2-mini-image-to-video",
@@ -24666,7 +25406,9 @@ export const i2vModels = [
       }
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/95da0911-ca4a-49fe-9cfe-5ac52b5594a4.avif",
+    "image_url": "https://cdn.muapi.ai/assets/95da0911-ca4a-49fe-9cfe-5ac52b5594a4.avif"
   },
   {
     "id": "happy-horse-1.1-image-to-video-1080p",
@@ -24726,7 +25468,9 @@ export const i2vModels = [
       }
     },
     "provider": "happy-horse",
-    "provider_name": "Happy Horse"
+    "provider_name": "Happy Horse",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/happy-horse-1-image-to-video-1080p.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/happy-horse-1-image-to-video-1080p.avif"
   },
   {
     "id": "happy-horse-1.1-image-to-video-720p",
@@ -24786,7 +25530,9 @@ export const i2vModels = [
       }
     },
     "provider": "happy-horse",
-    "provider_name": "Happy Horse"
+    "provider_name": "Happy Horse",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/happy-horse-1-image-to-video-1080p.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/happy-horse-1-image-to-video-1080p.avif"
   },
   {
     "id": "happy-horse-1.1-reference-to-video-1080p",
@@ -24850,7 +25596,9 @@ export const i2vModels = [
       "seed": HAPPY_HORSE_SEED_INPUT
     },
     "provider": "happy-horse",
-    "provider_name": "Happy Horse"
+    "provider_name": "Happy Horse",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/happy-horse-1-reference-to-video-1080p.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/happy-horse-1-reference-to-video-1080p.avif"
   },
   {
     "id": "happy-horse-1.1-reference-to-video-720p",
@@ -24914,7 +25662,9 @@ export const i2vModels = [
       "seed": HAPPY_HORSE_SEED_INPUT
     },
     "provider": "happy-horse",
-    "provider_name": "Happy Horse"
+    "provider_name": "Happy Horse",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/happy-horse-1-reference-to-video-1080p.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/happy-horse-1-reference-to-video-1080p.avif"
   },
   {
     "id": "seedance-2-vip-image-to-video-4k",
@@ -24976,7 +25726,9 @@ export const i2vModels = [
       "high_bitrate": SEEDANCE_HIGH_BITRATE_INPUT
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/seedance-v2.0-i2v.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/seedance-v2.0-i2v.avif"
   },
   {
     "id": "seedance-2-vip-first-last-frame-4k",
@@ -25039,7 +25791,9 @@ export const i2vModels = [
       "high_bitrate": SEEDANCE_HIGH_BITRATE_INPUT
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/15ffdbcb-2f19-4448-98fd-c3448ab1b294.avif",
+    "image_url": "https://cdn.muapi.ai/assets/15ffdbcb-2f19-4448-98fd-c3448ab1b294.avif"
   },
   {
     "id": "seedance-2-vip-omni-reference-4k",
@@ -25125,7 +25879,9 @@ export const i2vModels = [
       "high_bitrate": SEEDANCE_HIGH_BITRATE_INPUT
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/ef6b0da2-90e3-4e86-ac2d-f1d4da9a1631.avif",
+    "image_url": "https://cdn.muapi.ai/assets/ef6b0da2-90e3-4e86-ac2d-f1d4da9a1631.avif"
   },
     {
     "id": "seedance-2.5-spicy-image-to-video",
@@ -25179,7 +25935,9 @@ export const i2vModels = [
       "seed": SEEDANCE_25_SEED_INPUT
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/b9ab0ae9-fe57-4792-968d-6987f5975d75.avif",
+    "image_url": "https://cdn.muapi.ai/assets/b9ab0ae9-fe57-4792-968d-6987f5975d75.avif"
   },
     {
     "id": "seedance-2.5-image-to-video-480p",
@@ -25240,7 +25998,9 @@ export const i2vModels = [
       "aspect_ratio": SEEDANCE_25_ASPECT_RATIO_INPUT
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/1da03bd1-8f72-451d-8e42-405b601b7c2d.avif",
+    "image_url": "https://cdn.muapi.ai/assets/1da03bd1-8f72-451d-8e42-405b601b7c2d.avif"
   },
     {
     "id": "seedance-2.5-first-last-frame",
@@ -25306,7 +26066,9 @@ export const i2vModels = [
       "aspect_ratio": SEEDANCE_25_ASPECT_RATIO_INPUT
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/image_download_23.avif",
+    "image_url": "https://cdn.muapi.ai/assets/image_download_23.avif"
   },
     {
     "id": "seedance-2.5-first-last-frame-480p",
@@ -25372,7 +26134,9 @@ export const i2vModels = [
       "aspect_ratio": SEEDANCE_25_ASPECT_RATIO_INPUT
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/image_download_22.avif",
+    "image_url": "https://cdn.muapi.ai/assets/image_download_22.avif"
   },
     {
     "id": "seedance-2.5-omni-reference",
@@ -25473,7 +26237,9 @@ export const i2vModels = [
       }
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/677f91ec-c87f-4ab2-ba48-46b3b1642601.avif",
+    "image_url": "https://cdn.muapi.ai/assets/677f91ec-c87f-4ab2-ba48-46b3b1642601.avif"
   },
     {
     "id": "seedance-2.5-omni-reference-480p",
@@ -25574,7 +26340,9 @@ export const i2vModels = [
       }
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/image_download_20.avif",
+    "image_url": "https://cdn.muapi.ai/assets/image_download_20.avif"
   },
   {
     "id": "seedance-2-spicy-image-to-video",
@@ -25642,7 +26410,9 @@ export const i2vModels = [
       }
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/seedance-v2.0-i2v.avif",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/seedance-v2.0-i2v.avif"
   },
   {
     "id": "seedance-2-spicy-image-to-video-fast",
@@ -25710,7 +26480,9 @@ export const i2vModels = [
       }
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/61d8e644-424a-433b-bf7a-08615f96f150.avif",
+    "image_url": "https://cdn.muapi.ai/assets/61d8e644-424a-433b-bf7a-08615f96f150.avif"
   },
   {
     "id": "seedance-2-mini-spicy-image-to-video",
@@ -25795,7 +26567,9 @@ export const i2vModels = [
       }
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/1b385263-f669-443d-a155-39bbaeb3c12c.avif",
+    "image_url": "https://cdn.muapi.ai/assets/1b385263-f669-443d-a155-39bbaeb3c12c.avif"
   },
   {
     "id": "minimax-h3-image-to-video",
@@ -25842,7 +26616,9 @@ export const i2vModels = [
       }
     },
     "provider": "minimax",
-    "provider_name": "Minimax"
+    "provider_name": "Minimax",
+    "example_url": "https://cdn.muapi.ai/assets/image_download_27.avif",
+    "image_url": "https://cdn.muapi.ai/assets/image_download_27.avif"
   },
   {
     "id": "minimax-h3-reference-to-video",
@@ -25906,7 +26682,9 @@ export const i2vModels = [
       }
     },
     "provider": "minimax",
-    "provider_name": "Minimax"
+    "provider_name": "Minimax",
+    "example_url": "https://cdn.muapi.ai/assets/image_download_26.avif",
+    "image_url": "https://cdn.muapi.ai/assets/image_download_26.avif"
   },
   {
     "id": "minimax-h3-open-image-to-video",
@@ -25954,7 +26732,9 @@ export const i2vModels = [
       "seed": MINIMAX_H3_OPEN_SEED_INPUT
     },
     "provider": "minimax",
-    "provider_name": "Minimax"
+    "provider_name": "Minimax",
+    "image_url": "https://cdn.muapi.ai/assets/image_download_27.avif",
+    "example_url": "https://cdn.muapi.ai/assets/image_download_27.avif"
   },
   {
     "id": "minimax-h3-open-reference-to-video",
@@ -26020,7 +26800,9 @@ export const i2vModels = [
       "seed": MINIMAX_H3_OPEN_SEED_INPUT
     },
     "provider": "minimax",
-    "provider_name": "Minimax"
+    "provider_name": "Minimax",
+    "example_url": "https://cdn.muapi.ai/assets/image_download_10.avif",
+    "image_url": "https://cdn.muapi.ai/assets/image_download_10.avif"
   },
   {
     "id": "flux-3-image-to-video",
@@ -26095,7 +26877,9 @@ export const i2vModels = [
       }
     },
     "provider": "blackforest",
-    "provider_name": "Black Forest Labs"
+    "provider_name": "Black Forest Labs",
+    "image_url": "https://cdn.muapi.ai/assets/8e67b3c6-c60a-4750-8491-ad168a7561d0.avif",
+    "example_url": "https://cdn.muapi.ai/assets/8e67b3c6-c60a-4750-8491-ad168a7561d0.avif"
   },
   {
     "id": "wan3.0-image-to-video",
@@ -26191,7 +26975,9 @@ export const i2vModels = [
       }
     },
     "provider": "alibaba",
-    "provider_name": "Alibaba"
+    "provider_name": "Alibaba",
+    "example_url": "https://cdn.muapi.ai/assets/12fb349e-c538-4ce8-8e6a-8d1c98e0fad0.avif",
+    "image_url": "https://cdn.muapi.ai/assets/12fb349e-c538-4ce8-8e6a-8d1c98e0fad0.avif"
   },
   {
     "id": "wan3.0-spicy-image-to-video",
@@ -26287,7 +27073,9 @@ export const i2vModels = [
       }
     },
     "provider": "alibaba",
-    "provider_name": "Alibaba"
+    "provider_name": "Alibaba",
+    "image_url": "https://cdn.muapi.ai/assets/12fb349e-c538-4ce8-8e6a-8d1c98e0fad0.avif",
+    "example_url": "https://cdn.muapi.ai/assets/12fb349e-c538-4ce8-8e6a-8d1c98e0fad0.avif"
   },
   {
     "id": "seedance-2.5-image-to-video-1080p",
@@ -26348,7 +27136,9 @@ export const i2vModels = [
       "aspect_ratio": SEEDANCE_25_ASPECT_RATIO_INPUT
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/1da03bd1-8f72-451d-8e42-405b601b7c2d.avif",
+    "image_url": "https://cdn.muapi.ai/assets/1da03bd1-8f72-451d-8e42-405b601b7c2d.avif"
   },
   {
     "id": "seedance-2.5-image-to-video-4k",
@@ -26409,7 +27199,9 @@ export const i2vModels = [
       "aspect_ratio": SEEDANCE_25_ASPECT_RATIO_INPUT
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/03e114ef-04fe-4125-abf7-6de728193ec7.avif",
+    "image_url": "https://cdn.muapi.ai/assets/03e114ef-04fe-4125-abf7-6de728193ec7.avif"
   },
   {
     "id": "seedance-2.5-first-last-frame-1080p",
@@ -26475,7 +27267,9 @@ export const i2vModels = [
       "aspect_ratio": SEEDANCE_25_ASPECT_RATIO_INPUT
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/b0fd9259-5c14-4cd3-8b13-1bc4d799353a.avif",
+    "image_url": "https://cdn.muapi.ai/assets/b0fd9259-5c14-4cd3-8b13-1bc4d799353a.avif"
   },
   {
     "id": "seedance-2.5-first-last-frame-4k",
@@ -26541,7 +27335,9 @@ export const i2vModels = [
       "aspect_ratio": SEEDANCE_25_ASPECT_RATIO_INPUT
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/f7a25bad-7a4e-4e2c-8776-8675747368aa.avif",
+    "image_url": "https://cdn.muapi.ai/assets/f7a25bad-7a4e-4e2c-8776-8675747368aa.avif"
   },
   {
     "id": "seedance-2.5-omni-reference-1080p",
@@ -26642,7 +27438,9 @@ export const i2vModels = [
       }
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/677f91ec-c87f-4ab2-ba48-46b3b1642601.avif",
+    "image_url": "https://cdn.muapi.ai/assets/677f91ec-c87f-4ab2-ba48-46b3b1642601.avif"
   },
   {
     "id": "seedance-2.5-omni-reference-4k",
@@ -26743,7 +27541,9 @@ export const i2vModels = [
       }
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/3b379770-0a7a-4f1f-bffd-f10513f87732.avif",
+    "image_url": "https://cdn.muapi.ai/assets/3b379770-0a7a-4f1f-bffd-f10513f87732.avif"
   },
   {
     "id": "seedance-2.5-intl-image-to-video",
@@ -26804,7 +27604,9 @@ export const i2vModels = [
       "aspect_ratio": SEEDANCE_25_ASPECT_RATIO_INPUT
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/eab92407-dfa9-49b7-93dd-56c5a110c926.avif",
+    "image_url": "https://cdn.muapi.ai/assets/eab92407-dfa9-49b7-93dd-56c5a110c926.avif"
   },
   {
     "id": "seedance-2.5-intl-image-to-video-480p",
@@ -26865,7 +27667,9 @@ export const i2vModels = [
       "aspect_ratio": SEEDANCE_25_ASPECT_RATIO_INPUT
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/ae2ec731-a4fa-42b0-8abd-945162b62609.avif",
+    "image_url": "https://cdn.muapi.ai/assets/ae2ec731-a4fa-42b0-8abd-945162b62609.avif"
   },
   {
     "id": "seedance-2.5-spicy-image-to-video-480p",
@@ -26926,7 +27730,9 @@ export const i2vModels = [
       "aspect_ratio": SEEDANCE_25_ASPECT_RATIO_INPUT
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/cf25b577-696e-4797-a28b-90e3f460af24.avif",
+    "image_url": "https://cdn.muapi.ai/assets/cf25b577-696e-4797-a28b-90e3f460af24.avif"
   },
   {
     "id": "seedance-2.5-intl-image-to-video-1080p",
@@ -26987,7 +27793,9 @@ export const i2vModels = [
       "aspect_ratio": SEEDANCE_25_ASPECT_RATIO_INPUT
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/e9f95e1c-e9d3-4365-82dc-99c0fa9f4a61.avif",
+    "image_url": "https://cdn.muapi.ai/assets/e9f95e1c-e9d3-4365-82dc-99c0fa9f4a61.avif"
   },
   {
     "id": "seedance-2.5-spicy-image-to-video-1080p",
@@ -27048,7 +27856,9 @@ export const i2vModels = [
       "aspect_ratio": SEEDANCE_25_ASPECT_RATIO_INPUT
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/66b7d1ea-5fa8-4b71-99a4-392f9adc7f53.avif",
+    "image_url": "https://cdn.muapi.ai/assets/66b7d1ea-5fa8-4b71-99a4-392f9adc7f53.avif"
   },
   {
     "id": "seedance-2.5-intl-image-to-video-4k",
@@ -27109,7 +27919,9 @@ export const i2vModels = [
       "aspect_ratio": SEEDANCE_25_ASPECT_RATIO_INPUT
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/9ea3bd02-e1b7-4349-8bf8-3aa397a7399f.avif",
+    "image_url": "https://cdn.muapi.ai/assets/9ea3bd02-e1b7-4349-8bf8-3aa397a7399f.avif"
   },
   {
     "id": "seedance-2.5-spicy-image-to-video-4k",
@@ -27170,7 +27982,9 @@ export const i2vModels = [
       "aspect_ratio": SEEDANCE_25_ASPECT_RATIO_INPUT
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/17246b25-3112-4de7-90aa-35817d63be4a.avif",
+    "image_url": "https://cdn.muapi.ai/assets/17246b25-3112-4de7-90aa-35817d63be4a.avif"
   },
   {
     "id": "seedance-2.5-intl-first-last-frame",
@@ -27236,7 +28050,9 @@ export const i2vModels = [
       "aspect_ratio": SEEDANCE_25_ASPECT_RATIO_INPUT
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/8ee8ab3d-aea6-422b-9182-8850945c3e4d.avif",
+    "image_url": "https://cdn.muapi.ai/assets/8ee8ab3d-aea6-422b-9182-8850945c3e4d.avif"
   },
   {
     "id": "seedance-2.5-spicy-first-last-frame",
@@ -27302,7 +28118,9 @@ export const i2vModels = [
       "aspect_ratio": SEEDANCE_25_ASPECT_RATIO_INPUT
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/d6478c40-c93c-4e0a-93f8-47ac7b3bef40.avif",
+    "image_url": "https://cdn.muapi.ai/assets/d6478c40-c93c-4e0a-93f8-47ac7b3bef40.avif"
   },
   {
     "id": "seedance-2.5-intl-first-last-frame-480p",
@@ -27368,7 +28186,9 @@ export const i2vModels = [
       "aspect_ratio": SEEDANCE_25_ASPECT_RATIO_INPUT
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/49c4868e-39ad-46d7-aa4e-97c046679303.avif",
+    "image_url": "https://cdn.muapi.ai/assets/49c4868e-39ad-46d7-aa4e-97c046679303.avif"
   },
   {
     "id": "seedance-2.5-spicy-first-last-frame-480p",
@@ -27434,7 +28254,9 @@ export const i2vModels = [
       "aspect_ratio": SEEDANCE_25_ASPECT_RATIO_INPUT
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/f95850ae-156a-46c3-a7aa-d0ed6d248bea.avif",
+    "image_url": "https://cdn.muapi.ai/assets/f95850ae-156a-46c3-a7aa-d0ed6d248bea.avif"
   },
   {
     "id": "seedance-2.5-intl-first-last-frame-1080p",
@@ -27500,7 +28322,9 @@ export const i2vModels = [
       "aspect_ratio": SEEDANCE_25_ASPECT_RATIO_INPUT
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/27663f8b-3375-4e5a-831d-379a05dd87b0.avif",
+    "image_url": "https://cdn.muapi.ai/assets/27663f8b-3375-4e5a-831d-379a05dd87b0.avif"
   },
   {
     "id": "seedance-2.5-spicy-first-last-frame-1080p",
@@ -27566,7 +28390,9 @@ export const i2vModels = [
       "aspect_ratio": SEEDANCE_25_ASPECT_RATIO_INPUT
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/8e7e5c60-b675-455a-a43e-123245f304c0.avif",
+    "image_url": "https://cdn.muapi.ai/assets/8e7e5c60-b675-455a-a43e-123245f304c0.avif"
   },
   {
     "id": "seedance-2.5-intl-first-last-frame-4k",
@@ -27632,7 +28458,9 @@ export const i2vModels = [
       "aspect_ratio": SEEDANCE_25_ASPECT_RATIO_INPUT
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/b9a3e911-4111-4996-ba2a-3a7a9d415199.avif",
+    "image_url": "https://cdn.muapi.ai/assets/b9a3e911-4111-4996-ba2a-3a7a9d415199.avif"
   },
   {
     "id": "seedance-2.5-spicy-first-last-frame-4k",
@@ -27698,7 +28526,9 @@ export const i2vModels = [
       "aspect_ratio": SEEDANCE_25_ASPECT_RATIO_INPUT
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/4087d107-3201-46dd-8fd2-ed5105d37713.avif",
+    "image_url": "https://cdn.muapi.ai/assets/4087d107-3201-46dd-8fd2-ed5105d37713.avif"
   },
   {
     "id": "seedance-2.5-intl-omni-reference",
@@ -27799,7 +28629,9 @@ export const i2vModels = [
       }
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/dd18e9ec-ebbc-4390-b200-640c84c61b0d.avif",
+    "image_url": "https://cdn.muapi.ai/assets/dd18e9ec-ebbc-4390-b200-640c84c61b0d.avif"
   },
   {
     "id": "seedance-2.5-spicy-omni-reference",
@@ -27900,7 +28732,9 @@ export const i2vModels = [
       }
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/61d8e644-424a-433b-bf7a-08615f96f150.avif",
+    "image_url": "https://cdn.muapi.ai/assets/61d8e644-424a-433b-bf7a-08615f96f150.avif"
   },
   {
     "id": "seedance-2.5-intl-omni-reference-480p",
@@ -28001,7 +28835,9 @@ export const i2vModels = [
       }
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/05c630bb-58c1-41ea-8afa-5ced65a0888a.avif",
+    "image_url": "https://cdn.muapi.ai/assets/05c630bb-58c1-41ea-8afa-5ced65a0888a.avif"
   },
   {
     "id": "seedance-2.5-spicy-omni-reference-480p",
@@ -28102,7 +28938,9 @@ export const i2vModels = [
       }
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/61d8e644-424a-433b-bf7a-08615f96f150.avif",
+    "image_url": "https://cdn.muapi.ai/assets/61d8e644-424a-433b-bf7a-08615f96f150.avif"
   },
   {
     "id": "seedance-2.5-intl-omni-reference-1080p",
@@ -28203,7 +29041,9 @@ export const i2vModels = [
       }
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/232cbe3a-55fd-47c2-a460-458fb82761a9.avif",
+    "image_url": "https://cdn.muapi.ai/assets/232cbe3a-55fd-47c2-a460-458fb82761a9.avif"
   },
   {
     "id": "seedance-2.5-spicy-omni-reference-1080p",
@@ -28304,7 +29144,9 @@ export const i2vModels = [
       }
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/10fab5f6-8ff1-48d6-b8b5-60cd155b4ea2.avif",
+    "image_url": "https://cdn.muapi.ai/assets/10fab5f6-8ff1-48d6-b8b5-60cd155b4ea2.avif"
   },
   {
     "id": "seedance-2.5-intl-omni-reference-4k",
@@ -28405,7 +29247,9 @@ export const i2vModels = [
       }
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/eb51e518-5576-4f33-bf32-7e8446ece48b.avif",
+    "image_url": "https://cdn.muapi.ai/assets/eb51e518-5576-4f33-bf32-7e8446ece48b.avif"
   },
   {
     "id": "seedance-2.5-spicy-omni-reference-4k",
@@ -28506,7 +29350,9 @@ export const i2vModels = [
       }
     },
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/1abc55eb-ecd4-4d0e-9621-9911330e7d8b.avif",
+    "image_url": "https://cdn.muapi.ai/assets/1abc55eb-ecd4-4d0e-9621-9911330e7d8b.avif"
   },
   {
     "id": "wan2.7-image-to-video-spicy",
@@ -28600,7 +29446,9 @@ export const i2vModels = [
       }
     },
     "provider": "alibaba",
-    "provider_name": "Alibaba"
+    "provider_name": "Alibaba",
+    "example_url": "https://cdn.muapi.ai/assets/67d8f142-f536-4d9e-b6b5-e54f9aa8f4d9.avif",
+    "image_url": "https://cdn.muapi.ai/assets/67d8f142-f536-4d9e-b6b5-e54f9aa8f4d9.avif"
   },
   {
     "id": "wan2.6-image-to-video-spicy",
@@ -28694,7 +29542,9 @@ export const i2vModels = [
       }
     },
     "provider": "alibaba",
-    "provider_name": "Alibaba"
+    "provider_name": "Alibaba",
+    "example_url": "https://cdn.muapi.ai/assets/aecebab9-1721-4790-99a2-42ecb99830f1.avif",
+    "image_url": "https://cdn.muapi.ai/assets/aecebab9-1721-4790-99a2-42ecb99830f1.avif"
   },
   {
     "id": "minimax-h3-image-to-video-lora",
@@ -28796,7 +29646,9 @@ export const i2vModels = [
       }
     },
     "provider": "minimax",
-    "provider_name": "Minimax"
+    "provider_name": "Minimax",
+    "example_url": "https://cdn.muapi.ai/assets/4091f01f-8acb-4c65-a7a1-79a9ce77355c.avif",
+    "image_url": "https://cdn.muapi.ai/assets/4091f01f-8acb-4c65-a7a1-79a9ce77355c.avif"
   },
   {
     "id": "minimax-h3-reference-to-video-lora",
@@ -28929,7 +29781,9 @@ export const i2vModels = [
       }
     },
     "provider": "minimax",
-    "provider_name": "Minimax"
+    "provider_name": "Minimax",
+    "example_url": "https://cdn.muapi.ai/assets/9dc82ff7-2d3a-4430-9784-a94b9007bec6.avif",
+    "image_url": "https://cdn.muapi.ai/assets/9dc82ff7-2d3a-4430-9784-a94b9007bec6.avif"
   },
   {
     "id": "ltx-2.5-image-to-video",
@@ -28999,7 +29853,9 @@ export const i2vModels = [
       }
     },
     "provider": "lightricks",
-    "provider_name": "Lightricks"
+    "provider_name": "Lightricks",
+    "example_url": "https://cdn.muapi.ai/assets/5cc63fea-b877-489d-9148-382a0e4b0f60.avif",
+    "image_url": "https://cdn.muapi.ai/assets/5cc63fea-b877-489d-9148-382a0e4b0f60.avif"
   },
   {
     "id": "wan3.0-reference-to-video",
@@ -29115,7 +29971,9 @@ export const i2vModels = [
       }
     },
     "provider": "alibaba",
-    "provider_name": "Alibaba"
+    "provider_name": "Alibaba",
+    "example_url": "https://cdn.muapi.ai/assets/26329c25-ada8-4718-ac29-28b48049350d.avif",
+    "image_url": "https://cdn.muapi.ai/assets/26329c25-ada8-4718-ac29-28b48049350d.avif"
   },
   {
     "id": "wan3.0-prime-image-to-video",
@@ -29211,7 +30069,9 @@ export const i2vModels = [
       }
     },
     "provider": "alibaba",
-    "provider_name": "Alibaba"
+    "provider_name": "Alibaba",
+    "example_url": "https://cdn.muapi.ai/assets/afe13c09-0365-4068-bfcb-ad948724042b.avif",
+    "image_url": "https://cdn.muapi.ai/assets/afe13c09-0365-4068-bfcb-ad948724042b.avif"
   },
   {
     "id": "wan3.0-prime-reference-to-video",
@@ -29327,7 +30187,9 @@ export const i2vModels = [
       }
     },
     "provider": "alibaba",
-    "provider_name": "Alibaba"
+    "provider_name": "Alibaba",
+    "example_url": "https://cdn.muapi.ai/assets/145376bd-c619-4882-9011-054af040b71f.avif",
+    "image_url": "https://cdn.muapi.ai/assets/145376bd-c619-4882-9011-054af040b71f.avif"
   },
   {
     "id": "wan3.0-spicy-reference-to-video",
@@ -29443,7 +30305,9 @@ export const i2vModels = [
       }
     },
     "provider": "alibaba",
-    "provider_name": "Alibaba"
+    "provider_name": "Alibaba",
+    "image_url": "https://cdn.muapi.ai/assets/26329c25-ada8-4718-ac29-28b48049350d.avif",
+    "example_url": "https://cdn.muapi.ai/assets/26329c25-ada8-4718-ac29-28b48049350d.avif"
   },
   {
     "id": "flux-3-start-end-to-video",
@@ -29529,7 +30393,9 @@ export const i2vModels = [
       }
     },
     "provider": "blackforest",
-    "provider_name": "Black Forest Labs"
+    "provider_name": "Black Forest Labs",
+    "example_url": "https://cdn.muapi.ai/assets/5644bc54-6769-4075-947f-a6d687c58e7d.avif",
+    "image_url": "https://cdn.muapi.ai/assets/5644bc54-6769-4075-947f-a6d687c58e7d.avif"
   },
   {
     "id": "gemini-omni-flash-1-1-image-to-video",
@@ -29611,7 +30477,9 @@ export const i2vModels = [
       }
     },
     "provider": "google",
-    "provider_name": "Google"
+    "provider_name": "Google",
+    "example_url": "https://cdn.muapi.ai/assets/a0dee341-4e9a-4e6e-a504-e319b8284b12.avif",
+    "image_url": "https://cdn.muapi.ai/assets/a0dee341-4e9a-4e6e-a504-e319b8284b12.avif"
   },
   {
     "id": "gemini-omni-flash-1-2-image-to-video",
@@ -29690,7 +30558,9 @@ export const i2vModels = [
       }
     },
     "provider": "google",
-    "provider_name": "Google"
+    "provider_name": "Google",
+    "example_url": "https://cdn.muapi.ai/assets/39b5391b-9116-4e75-b1ff-fb9d9b711b97.avif",
+    "image_url": "https://cdn.muapi.ai/assets/39b5391b-9116-4e75-b1ff-fb9d9b711b97.avif"
   },
   {
     "id": "gemini-omni-flash-1-1-reference-to-video",
@@ -29768,7 +30638,9 @@ export const i2vModels = [
       }
     },
     "provider": "google",
-    "provider_name": "Google"
+    "provider_name": "Google",
+    "example_url": "https://cdn.muapi.ai/assets/17ce17ba-5848-48cd-83f7-b356103c0b40.avif",
+    "image_url": "https://cdn.muapi.ai/assets/17ce17ba-5848-48cd-83f7-b356103c0b40.avif"
   },
   {
     "id": "gemini-omni-flash-1-2-reference-to-video",
@@ -29844,7 +30716,9 @@ export const i2vModels = [
       }
     },
     "provider": "google",
-    "provider_name": "Google"
+    "provider_name": "Google",
+    "example_url": "https://cdn.muapi.ai/assets/cc5373e4-a538-46d7-ab13-4ddf3e752458.avif",
+    "image_url": "https://cdn.muapi.ai/assets/cc5373e4-a538-46d7-ab13-4ddf3e752458.avif"
   },
   {
     "id": "minimax-h3-image-to-video-spicy",
@@ -29924,7 +30798,9 @@ export const i2vModels = [
       }
     },
     "provider": "minimax",
-    "provider_name": "Minimax"
+    "provider_name": "Minimax",
+    "example_url": "https://cdn.muapi.ai/assets/55820aed-fc03-4d8b-8ab5-67284c7acac9.avif",
+    "image_url": "https://cdn.muapi.ai/assets/55820aed-fc03-4d8b-8ab5-67284c7acac9.avif"
   },
   {
     "id": "happy-horse-1-image-to-video",
@@ -30326,8 +31202,8 @@ export const i2vModels = [
     "provider": "minimax",
     "provider_name": "Minimax",
     "description": "MiniMax H3 Max Image to Video animates a source image with a motion prompt at up to 1080p through the Muapi API.",
-    "example_url": "https://cdn.muapi.ai/assets/image_download_27.avif",
-    "image_url": "https://cdn.muapi.ai/assets/image_download_27.avif"
+    "example_url": "https://cdn.muapi.ai/assets/1a2ae65d-6823-4244-bec9-3b80b89baf1b.avif",
+    "image_url": "https://cdn.muapi.ai/assets/1a2ae65d-6823-4244-bec9-3b80b89baf1b.avif"
   },
   {
     "id": "minimax-h3-max-reference-to-video",
@@ -30447,8 +31323,8 @@ export const i2vModels = [
     "provider": "minimax",
     "provider_name": "Minimax",
     "description": "MiniMax H3 Max Reference to Video creates high-fidelity video from a prompt plus image, video, and optional audio references through the Muapi API.",
-    "example_url": "https://cdn.muapi.ai/assets/image_download_26.avif",
-    "image_url": "https://cdn.muapi.ai/assets/image_download_26.avif"
+    "example_url": "https://cdn.muapi.ai/assets/99aad5fb-17b1-4a53-890a-8484a84fad19.avif",
+    "image_url": "https://cdn.muapi.ai/assets/99aad5fb-17b1-4a53-890a-8484a84fad19.avif"
   },
   {
     "id": "minimax-h3-max-turbo-image-to-video",
@@ -30532,8 +31408,8 @@ export const i2vModels = [
     "provider": "minimax",
     "provider_name": "Minimax",
     "description": "MiniMax H3 Max Turbo Image to Video is a faster, lower-cost H3 Max mode that animates a source image at up to 1080p through the Muapi API.",
-    "example_url": "https://cdn.muapi.ai/assets/image_download_27.avif",
-    "image_url": "https://cdn.muapi.ai/assets/image_download_27.avif"
+    "example_url": "https://cdn.muapi.ai/assets/1c23bd75-fbbf-48f1-95ee-01dc07da5d48.avif",
+    "image_url": "https://cdn.muapi.ai/assets/1c23bd75-fbbf-48f1-95ee-01dc07da5d48.avif"
   },
   {
     "id": "seedance-2-spicy-omni-reference",
@@ -30640,8 +31516,8 @@ export const i2vModels = [
     "provider": "bytedance",
     "provider_name": "ByteDance",
     "description": "Seedance 2 Spicy Omni Reference by ByteDance. Same VIP-tier priority routing as Seedance 2 VIP Omni Reference, generating videos from up to 9 image references, 3 video clips, and 3 audio references, with reduced content-safety filtering for more creative freedom. Reference materials in your prompt with @image1…@image9, @video1…@video3, and @audio1…@audio3. Selectable output resolution (720p/1080p/4K) — price scales with the resolution chosen.",
-    "example_url": "https://cdn.muapi.ai/assets/75c82e2e-3772-4289-9f7b-2cb794643bea.avif",
-    "image_url": "https://cdn.muapi.ai/assets/75c82e2e-3772-4289-9f7b-2cb794643bea.avif"
+    "example_url": "https://cdn.muapi.ai/assets/10b0002c-c662-4a98-8625-2f05918a25a0.avif",
+    "image_url": "https://cdn.muapi.ai/assets/10b0002c-c662-4a98-8625-2f05918a25a0.avif"
   },
   {
     "id": "seedance-2-spicy-omni-reference-fast",
@@ -30748,8 +31624,8 @@ export const i2vModels = [
     "provider": "bytedance",
     "provider_name": "ByteDance",
     "description": "Seedance 2 Spicy Omni Reference Fast by ByteDance. Faster video generation using up to 9 image references, up to 3 video clips, and up to 3 audio references with priority routing, and reduced content-safety filtering for more creative freedom. Reference materials in your prompt with @image1…@image9, @video1…@video3, and @audio1…@audio3. Selectable output resolution (720p/1080p/4K) — price scales with the resolution chosen.",
-    "example_url": "https://cdn.muapi.ai/assets/75c82e2e-3772-4289-9f7b-2cb794643bea.avif",
-    "image_url": "https://cdn.muapi.ai/assets/75c82e2e-3772-4289-9f7b-2cb794643bea.avif"
+    "example_url": "https://cdn.muapi.ai/assets/016e5432-9820-43b7-8831-7c27ffd0823e.avif",
+    "image_url": "https://cdn.muapi.ai/assets/016e5432-9820-43b7-8831-7c27ffd0823e.avif"
   }
 ,
 {
@@ -30936,8 +31812,8 @@ export const i2vModels = [
   "maxVideos": 4,
   "provider": "blackforest",
   "provider_name": "Black Forest Labs",
-  "example_url": "https://cdn.muapi.ai/assets/fa0367e9-beb6-4927-bf81-741170302e37.avif",
-  "image_url": "https://cdn.muapi.ai/assets/fa0367e9-beb6-4927-bf81-741170302e37.avif"
+  "example_url": "https://cdn.muapi.ai/assets/062b3d6b-4d44-4fdd-8e4b-4f26e07b04e6.avif",
+  "image_url": "https://cdn.muapi.ai/assets/062b3d6b-4d44-4fdd-8e4b-4f26e07b04e6.avif"
 },
 {
   "id": "grok-imagine-video-1-5-image-to-video",
@@ -31028,8 +31904,8 @@ export const i2vModels = [
   "imageOptional": false,
   "provider": "grok",
   "provider_name": "xAI",
-  "example_url": "https://cdn.muapi.ai/assets/grok-imagine-video-1-5-image-to-video.mp4",
-  "image_url": "https://cdn.muapi.ai/assets/grok-imagine-video-1-5-image-to-video.avif"
+  "example_url": "https://cdn.muapi.ai/assets/3b19b843-5f3c-4dc0-9a53-d048b5e3d490.avif",
+  "image_url": "https://cdn.muapi.ai/assets/3b19b843-5f3c-4dc0-9a53-d048b5e3d490.avif"
 },
 {
   "id": "grok-imagine-video-1-5-reference-to-video",
@@ -31118,8 +31994,8 @@ export const i2vModels = [
   "imageOptional": false,
   "provider": "grok",
   "provider_name": "xAI",
-  "example_url": "https://cdn.muapi.ai/assets/grok-imagine-video-1-5-reference-to-video.mp4",
-  "image_url": "https://cdn.muapi.ai/assets/grok-imagine-video-1-5-reference-to-video.avif"
+  "example_url": "https://cdn.muapi.ai/assets/0c5971f7-47cb-44a3-bcb7-e87e063546ea.avif",
+  "image_url": "https://cdn.muapi.ai/assets/0c5971f7-47cb-44a3-bcb7-e87e063546ea.avif"
 },
 {
   "id": "grok-imagine-video-1-5-lite-image-to-video",
@@ -31184,8 +32060,8 @@ export const i2vModels = [
   "imageOptional": false,
   "provider": "grok",
   "provider_name": "xAI",
-  "example_url": "https://cdn.muapi.ai/assets/grok-imagine-video-1-5-lite-image-to-video.mp4",
-  "image_url": "https://cdn.muapi.ai/assets/grok-imagine-video-1-5-lite-image-to-video.avif"
+  "example_url": "https://cdn.muapi.ai/assets/6491e8d5-dfcf-42f1-8c7a-82b631acc7f1.avif",
+  "image_url": "https://cdn.muapi.ai/assets/6491e8d5-dfcf-42f1-8c7a-82b631acc7f1.avif"
 },
 {
   "id": "kling-4.0-reference-to-video",
@@ -31404,8 +32280,8 @@ export const i2vModels = [
   "maxVideos": 5,
   "provider": "kling",
   "provider_name": "Kling AI",
-  "example_url": "https://cdn.muapi.ai/assets/kling-v3.0-omni-pro-text-to-video.mp4",
-  "image_url": "https://cdn.muapi.ai/assets/kling-v3.0-omni-pro-text-to-video.avif"
+  "example_url": "https://cdn.muapi.ai/assets/972ce9fa-5fda-41cc-bac4-fa31abf743ef.avif",
+  "image_url": "https://cdn.muapi.ai/assets/972ce9fa-5fda-41cc-bac4-fa31abf743ef.avif"
 },
 {
   "id": "kling-4.0-keyframe-to-video",
@@ -31494,8 +32370,8 @@ export const i2vModels = [
   "imageOptional": false,
   "provider": "kling",
   "provider_name": "Kling AI",
-  "example_url": "https://cdn.muapi.ai/assets/kling-v3.0-omni-pro-text-to-video.mp4",
-  "image_url": "https://cdn.muapi.ai/assets/kling-v3.0-omni-pro-text-to-video.avif"
+  "example_url": "https://cdn.muapi.ai/assets/b87646a9-429b-4539-80f1-4fe624c1a208.avif",
+  "image_url": "https://cdn.muapi.ai/assets/b87646a9-429b-4539-80f1-4fe624c1a208.avif"
 },
 {
   "id": "pixverse-v6-max-image-to-video",
@@ -31577,8 +32453,8 @@ export const i2vModels = [
   "imageOptional": false,
   "provider": "pixverse",
   "provider_name": "Pixverse",
-  "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/pixverse-v6-i2v.mp4",
-  "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/pixverse-v6-i2v.avif"
+  "example_url": "https://cdn.muapi.ai/assets/5ddf2cec-2b53-4b59-be48-b486dd793ced.avif",
+  "image_url": "https://cdn.muapi.ai/assets/5ddf2cec-2b53-4b59-be48-b486dd793ced.avif"
 },
 {
   "id": "kling-4.0-flash-reference-to-video",
@@ -31761,8 +32637,8 @@ export const i2vModels = [
   "maxVideos": 5,
   "provider": "kling",
   "provider_name": "Kling AI",
-  "example_url": "https://cdn.muapi.ai/assets/kling-v3.0-omni-pro-text-to-video.mp4",
-  "image_url": "https://cdn.muapi.ai/assets/kling-v3.0-omni-pro-text-to-video.avif"
+  "example_url": "https://cdn.muapi.ai/assets/8ecb487e-4412-43e2-8048-89b8a29b46f6.avif",
+  "image_url": "https://cdn.muapi.ai/assets/8ecb487e-4412-43e2-8048-89b8a29b46f6.avif"
 },
 {
   "id": "kling-4.0-flash-keyframe-to-video",
@@ -31830,8 +32706,8 @@ export const i2vModels = [
   "imageOptional": false,
   "provider": "kling",
   "provider_name": "Kling AI",
-  "example_url": "https://cdn.muapi.ai/assets/kling-v3.0-omni-pro-text-to-video.mp4",
-  "image_url": "https://cdn.muapi.ai/assets/kling-v3.0-omni-pro-text-to-video.avif"
+  "example_url": "https://cdn.muapi.ai/assets/ae527e40-7bbe-490a-aed8-cb701f32bae4.avif",
+  "image_url": "https://cdn.muapi.ai/assets/ae527e40-7bbe-490a-aed8-cb701f32bae4.avif"
 },
   {
     "id": "minimax-h3-max-spicy-image-to-video",
@@ -31902,8 +32778,8 @@ export const i2vModels = [
     "provider": "minimax",
     "provider_name": "Minimax",
     "description": "MiniMax H3 Max Spicy Image to Video is the relaxed-moderation tier of MiniMax H3 Max, animating a source image with native audio at 480p or 768p through the Muapi API.",
-    "example_url": "https://cdn.muapi.ai/assets/image_download_27.avif",
-    "image_url": "https://cdn.muapi.ai/assets/image_download_27.avif"
+    "example_url": "https://cdn.muapi.ai/assets/8c8fc0ce-9229-4cdc-86fb-e0e385da59c0.avif",
+    "image_url": "https://cdn.muapi.ai/assets/8c8fc0ce-9229-4cdc-86fb-e0e385da59c0.avif"
   },
   {
     "id": "minimax-h3-max-spicy-reference-to-video",
@@ -32010,8 +32886,8 @@ export const i2vModels = [
     "provider": "minimax",
     "provider_name": "Minimax",
     "description": "MiniMax H3 Max Spicy Reference to Video is the relaxed-moderation tier of MiniMax H3 Max, generating video from image, video and audio references at 480p or 768p through the Muapi API.",
-    "example_url": "https://cdn.muapi.ai/assets/image_download_26.avif",
-    "image_url": "https://cdn.muapi.ai/assets/image_download_26.avif"
+    "example_url": "https://cdn.muapi.ai/assets/8f6af571-c796-4458-be02-a929d273935f.avif",
+    "image_url": "https://cdn.muapi.ai/assets/8f6af571-c796-4458-be02-a929d273935f.avif"
   },
   {
     "id": "minimax-h3-max-turbo-spicy-image-to-video",
@@ -32082,8 +32958,8 @@ export const i2vModels = [
     "provider": "minimax",
     "provider_name": "Minimax",
     "description": "MiniMax H3 Max Turbo Spicy Image to Video is the relaxed-moderation tier of MiniMax H3 Max Turbo, animating a source image at low cost at 480p or 768p through the Muapi API.",
-    "example_url": "https://cdn.muapi.ai/assets/image_download_27.avif",
-    "image_url": "https://cdn.muapi.ai/assets/image_download_27.avif"
+    "example_url": "https://cdn.muapi.ai/assets/3753c4ea-e15c-45d9-895b-46b0a007f8eb.avif",
+    "image_url": "https://cdn.muapi.ai/assets/3753c4ea-e15c-45d9-895b-46b0a007f8eb.avif"
   },
   {
     "id": "ltx-2.5-fast-image-to-video",
@@ -32164,7 +33040,9 @@ export const i2vModels = [
       }
     },
     "provider": "lightricks",
-    "provider_name": "Lightricks"
+    "provider_name": "Lightricks",
+    "example_url": "https://cdn.muapi.ai/assets/8471213e-b43d-4fee-9ddf-3c290b0b1c94.avif",
+    "image_url": "https://cdn.muapi.ai/assets/8471213e-b43d-4fee-9ddf-3c290b0b1c94.avif"
   },
   {
     "id": "ltx-2.5-pro-image-to-video",
@@ -32239,7 +33117,9 @@ export const i2vModels = [
       }
     },
     "provider": "lightricks",
-    "provider_name": "Lightricks"
+    "provider_name": "Lightricks",
+    "example_url": "https://cdn.muapi.ai/assets/9757fe25-4da5-4057-9e91-333234159691.avif",
+    "image_url": "https://cdn.muapi.ai/assets/9757fe25-4da5-4057-9e91-333234159691.avif"
   }
 ,
   {
@@ -33221,7 +34101,9 @@ export const i2vModels = [
       }
     },
     "provider": "vidu",
-    "provider_name": "Vidu"
+    "provider_name": "Vidu",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/vidu-q3-pro-image-to-video.avif",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/vidu-q3-pro-image-to-video.mp4"
   },
   {
     "id": "vidu-q3-pro-spicy-first-last-frames",
@@ -33307,7 +34189,9 @@ export const i2vModels = [
       }
     },
     "provider": "vidu",
-    "provider_name": "Vidu"
+    "provider_name": "Vidu",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/vidu-q3-pro-first-last-frames-1.avif",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/vidu-q3-pro-first-last-frames.mp4"
   },
   {
     "id": "vidu-q3-turbo-spicy-image-to-video",
@@ -33383,7 +34267,9 @@ export const i2vModels = [
       }
     },
     "provider": "vidu",
-    "provider_name": "Vidu"
+    "provider_name": "Vidu",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/vidu-q3-turbo-image-to-video.avif",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/vidu-q3-turbo-image-to-video.mp4"
   },
   {
     "id": "vidu-q3-turbo-spicy-first-last-frames",
@@ -33470,7 +34356,9 @@ export const i2vModels = [
       }
     },
     "provider": "vidu",
-    "provider_name": "Vidu"
+    "provider_name": "Vidu",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/vidu-q3-turbo-first-last-frames-1.avif",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/vidu-q3-turbo-first-last-frames.mp4"
   },
   {
     "id": "vidu-q4-spicy-image-to-video",
@@ -33533,7 +34421,9 @@ export const i2vModels = [
       }
     },
     "provider": "vidu",
-    "provider_name": "Vidu"
+    "provider_name": "Vidu",
+    "image_url": "https://cdn.muapi.ai/assets/3e7f23e7-27b7-4bd2-9ea2-4e0e662f2be4.avif",
+    "example_url": "https://cdn.muapi.ai/assets/3e7f23e7-27b7-4bd2-9ea2-4e0e662f2be4.avif"
   },
   {
     "id": "vidu-q4-spicy-reference-to-video",
@@ -33613,7 +34503,9 @@ export const i2vModels = [
       }
     },
     "provider": "vidu",
-    "provider_name": "Vidu"
+    "provider_name": "Vidu",
+    "image_url": "https://cdn.muapi.ai/assets/3cdf0a3b-de34-4bbe-8df1-c32b0f374a09.avif",
+    "example_url": "https://cdn.muapi.ai/assets/3cdf0a3b-de34-4bbe-8df1-c32b0f374a09.avif"
   }
 ];
 
@@ -33732,7 +34624,9 @@ export const v2vModels = [
     "hasPrompt": false,
     "description": "Remove watermarks, logos, captions, and unwanted text from videos.",
     "provider": "muapi",
-    "provider_name": "Muapi"
+    "provider_name": "Muapi",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/watermark-remover-out.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/watermark-remover.avif"
   },
   {
     "id": "kling-v2.6-std-motion-control",
@@ -33746,7 +34640,9 @@ export const v2vModels = [
     "promptRequired": true,
     "description": "Kling v2.6 Pro Motion Control allows precise control over camera movement, subject motion, and scene dynamics during video generation.",
     "provider": "kling",
-    "provider_name": "Kling AI"
+    "provider_name": "Kling AI",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/kling-v2.6-std-motion-control.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/kling-v2.6-std-motion-control.avif"
   },
   {
     "id": "kling-v3.0-std-motion-control",
@@ -33759,7 +34655,9 @@ export const v2vModels = [
     "inputs": KLING_3_MOTION_INPUTS,
     "description": "Kling V3.0 Standard Motion Control allows for precise control over the camera and subject movement in generated videos.",
     "provider": "kling",
-    "provider_name": "Kling AI"
+    "provider_name": "Kling AI",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/kling-v3.0-std-motion-control.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/kling-v3.0-std-motion-control.avif"
   },
   {
     "id": "kling-v3.0-pro-motion-control",
@@ -33772,7 +34670,9 @@ export const v2vModels = [
     "inputs": KLING_3_MOTION_INPUTS,
     "description": "Kling V3.0 Pro Motion Control provides the highest level of detail and control for video generation.",
     "provider": "kling",
-    "provider_name": "Kling AI"
+    "provider_name": "Kling AI",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/kling-v3.0-pro-motion-control.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/kling-v3.0-pro-motion-control.avif"
   }
 ,
   {
@@ -33785,7 +34685,9 @@ export const v2vModels = [
     "hasPrompt": false,
     "description": "Replace faces in videos with stunning realism.",
     "provider": "muapi",
-    "provider_name": "Muapi"
+    "provider_name": "Muapi",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/ai-video-face-swap.avif",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/ai-video-face-swap.avif"
   },
   {
     "id": "mmaudio-v2-video-to-video",
@@ -33796,7 +34698,9 @@ export const v2vModels = [
     "hasPrompt": true,
     "description": "MMAudio-v2 generates high-quality, synchronized audio from video or text inputs.",
     "provider": "mmaudio",
-    "provider_name": "MMAudio"
+    "provider_name": "MMAudio",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/mmaudio-v2-video-to-video.avif",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/mmaudio-v2-video-to-video.avif"
   },
   {
     "id": "runway-aleph-v2v",
@@ -33807,7 +34711,9 @@ export const v2vModels = [
     "hasPrompt": true,
     "description": "Transform any input video into a new visual style or scene while preserving motion and structure.",
     "provider": "runway",
-    "provider_name": "RunwayML"
+    "provider_name": "RunwayML",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/runway-aleph-v2v.avif",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/runway-aleph-v2v.avif"
   },
 
   {
@@ -33820,7 +34726,9 @@ export const v2vModels = [
     "hasPrompt": true,
     "description": "Bring your characters and worlds to life with AI Dance Effects — a creative video effect that adds playful, dynamic, and cinematic motion to your generations.",
     "provider": "muapi",
-    "provider_name": "Muapi"
+    "provider_name": "Muapi",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/example.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/example.avif"
   },
   {
     "id": "ai-video-upscaler",
@@ -33831,7 +34739,9 @@ export const v2vModels = [
     "hasPrompt": false,
     "description": "The AI Video Upscaler is a powerful tool designed to enhance the resolution and quality of videos.",
     "provider": "muapi",
-    "provider_name": "Muapi"
+    "provider_name": "Muapi",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/video-upscaler-output.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/video-upscaler.avif"
   },
   {
     "id": "wan2.2-edit-video",
@@ -33846,7 +34756,9 @@ export const v2vModels = [
     },
     "description": "Easily modify existing videos using simple text commands.",
     "provider": "alibaba",
-    "provider_name": "Alibaba"
+    "provider_name": "Alibaba",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/wan2.2-video-editing.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/wan2.2-video-edit.avif"
   },
   {
     "id": "heygen-video-translate",
@@ -33857,7 +34769,9 @@ export const v2vModels = [
     "hasPrompt": false,
     "description": "Convert any video into 175+ languages with synchronized voice translation, AI-voice cloning, and accurate lip sync. Input videos can be up to 120 seconds long.",
     "provider": "muapi",
-    "provider_name": "Muapi"
+    "provider_name": "Muapi",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/heygen-video-out.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/heygen-image.avif"
   },
   {
     "id": "topaz-video-upscale",
@@ -33868,7 +34782,9 @@ export const v2vModels = [
     "hasPrompt": false,
     "description": "The AI Video Upscaler is a powerful tool designed to enhance the resolution and quality of videos.",
     "provider": "topaz",
-    "provider_name": "Topaz Labs"
+    "provider_name": "Topaz Labs",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/topaz-upscaler.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/topaz-upscaler.avif"
   },
   {
     "id": "ai-video-upscaler-pro",
@@ -33879,7 +34795,9 @@ export const v2vModels = [
     "hasPrompt": false,
     "description": "The AI Video Upscaler is a powerful tool designed to enhance the resolution and quality of videos.",
     "provider": "muapi",
-    "provider_name": "Muapi"
+    "provider_name": "Muapi",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/video-upscaler-pro-out.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/video-upscaler-pro.avif"
   },
   {
     "id": "remix-video",
@@ -33890,7 +34808,9 @@ export const v2vModels = [
     "hasPrompt": false,
     "description": "Transform and resize your videos effortlessly with remix video tool.",
     "provider": "muapi",
-    "provider_name": "Muapi"
+    "provider_name": "Muapi",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/remix-video-out.jpg",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/remix-video-out.avif"
   },
   {
     "id": "kling-o1-video-edit",
@@ -33910,7 +34830,9 @@ export const v2vModels = [
     "inputs": KLING_O1_PRO_EDIT_INPUTS,
     "description": "Kling O1 Video Edit lets you send an existing video clip plus an instruction/prompt to edit or transform the clip while preserving temporal coherence and subject identity.",
     "provider": "kling",
-    "provider_name": "Kling AI"
+    "provider_name": "Kling AI",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/kling-o1-video-edit.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/kling-o1-video-edit.avif"
   },
   {
     "id": "kling-o1-video-edit-fast",
@@ -33930,7 +34852,9 @@ export const v2vModels = [
     "inputs": KLING_O1_PRO_EDIT_INPUTS,
     "description": "Video Edit Fast is the lightweight, high-speed editing mode of Kling O1.",
     "provider": "kling",
-    "provider_name": "Kling AI"
+    "provider_name": "Kling AI",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/kling-o1-video-edit-fast.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/kling-o1-video-edit-fast.avif"
   },
   {
     "id": "kling-o1-standard-video-edit",
@@ -33950,7 +34874,9 @@ export const v2vModels = [
     "inputs": KLING_O1_EDIT_INPUTS,
     "description": "Kling O1 Standard Video-to-Video Edit modifies an existing video while preserving its original structure, motion, and realism.",
     "provider": "kling",
-    "provider_name": "Kling AI"
+    "provider_name": "Kling AI",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/kling-o1-standard-video-edit.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/kling-o1-standard-video-edit.avif"
   },
   {
     "id": "wan2.2-spicy-video-extend",
@@ -33969,7 +34895,9 @@ export const v2vModels = [
     },
     "description": "Wan-2.2-spicy Video Extend continues an existing video by generating new frames that match the original style but add stronger motion, bolder effects, and spicier dramatics.",
     "provider": "alibaba",
-    "provider_name": "Alibaba"
+    "provider_name": "Alibaba",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/wan2.2-spicy-video-extend.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/wan2.2-spicy-video-extend.avif"
   },
   {
     "id": "seedance-v1.5-pro-video-extend",
@@ -33982,7 +34910,9 @@ export const v2vModels = [
     "inputs": SEEDANCE_15_EXTEND_INPUTS,
     "description": "Seedance v1.5 Pro Video Extend continues an existing video by generating additional frames that match the original scene’s style, lighting, motion, and mood.",
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/seedance-v1.5-pro-video-extend.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/seedance-v1.5-pro-video-extend.avif"
   },
   {
     "id": "seedance-v1.5-pro-video-extend-fast",
@@ -33998,7 +34928,9 @@ export const v2vModels = [
     },
     "description": "Seedance v1.5 Pro Video Extend Fast quickly extends an existing video by generating a short continuation that matches the original style, motion, and lighting.",
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/seedance-v1.5-pro-video-extend-fast.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/seedance-v1.5-pro-video-extend-fast.avif"
   },
   {
     "id": "add-video-watermark",
@@ -34010,7 +34942,9 @@ export const v2vModels = [
     "hasPrompt": false,
     "description": "Add custom watermark to videos with adjustable position, opacity, and size.",
     "provider": "muapi",
-    "provider_name": "Muapi"
+    "provider_name": "Muapi",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/add-video-watermark.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/add-video-watermark.avif"
   },
   {
     "id": "seedance-2-watermark-remover",
@@ -34021,7 +34955,9 @@ export const v2vModels = [
     "hasPrompt": false,
     "description": "🎉 FREE for a limited time — Remove SD 2.0 watermarks from videos using LaMa AI inpainting.",
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/seedance-2.0-watermark-remover.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/seedance-v2.0-i2v.avif"
   },
   {
     "id": "ai-captions",
@@ -34032,7 +34968,9 @@ export const v2vModels = [
     "hasPrompt": false,
     "description": "Add AI-generated animated captions to any video using Vadoo's caption engine.",
     "provider": "muapi",
-    "provider_name": "Muapi"
+    "provider_name": "Muapi",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/ai-video-effects.avif",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/seedance-v2.0-i2v.mp4"
   },
   {
     "id": "ltx-2.3-video-extend",
@@ -34052,7 +34990,9 @@ export const v2vModels = [
     },
     "description": "LTX-2.3 Video Extend seamlessly continues an existing video clip by generating additional frames that match the original motion, style, and scene composition.",
     "provider": "lightricks",
-    "provider_name": "Lightricks"
+    "provider_name": "Lightricks",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/ltx-2.3-video-extend.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/ltx-2.3-image-to-video.avif"
   },
   {
     "id": "seedance-2-video-watermark-remover-pro",
@@ -34063,7 +35003,9 @@ export const v2vModels = [
     "hasPrompt": false,
     "description": "SD 2 Video Watermark Remover Pro uses the SD 2 AI model to remove watermarks, logos, and overlaid text from videos with high accuracy.",
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/watermark-remover-out.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/watermark-remover.avif"
   },
   {
     "id": "pixverse-v6-extend",
@@ -34096,7 +35038,9 @@ export const v2vModels = [
     },
     "description": "Extend any existing video with new frames using PixVerse V6.",
     "provider": "pixverse",
-    "provider_name": "Pixverse"
+    "provider_name": "Pixverse",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/pixverse-v6-extend.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/pixverse-v6-t2v.avif"
   },
   {
     "id": "wan2.7-video-extend",
@@ -34118,7 +35062,9 @@ export const v2vModels = [
     },
     "description": "Extend existing videos seamlessly with Wan 2.7.",
     "provider": "alibaba",
-    "provider_name": "Alibaba"
+    "provider_name": "Alibaba",
+    "example_url": "https://cdn.muapi.ai/assets/df141670-3f90-4a45-b1e8-1d720cc4b5ba.avif",
+    "image_url": "https://cdn.muapi.ai/assets/df141670-3f90-4a45-b1e8-1d720cc4b5ba.avif"
   },
   {
     "id": "wan2.7-video-edit",
@@ -34147,7 +35093,9 @@ export const v2vModels = [
     },
     "description": "Perform prompt-driven video editing with multi-image reference support.",
     "provider": "alibaba",
-    "provider_name": "Alibaba"
+    "provider_name": "Alibaba",
+    "example_url": "https://cdn.muapi.ai/assets/d5c06c48-8d45-4c40-9e42-e620f1279bc4.avif",
+    "image_url": "https://cdn.muapi.ai/assets/d5c06c48-8d45-4c40-9e42-e620f1279bc4.avif"
   },
   {
     "id": "happy-horse-1-video-edit-1080p",
@@ -34163,7 +35111,9 @@ export const v2vModels = [
     "inputs": HAPPY_HORSE_EDIT_INPUTS,
     "description": "Happy Horse 1.0 Video Edit (1080p) - modify an input video at 1080p using a natural-language instruction with optional reference images.",
     "provider": "happy-horse",
-    "provider_name": "Happy Horse"
+    "provider_name": "Happy Horse",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/happy-horse-1-video-edit-720p.avif",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/happy-horse-1-video-edit-1080p.mp4"
   },
   {
     "id": "happy-horse-1-video-edit-720p",
@@ -34179,7 +35129,9 @@ export const v2vModels = [
     "inputs": HAPPY_HORSE_EDIT_INPUTS,
     "description": "Happy Horse 1.0 Video Edit (720p) - modify an input video at 720p using a natural-language instruction with optional reference images.",
     "provider": "happy-horse",
-    "provider_name": "Happy Horse"
+    "provider_name": "Happy Horse",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/happy-horse-1-video-edit-720p.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/happy-horse-1-video-edit-720p.avif"
   },
   {
     "id": "happy-horse-1.1-video-edit-1080p",
@@ -34195,7 +35147,9 @@ export const v2vModels = [
     "inputs": HAPPY_HORSE_EDIT_INPUTS,
     "description": "Happy Horse 1.1 Video Edit (1080p) — modify an input video using natural-language instructions with optional reference images.",
     "provider": "happy-horse",
-    "provider_name": "Happy Horse"
+    "provider_name": "Happy Horse",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/happy-horse-1-video-edit-720p.avif",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/happy-horse-1-video-edit-1080p.mp4"
   },
   {
     "id": "happy-horse-1.1-video-edit-720p",
@@ -34211,7 +35165,9 @@ export const v2vModels = [
     "inputs": HAPPY_HORSE_EDIT_INPUTS,
     "description": "Happy Horse 1.1 Video Edit (720p) — modify an input video using natural-language instructions with optional reference images.",
     "provider": "happy-horse",
-    "provider_name": "Happy Horse"
+    "provider_name": "Happy Horse",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/happy-horse-1-video-edit-720p.avif",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/happy-horse-1-video-edit-1080p.mp4"
   },
   {
     "id": "gemini-omni-video-edit",
@@ -34225,7 +35181,9 @@ export const v2vModels = [
     "promptRequired": true,
     "description": "Gemini Omni Video Edit — natively multimodal video-to-video editing.",
     "provider": "google",
-    "provider_name": "Google"
+    "provider_name": "Google",
+    "image_url": "https://cdn.muapi.ai/assets/gemini-omni-video-edit.avif",
+    "example_url": "https://cdn.muapi.ai/assets/gemini-omni-video-edit.avif"
   },
   {
     "id": "video-background-remover",
@@ -34236,7 +35194,9 @@ export const v2vModels = [
     "hasPrompt": false,
     "description": "Video Background Remover automatically removes the background from any video, producing a clean cutout of the subject with a transparent or solid-color backdrop.",
     "provider": "muapi",
-    "provider_name": "Muapi"
+    "provider_name": "Muapi",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/video-upscaler-output.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/video-upscaler.avif"
   },
   {
     "id": "kling-v2.6-pro-motion-control",
@@ -34250,7 +35210,9 @@ export const v2vModels = [
     "promptRequired": true,
     "description": "Kling v2.6 Pro Motion Control allows precise control over camera movement, subject motion, and scene dynamics during video generation.",
     "provider": "kling",
-    "provider_name": "Kling AI"
+    "provider_name": "Kling AI",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/kling-2.6-motion-control.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/kling-2.6-motion-control.avif"
   },
   {
     "id": "infinitetalk-video-to-video",
@@ -34308,7 +35270,9 @@ export const v2vModels = [
     },
     "description": "InfiniteTalk Video-to-Video enhances or transforms existing videos by syncing the subject\u2019s lip movements and facial expressions with new dialogue or speech. Instead of starting from a still image, you provide a video clip, and the model seamlessly reanimates the speaker\u2019s mouth and expressions to match the script.",
     "provider": "infinite-talk",
-    "provider_name": "Infinite Talk"
+    "provider_name": "Infinite Talk",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/infinite-video-video.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/infinite-video-image.avif"
   },
   {
     "id": "wan2.2-animate",
@@ -34378,7 +35342,9 @@ export const v2vModels = [
     },
     "description": "Wan2.2 Animate is a video-to-video model for animating a character or replacing a character in existing video clips. It replicates holistic movement and facial expressions from a reference video or pose while preserving the target character\u2019s appearance. You upload both an image (for the character) and a video containing motion/expression, and the model generates a video where the character in your image moves like the reference. Supports 480p or 720p, up to 120 seconds",
     "provider": "alibaba",
-    "provider_name": "Alibaba"
+    "provider_name": "Alibaba",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/wan2.2-animate-out.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/wan2.2-animate-image.avif"
   },
   {
     "id": "volcengine-video-to-video-lip-sync",
@@ -34466,7 +35432,9 @@ export const v2vModels = [
     },
     "description": "Drive a video's lip movements to match a target audio track, producing a lip-synced video output.",
     "provider": "volcengine-lipsync",
-    "provider_name": "Volcengine Lipsync"
+    "provider_name": "Volcengine Lipsync",
+    "example_url": "https://cdn.muapi.ai/assets/971e14c3-82db-4a7b-877e-97c44fa9737b.avif",
+    "image_url": "https://cdn.muapi.ai/assets/971e14c3-82db-4a7b-877e-97c44fa9737b.avif"
   },
   {
     "id": "seedance-2.5-video-edit",
@@ -34569,7 +35537,9 @@ export const v2vModels = [
     },
     "description": "Seedance 2.5 Video Edit edits an input video from a natural-language prompt. The reference video drives subject identity, composition, and motion while the model rewrites lighting, style, weather, environment, or specific elements as instructed.",
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/923904cb-38a9-4c7f-9a33-15cc1050f899.avif",
+    "image_url": "https://cdn.muapi.ai/assets/923904cb-38a9-4c7f-9a33-15cc1050f899.avif"
   },
   {
     "id": "seedance-2.5-video-edit-480p",
@@ -34672,7 +35642,9 @@ export const v2vModels = [
     },
     "description": "Seedance 2.5 Video Edit 480p edits an input video from a natural-language prompt. The reference video drives subject identity, composition, and motion while the model rewrites lighting, style, weather, environment, or specific elements as instructed.",
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/2771b929-4019-4195-b6c2-1f1ba3f5a52d.avif",
+    "image_url": "https://cdn.muapi.ai/assets/2771b929-4019-4195-b6c2-1f1ba3f5a52d.avif"
   },
   {
     "id": "seedance-2.5-video-edit-1080p",
@@ -34775,7 +35747,9 @@ export const v2vModels = [
     },
     "description": "Seedance 2.5 Video Edit 1080p edits an input video from a natural-language prompt. The reference video drives subject identity, composition, and motion while the model rewrites lighting, style, weather, environment, or specific elements as instructed.",
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/b5c5d74f-67fa-4790-a33b-55fe61ebc70f.avif",
+    "image_url": "https://cdn.muapi.ai/assets/b5c5d74f-67fa-4790-a33b-55fe61ebc70f.avif"
   },
   {
     "id": "seedance-2.5-video-edit-4k",
@@ -34878,7 +35852,9 @@ export const v2vModels = [
     },
     "description": "Seedance 2.5 Video Edit 4K edits an input video from a natural-language prompt. The reference video drives subject identity, composition, and motion while the model rewrites lighting, style, weather, environment, or specific elements as instructed.",
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/da47aa4f-1ed0-46b7-8c0f-bff0159e5c69.avif",
+    "image_url": "https://cdn.muapi.ai/assets/da47aa4f-1ed0-46b7-8c0f-bff0159e5c69.avif"
   },
   {
     "id": "seedance-2.5-video-extend",
@@ -34963,7 +35939,9 @@ export const v2vModels = [
     },
     "description": "Seedance 2.5 Video Extend extends an input video with a new cinematic continuation generated from its last frame and a natural-language prompt.",
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/9b65f683-aa0b-4400-b4a2-9a6937c8834e.avif",
+    "image_url": "https://cdn.muapi.ai/assets/9b65f683-aa0b-4400-b4a2-9a6937c8834e.avif"
   },
   {
     "id": "seedance-2.5-video-extend-480p",
@@ -35048,7 +36026,9 @@ export const v2vModels = [
     },
     "description": "Seedance 2.5 Video Extend 480p extends an input video with a new cinematic continuation generated from its last frame and a natural-language prompt.",
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/72baf284-2de2-469a-9b0b-4355710b5d21.avif",
+    "image_url": "https://cdn.muapi.ai/assets/72baf284-2de2-469a-9b0b-4355710b5d21.avif"
   },
   {
     "id": "seedance-2.5-video-extend-1080p",
@@ -35133,7 +36113,9 @@ export const v2vModels = [
     },
     "description": "Seedance 2.5 Video Extend 1080p extends an input video with a new cinematic continuation generated from its last frame and a natural-language prompt.",
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/13fcff0e-58b6-4c56-8c78-7065ac5ac655.avif",
+    "image_url": "https://cdn.muapi.ai/assets/13fcff0e-58b6-4c56-8c78-7065ac5ac655.avif"
   },
   {
     "id": "seedance-2.5-video-extend-4k",
@@ -35218,7 +36200,9 @@ export const v2vModels = [
     },
     "description": "Seedance 2.5 Video Extend 4K extends an input video with a new cinematic continuation generated from its last frame and a natural-language prompt.",
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/e7b921f2-9c1f-4866-9d08-1309cf6b48c5.avif",
+    "image_url": "https://cdn.muapi.ai/assets/e7b921f2-9c1f-4866-9d08-1309cf6b48c5.avif"
   },
   {
     "id": "seedance-2.5-intl-video-edit",
@@ -35321,7 +36305,9 @@ export const v2vModels = [
     },
     "description": "Seedance 2.5 Video Edit edits an input video from a natural-language prompt. The reference video drives subject identity, composition, and motion while the model rewrites lighting, style, weather, environment, or specific elements as instructed. This international-region endpoint is served via a Dreamina-hosted deployment of the same Seedance 2.5 model, for traffic outside mainland China.",
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/912d4a56-ebda-4cbd-9a33-9be28915fe24.avif",
+    "image_url": "https://cdn.muapi.ai/assets/912d4a56-ebda-4cbd-9a33-9be28915fe24.avif"
   },
   {
     "id": "seedance-2.5-spicy-video-edit",
@@ -35424,7 +36410,9 @@ export const v2vModels = [
     },
     "description": "Seedance 2.5 Video Edit edits an input video from a natural-language prompt. The reference video drives subject identity, composition, and motion while the model rewrites lighting, style, weather, environment, or specific elements as instructed. This Spicy endpoint is the relaxed-moderation sibling of the standard tier, with lighter content-safety filtering and bolder, higher-contrast output.",
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/9d565750-e3da-4d5a-bfa2-00230927d2c0.avif",
+    "image_url": "https://cdn.muapi.ai/assets/9d565750-e3da-4d5a-bfa2-00230927d2c0.avif"
   },
   {
     "id": "seedance-2.5-intl-video-edit-480p",
@@ -35527,7 +36515,9 @@ export const v2vModels = [
     },
     "description": "Seedance 2.5 Video Edit 480p edits an input video from a natural-language prompt. The reference video drives subject identity, composition, and motion while the model rewrites lighting, style, weather, environment, or specific elements as instructed. This international-region endpoint is served via a Dreamina-hosted deployment of the same Seedance 2.5 model, for traffic outside mainland China.",
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/5abf561a-b9bd-46ce-a25f-601807060cdb.avif",
+    "image_url": "https://cdn.muapi.ai/assets/5abf561a-b9bd-46ce-a25f-601807060cdb.avif"
   },
   {
     "id": "seedance-2.5-spicy-video-edit-480p",
@@ -35630,7 +36620,9 @@ export const v2vModels = [
     },
     "description": "Seedance 2.5 Video Edit 480p edits an input video from a natural-language prompt. The reference video drives subject identity, composition, and motion while the model rewrites lighting, style, weather, environment, or specific elements as instructed. This Spicy endpoint is the relaxed-moderation sibling of the standard tier, with lighter content-safety filtering and bolder, higher-contrast output.",
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/3083e098-eebf-4ee1-9484-ef4cbf3cfc28.avif",
+    "image_url": "https://cdn.muapi.ai/assets/3083e098-eebf-4ee1-9484-ef4cbf3cfc28.avif"
   },
   {
     "id": "seedance-2.5-intl-video-edit-1080p",
@@ -35733,7 +36725,9 @@ export const v2vModels = [
     },
     "description": "Seedance 2.5 Video Edit 1080p edits an input video from a natural-language prompt. The reference video drives subject identity, composition, and motion while the model rewrites lighting, style, weather, environment, or specific elements as instructed. This international-region endpoint is served via a Dreamina-hosted deployment of the same Seedance 2.5 model, for traffic outside mainland China.",
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/85c46e70-d9c4-4c92-960a-ac11b176977c.avif",
+    "image_url": "https://cdn.muapi.ai/assets/85c46e70-d9c4-4c92-960a-ac11b176977c.avif"
   },
   {
     "id": "seedance-2.5-spicy-video-edit-1080p",
@@ -35836,7 +36830,9 @@ export const v2vModels = [
     },
     "description": "Seedance 2.5 Video Edit 1080p edits an input video from a natural-language prompt. The reference video drives subject identity, composition, and motion while the model rewrites lighting, style, weather, environment, or specific elements as instructed. This Spicy endpoint is the relaxed-moderation sibling of the standard tier, with lighter content-safety filtering and bolder, higher-contrast output.",
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/907d8a45-0c86-4c1f-a0c4-8546faea3f63.avif",
+    "image_url": "https://cdn.muapi.ai/assets/907d8a45-0c86-4c1f-a0c4-8546faea3f63.avif"
   },
   {
     "id": "seedance-2.5-intl-video-edit-4k",
@@ -35939,7 +36935,9 @@ export const v2vModels = [
     },
     "description": "Seedance 2.5 Video Edit 4K edits an input video from a natural-language prompt. The reference video drives subject identity, composition, and motion while the model rewrites lighting, style, weather, environment, or specific elements as instructed. This international-region endpoint is served via a Dreamina-hosted deployment of the same Seedance 2.5 model, for traffic outside mainland China.",
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/fe24745f-fe70-434c-9b51-cfc6ba831132.avif",
+    "image_url": "https://cdn.muapi.ai/assets/fe24745f-fe70-434c-9b51-cfc6ba831132.avif"
   },
   {
     "id": "seedance-2.5-spicy-video-edit-4k",
@@ -36042,7 +37040,9 @@ export const v2vModels = [
     },
     "description": "Seedance 2.5 Video Edit 4K edits an input video from a natural-language prompt. The reference video drives subject identity, composition, and motion while the model rewrites lighting, style, weather, environment, or specific elements as instructed. This Spicy endpoint is the relaxed-moderation sibling of the standard tier, with lighter content-safety filtering and bolder, higher-contrast output.",
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/174344fc-d077-4177-843c-37eea64a6f92.avif",
+    "image_url": "https://cdn.muapi.ai/assets/174344fc-d077-4177-843c-37eea64a6f92.avif"
   },
   {
     "id": "seedance-2.5-intl-video-extend",
@@ -36127,7 +37127,9 @@ export const v2vModels = [
     },
     "description": "Seedance 2.5 Video Extend extends an input video with a new cinematic continuation generated from its last frame and a natural-language prompt. This international-region endpoint is served via a Dreamina-hosted deployment of the same Seedance 2.5 model, for traffic outside mainland China.",
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/920e4792-85b7-47a9-bc93-c2632e33dffa.avif",
+    "image_url": "https://cdn.muapi.ai/assets/920e4792-85b7-47a9-bc93-c2632e33dffa.avif"
   },
   {
     "id": "seedance-2.5-spicy-video-extend",
@@ -36212,7 +37214,9 @@ export const v2vModels = [
     },
     "description": "Seedance 2.5 Video Extend extends an input video with a new cinematic continuation generated from its last frame and a natural-language prompt. This Spicy endpoint is the relaxed-moderation sibling of the standard tier, with lighter content-safety filtering and bolder, higher-contrast output.",
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/f4d7b1d1-59ac-4272-bac3-179ddee14be5.avif",
+    "image_url": "https://cdn.muapi.ai/assets/f4d7b1d1-59ac-4272-bac3-179ddee14be5.avif"
   },
   {
     "id": "seedance-2.5-intl-video-extend-480p",
@@ -36297,7 +37301,9 @@ export const v2vModels = [
     },
     "description": "Seedance 2.5 Video Extend 480p extends an input video with a new cinematic continuation generated from its last frame and a natural-language prompt. This international-region endpoint is served via a Dreamina-hosted deployment of the same Seedance 2.5 model, for traffic outside mainland China.",
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/99c8aaaa-9766-408e-8a6d-0d662e74558f.avif",
+    "image_url": "https://cdn.muapi.ai/assets/99c8aaaa-9766-408e-8a6d-0d662e74558f.avif"
   },
   {
     "id": "seedance-2.5-spicy-video-extend-480p",
@@ -36382,7 +37388,9 @@ export const v2vModels = [
     },
     "description": "Seedance 2.5 Video Extend 480p extends an input video with a new cinematic continuation generated from its last frame and a natural-language prompt. This Spicy endpoint is the relaxed-moderation sibling of the standard tier, with lighter content-safety filtering and bolder, higher-contrast output.",
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/de9581eb-59b1-414a-a817-a29b4875b854.avif",
+    "image_url": "https://cdn.muapi.ai/assets/de9581eb-59b1-414a-a817-a29b4875b854.avif"
   },
   {
     "id": "seedance-2.5-intl-video-extend-1080p",
@@ -36467,7 +37475,9 @@ export const v2vModels = [
     },
     "description": "Seedance 2.5 Video Extend 1080p extends an input video with a new cinematic continuation generated from its last frame and a natural-language prompt. This international-region endpoint is served via a Dreamina-hosted deployment of the same Seedance 2.5 model, for traffic outside mainland China.",
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/86f3103b-ab19-4d8d-a0b4-4f69db48b015.avif",
+    "image_url": "https://cdn.muapi.ai/assets/86f3103b-ab19-4d8d-a0b4-4f69db48b015.avif"
   },
   {
     "id": "seedance-2.5-spicy-video-extend-1080p",
@@ -36552,7 +37562,9 @@ export const v2vModels = [
     },
     "description": "Seedance 2.5 Video Extend 1080p extends an input video with a new cinematic continuation generated from its last frame and a natural-language prompt. This Spicy endpoint is the relaxed-moderation sibling of the standard tier, with lighter content-safety filtering and bolder, higher-contrast output.",
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/8c05587d-8854-4243-afd7-add48458f766.avif",
+    "image_url": "https://cdn.muapi.ai/assets/8c05587d-8854-4243-afd7-add48458f766.avif"
   },
   {
     "id": "seedance-2.5-intl-video-extend-4k",
@@ -36637,7 +37649,9 @@ export const v2vModels = [
     },
     "description": "Seedance 2.5 Video Extend 4K extends an input video with a new cinematic continuation generated from its last frame and a natural-language prompt. This international-region endpoint is served via a Dreamina-hosted deployment of the same Seedance 2.5 model, for traffic outside mainland China.",
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/3232cf8c-c523-4e0f-b3ac-478f6a73da98.avif",
+    "image_url": "https://cdn.muapi.ai/assets/3232cf8c-c523-4e0f-b3ac-478f6a73da98.avif"
   },
   {
     "id": "seedance-2.5-spicy-video-extend-4k",
@@ -36722,7 +37736,9 @@ export const v2vModels = [
     },
     "description": "Seedance 2.5 Video Extend 4K extends an input video with a new cinematic continuation generated from its last frame and a natural-language prompt. This Spicy endpoint is the relaxed-moderation sibling of the standard tier, with lighter content-safety filtering and bolder, higher-contrast output.",
     "provider": "bytedance",
-    "provider_name": "ByteDance"
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/ad62b032-7034-4e86-b30c-ba8eb95a714a.avif",
+    "image_url": "https://cdn.muapi.ai/assets/ad62b032-7034-4e86-b30c-ba8eb95a714a.avif"
   },
   {
     "id": "flux-3-video-extend",
@@ -36803,7 +37819,9 @@ export const v2vModels = [
     },
     "description": "FLUX 3 Video Extend continues an existing video clip with prompt-guided motion, scene development, and camera movement \u2014 with optional native synchronized audio \u2014 using Black Forest Labs' unified image/video/audio architecture. Source clips must be under 50 MB and under 15 seconds.",
     "provider": "blackforest",
-    "provider_name": "Black Forest Labs"
+    "provider_name": "Black Forest Labs",
+    "example_url": "https://cdn.muapi.ai/assets/8e67b3c6-c60a-4750-8491-ad168a7561d0.avif",
+    "image_url": "https://cdn.muapi.ai/assets/8e67b3c6-c60a-4750-8491-ad168a7561d0.avif"
   },
   {
     "id": "flux-3-video-upscaler",
@@ -36860,7 +37878,9 @@ export const v2vModels = [
     },
     "description": "FLUX 3 Video Upscaler raises FLUX 3 (or any) video output beyond its native resolution, preserving motion coherence and native audio sync while sharpening detail \u2014 useful since FLUX 3 Video launches capped at 720p ahead of a planned 1080p+ rollout.",
     "provider": "blackforest",
-    "provider_name": "Black Forest Labs"
+    "provider_name": "Black Forest Labs",
+    "image_url": "https://cdn.muapi.ai/assets/8e67b3c6-c60a-4750-8491-ad168a7561d0.avif",
+    "example_url": "https://cdn.muapi.ai/assets/8e67b3c6-c60a-4750-8491-ad168a7561d0.avif"
   },
   {
     "id": "flux-3-video-extend-draft",
@@ -36929,7 +37949,9 @@ export const v2vModels = [
     },
     "description": "FLUX 3 Video Extend Draft is a fast, lower-cost draft mode for testing continuity, camera movement, and visual consistency before extending a clip with FLUX 3 Video Extend.",
     "provider": "blackforest",
-    "provider_name": "Black Forest Labs"
+    "provider_name": "Black Forest Labs",
+    "example_url": "https://cdn.muapi.ai/assets/549e4a76-6099-4251-b5ac-94d7eaedd674.avif",
+    "image_url": "https://cdn.muapi.ai/assets/549e4a76-6099-4251-b5ac-94d7eaedd674.avif"
   },
   {
     "id": "gemini-omni-flash-1-1-edit",
@@ -36977,7 +37999,9 @@ export const v2vModels = [
     },
     "description": "Gemini Omni 1.1 Flash Video Edit \u2014 restyle or edit a source video with a single text instruction, powered by Gemini Omni's natively multimodal any-to-any model.",
     "provider": "google",
-    "provider_name": "Google"
+    "provider_name": "Google",
+    "example_url": "https://cdn.muapi.ai/assets/c0c41403-59bc-43fb-a290-30209b62a848.avif",
+    "image_url": "https://cdn.muapi.ai/assets/c0c41403-59bc-43fb-a290-30209b62a848.avif"
   },
   {
     "id": "gemini-omni-flash-1-2-edit",
@@ -37037,7 +38061,9 @@ export const v2vModels = [
     },
     "description": "Gemini Omni 1.2 Flash \u2014 edit an existing video with a simple text instruction, optionally guided by reference images. Output length follows the source video (max 15s).",
     "provider": "google",
-    "provider_name": "Google"
+    "provider_name": "Google",
+    "image_url": "https://cdn.muapi.ai/assets/fa61fdf7-ec54-44c5-91ab-6d05d7ac7417.avif",
+    "example_url": "https://cdn.muapi.ai/assets/fa61fdf7-ec54-44c5-91ab-6d05d7ac7417.avif"
   },
   {
     "id": "depth-anything",
@@ -37072,7 +38098,9 @@ export const v2vModels = [
     },
     "description": "Extract a per-frame depth map from a video or image using Depth Anything V2, for use as a motion/structure control signal in AI video generation.",
     "provider": "video",
-    "provider_name": "Muapi"
+    "provider_name": "Muapi",
+    "example_url": "https://cdn.muapi.ai/assets/2e20722e-62e2-408e-8046-e75c958940a2.avif",
+    "image_url": "https://cdn.muapi.ai/assets/2e20722e-62e2-408e-8046-e75c958940a2.avif"
   },
   {
     "id": "runway-act-two-v2v",
@@ -37120,7 +38148,8 @@ export const v2vModels = [
     },
     "provider": "runway",
     "description": "Take an existing character video and sync it with the motion from a reference video. This lets you update facial expressions, head turns, and speech gestures while keeping the original look and style. It’s perfect for reshooting performances, dubbing, or animating characters without re-rendering visuals.",
-    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/runway-act-two-v2v.avif"
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/runway-act-two-v2v.avif",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/runway-act-two-v2v.avif"
   },
   {
     "id": "luma-flash-reframe",
@@ -37539,8 +38568,8 @@ export const v2vModels = [
     "provider": "topaz",
     "provider_name": "Topaz Labs",
     "description": "Upscale a video with Topaz's Astra 2 creative diffusion model, generating new plausible detail while enlarging up to 4x and up to 4K.",
-    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/topaz-upscaler.mp4",
-    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/topaz-upscaler.avif"
+    "example_url": "https://cdn.muapi.ai/assets/e3d88a35-ef53-4173-9a2f-22524f034b4e.avif",
+    "image_url": "https://cdn.muapi.ai/assets/e3d88a35-ef53-4173-9a2f-22524f034b4e.avif"
   },
   {
     "id": "topaz-upscale-video-generative",
@@ -37610,8 +38639,8 @@ export const v2vModels = [
     "provider": "topaz",
     "provider_name": "Topaz Labs",
     "description": "Upscale a video with Topaz's Starlight generative models, reconstructing clean, temporally consistent detail for heavily degraded or low-resolution footage.",
-    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/topaz-upscaler.mp4",
-    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/topaz-upscaler.avif"
+    "example_url": "https://cdn.muapi.ai/assets/ed9c518a-48ec-4b0f-a0ab-7463b21589d6.avif",
+    "image_url": "https://cdn.muapi.ai/assets/ed9c518a-48ec-4b0f-a0ab-7463b21589d6.avif"
   },
   {
     "id": "topaz-upscale-video-precision",
@@ -37718,8 +38747,8 @@ export const v2vModels = [
     "provider": "topaz",
     "provider_name": "Topaz Labs",
     "description": "Upscale a video faithfully with Topaz's precision model library (Proteus, Artemis, Iris, Dione, Gaia, Rhea, Theia), tuned for clean broadcast/CGI/animation sources.",
-    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/topaz-upscaler.mp4",
-    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/topaz-upscaler.avif"
+    "example_url": "https://cdn.muapi.ai/assets/ee9fb82d-ab79-46b6-8fca-3a8d1234a8ef.avif",
+    "image_url": "https://cdn.muapi.ai/assets/ee9fb82d-ab79-46b6-8fca-3a8d1234a8ef.avif"
   }
 ,
 {
@@ -37786,8 +38815,8 @@ export const v2vModels = [
   "videoField": "video_url",
   "provider": "muapi",
   "provider_name": "Muapi",
-  "example_url": "https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
-  "image_url": "https://muapi.ai/blog/clipping.jpg"
+  "image_url": "https://muapi.ai/blog/clipping.jpg",
+  "example_url": "https://muapi.ai/blog/clipping.jpg"
 },
 {
   "id": "video-combiner",
@@ -37906,8 +38935,8 @@ export const v2vModels = [
   "videoField": "video_url",
   "provider": "muapi",
   "provider_name": "Muapi",
-  "example_url": "https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
-  "image_url": "https://muapi.ai/blog/clipping.jpg"
+  "image_url": "https://muapi.ai/blog/clipping.jpg",
+  "example_url": "https://muapi.ai/blog/clipping.jpg"
 }
 ,
   {
@@ -37920,8 +38949,6 @@ export const v2vModels = [
     "family": "video",
     "group_of": "video",
     "description": "Video Passthrough model.",
-    "example_url": "",
-    "image_url": "",
     "inputs": {
       "video_url": {
         "examples": [
@@ -37942,7 +38969,9 @@ export const v2vModels = [
       }
     },
     "provider": "unknown",
-    "provider_name": "Muapi"
+    "provider_name": "Muapi",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/ai-video-effects.avif",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/seedance-v2.0-i2v.mp4"
   },
   {
     "id": "motion-graphics-edit",
@@ -38103,8 +39132,8 @@ export const v2vModels = [
     "family": "seedance-2.5-motion-control",
     "group_of": "video",
     "description": "Recast an existing performance video with new performers while preserving the original motion, choreography, blocking, and camera work, and while keeping the original location. Upload a reference video plus character images of the new performers, and optionally a short instruction — the environment, motion, and camera work are automatically preserved and the identities are swapped.",
-    "example_url": "https://cdn.muapi.ai/assets/182831a1-4811-4527-82f5-f16675e9a49c.avif",
-    "image_url": "https://cdn.muapi.ai/assets/182831a1-4811-4527-82f5-f16675e9a49c.avif",
+    "example_url": "https://cdn.muapi.ai/assets/c5b7f77c-1507-4e4c-a14e-8e9e7abd82e2.avif",
+    "image_url": "https://cdn.muapi.ai/assets/c5b7f77c-1507-4e4c-a14e-8e9e7abd82e2.avif",
     "inputs": {
       "prompt": {
         "examples": [
@@ -38845,21 +39874,32 @@ export const v2vModels = [
 // Image-based: portrait image + audio → talking video
 // Video-based: existing video + audio → lipsync video
 export const lipsyncModels = [
-  // ── Image + Audio → Video ──────────────────────────────────────────────────
   {
     "id": "infinitetalk-image-to-video",
     "name": "Infinite Talk",
     "endpoint": "infinitetalk-image-to-video",
     "family": "infinitetalk",
+    "provider": "meigenai",
+    "provider_name": "MeiGen AI",
     "category": "image",
     "hasPrompt": true,
+    "required": [
+      "image_url",
+      "audio_url"
+    ],
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/infinite-image-image.avif",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/infinite-image-video.mp4",
     "description": "Animate a portrait image into a talking video driven by audio.",
     "inputs": {
       "resolution": {
         "type": "string",
         "title": "Resolution",
         "name": "resolution",
-        "enum": ["480p", "720p"],
+        "description": "Output resolution of the generated talking video.",
+        "enum": [
+          "480p",
+          "720p"
+        ],
         "default": "480p"
       }
     }
@@ -38869,15 +39909,27 @@ export const lipsyncModels = [
     "name": "Wan 2.2 Speech to Video",
     "endpoint": "wan2.2-speech-to-video",
     "family": "wan",
+    "provider": "alibaba",
+    "provider_name": "Alibaba",
     "category": "image",
     "hasPrompt": true,
+    "required": [
+      "image_url",
+      "audio_url"
+    ],
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/speech-to-video.avif",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/speech-to-video.mp4",
     "description": "Generate a talking portrait video from an image and audio using Wan 2.2.",
     "inputs": {
       "resolution": {
         "type": "string",
         "title": "Resolution",
         "name": "resolution",
-        "enum": ["480p", "720p"],
+        "description": "Output resolution of the generated video.",
+        "enum": [
+          "480p",
+          "720p"
+        ],
         "default": "480p"
       }
     }
@@ -38887,17 +39939,36 @@ export const lipsyncModels = [
     "name": "LTX 2.3 Lipsync",
     "endpoint": "ltx-2.3-lipsync",
     "family": "ltx",
+    "provider": "lightricks",
+    "provider_name": "Lightricks",
     "category": "image",
     "hasPrompt": true,
     "hasSeed": true,
-    "description": "High-quality lipsync from portrait image and audio using LTX 2.3.",
+    "required": [
+      "audio_url"
+    ],
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/ltx-2.3-lipsync.avif",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/ltx-2.3-lipsync.mp4",
+    "description": "High-quality lipsync from portrait image (optional) and audio using LTX 2.3.",
     "inputs": {
       "resolution": {
         "type": "string",
         "title": "Resolution",
         "name": "resolution",
-        "enum": ["480p", "720p", "1080p"],
+        "description": "The resolution of the generated video.",
+        "enum": [
+          "480p",
+          "720p",
+          "1080p"
+        ],
         "default": "720p"
+      },
+      "seed": {
+        "type": "int",
+        "title": "Seed",
+        "name": "seed",
+        "description": "Random seed (-1 for random).",
+        "default": -1
       }
     }
   },
@@ -38906,27 +39977,46 @@ export const lipsyncModels = [
     "name": "LTX 2 19B Lipsync",
     "endpoint": "ltx-2-19b-lipsync",
     "family": "ltx",
+    "provider": "lightricks",
+    "provider_name": "Lightricks",
     "category": "image",
     "hasPrompt": true,
-    "description": "Lipsync from portrait image and audio using LTX 2 19B model.",
+    "required": [
+      "audio_url"
+    ],
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/ltx-2-19b-lipsync.avif",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/ltx-2-19b-lipsync.mp4",
+    "description": "Lipsync from portrait image (optional) and audio using LTX 2 19B model.",
     "inputs": {
       "resolution": {
         "type": "string",
         "title": "Resolution",
         "name": "resolution",
-        "enum": ["480p", "720p", "1080p"],
+        "description": "Output resolution of the generated video.",
+        "enum": [
+          "480p",
+          "720p",
+          "1080p"
+        ],
         "default": "720p"
       }
     }
   },
-  // ── Video + Audio → Video ──────────────────────────────────────────────────
   {
     "id": "sync-lipsync",
     "name": "Sync Lipsync",
     "endpoint": "sync-lipsync",
     "family": "lipsync",
+    "provider": "sync",
+    "provider_name": "Sync",
     "category": "video",
     "hasPrompt": false,
+    "required": [
+      "audio_url",
+      "video_url"
+    ],
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/data/sync-lipsync.avif",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/data/sync-lipsync.mp4",
     "description": "Generate realistic lipsync animations from audio using Sync's advanced algorithms."
   },
   {
@@ -38934,8 +40024,16 @@ export const lipsyncModels = [
     "name": "LatentSync",
     "endpoint": "latentsync-video",
     "family": "lipsync",
+    "provider": "latentsync",
+    "provider_name": "LatentSync",
     "category": "video",
     "hasPrompt": false,
+    "required": [
+      "audio_url",
+      "video_url"
+    ],
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/data/latentsync.avif",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/data/latentsync.mp4",
     "description": "Video-to-video lipsync using LatentSync for high-quality audio-driven lip animations."
   },
   {
@@ -38943,8 +40041,16 @@ export const lipsyncModels = [
     "name": "Creatify Lipsync",
     "endpoint": "creatify-lipsync",
     "family": "lipsync",
+    "provider": "creatify",
+    "provider_name": "Creatify",
     "category": "video",
     "hasPrompt": false,
+    "required": [
+      "audio_url",
+      "video_url"
+    ],
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/data/creatify.avif",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/data/creatify.mp4",
     "description": "Realistic lipsync video optimized for speed, quality, and consistency by Creatify."
   },
   {
@@ -38952,8 +40058,16 @@ export const lipsyncModels = [
     "name": "Veed Lipsync",
     "endpoint": "veed-lipsync",
     "family": "lipsync",
+    "provider": "veed",
+    "provider_name": "VEED",
     "category": "video",
     "hasPrompt": false,
+    "required": [
+      "audio_url",
+      "video_url"
+    ],
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/data/veed.avif",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/data/veed.mp4",
     "description": "Generate realistic lipsync from any audio using VEED's latest model."
   },
   {
@@ -38961,27 +40075,47 @@ export const lipsyncModels = [
     "name": "Infinite Talk V2V",
     "endpoint": "infinitetalk-video-to-video",
     "family": "infinitetalk",
+    "provider": "meigenai",
+    "provider_name": "MeiGen AI",
     "category": "video",
     "hasPrompt": true,
+    "required": [
+      "video_url",
+      "audio_url"
+    ],
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/infinite-video-image.avif",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/infinite-video-video.mp4",
     "description": "Apply audio-driven lipsync to an existing video using Infinite Talk.",
     "inputs": {
       "resolution": {
         "type": "string",
         "title": "Resolution",
         "name": "resolution",
-        "enum": ["480p", "720p"],
+        "description": "Output resolution of the generated video.",
+        "enum": [
+          "480p",
+          "720p"
+        ],
         "default": "480p"
       }
     }
-  }
-,
+  },
   {
     "id": "volcengine-video-to-video-lip-sync",
     "name": "Volcengine Video to Video Lip Sync",
     "endpoint": "volcengine-video-to-video-lip-sync",
     "family": "volcengine-lipsync",
+    "provider": "volcengine",
+    "provider_name": "Volcengine",
     "category": "video",
     "hasPrompt": false,
+    "required": [
+      "mode",
+      "video_url",
+      "audio_url"
+    ],
+    "image_url": "https://cdn.muapi.ai/assets/971e14c3-82db-4a7b-877e-97c44fa9737b.avif",
+    "example_url": "https://cdn.muapi.ai/assets/971e14c3-82db-4a7b-877e-97c44fa9737b.avif",
     "description": "Drive a video's lip movements to match a target audio track, producing a lip-synced video output.",
     "inputs": {
       "mode": {
@@ -38994,6 +40128,44 @@ export const lipsyncModels = [
         "name": "mode",
         "description": "Service mode. 'lite' is for single-person frontal videos with faster processing. 'basic' is for single-person complex scenes, supporting scene segmentation and speaker identification.",
         "default": "lite"
+      },
+      "separate_vocal": {
+        "type": "boolean",
+        "title": "Separate Vocal",
+        "name": "separate_vocal",
+        "description": "Enable vocal separation to suppress background noise.",
+        "default": false
+      },
+      "open_scenedet": {
+        "type": "boolean",
+        "title": "Scene Detection",
+        "name": "open_scenedet",
+        "description": "Enable scene segmentation and speaker identification. Only supported in Basic mode.",
+        "default": false
+      },
+      "align_audio": {
+        "type": "boolean",
+        "title": "Align Audio (Loop Video)",
+        "name": "align_audio",
+        "description": "Supported in Lite mode. Whether to loop the video when the audio is longer than the video.",
+        "default": true
+      },
+      "align_audio_reverse": {
+        "type": "boolean",
+        "title": "Align Audio Reverse",
+        "name": "align_audio_reverse",
+        "description": "Supported in Lite mode. Whether to loop the video in reverse (backward). Requires align_audio to be true.",
+        "default": false
+      },
+      "templ_start_seconds": {
+        "type": "int",
+        "title": "Template Start Seconds",
+        "name": "templ_start_seconds",
+        "description": "Supported in Lite mode. Start time of the template video, in seconds.",
+        "default": 0,
+        "minValue": 0,
+        "maxValue": 60,
+        "step": 1
       }
     }
   },
@@ -39002,8 +40174,16 @@ export const lipsyncModels = [
     "name": "Kling v1 Avatar Standard",
     "endpoint": "kling-v1-avatar-standard",
     "family": "kling-v1",
+    "provider": "kling",
+    "provider_name": "Kling",
     "category": "image",
     "hasPrompt": true,
+    "required": [
+      "image_url",
+      "audio_url"
+    ],
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/kling-avatar-standard.avif",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/kling-avatar-standard.mp4",
     "description": "Kling AI Avatar Standard creates talking avatar videos from a single image + audio input."
   },
   {
@@ -39011,8 +40191,16 @@ export const lipsyncModels = [
     "name": "Kling v1 Avatar Pro",
     "endpoint": "kling-v1-avatar-pro",
     "family": "kling-v1",
+    "provider": "kling",
+    "provider_name": "Kling",
     "category": "image",
     "hasPrompt": true,
+    "required": [
+      "image_url",
+      "audio_url"
+    ],
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/kling-avatar-pro.avif",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/kling-avatar-pro.mp4",
     "description": "Kling AI Avatar Pro is the premium tier for making high-quality talking avatars."
   },
   {
@@ -39020,8 +40208,16 @@ export const lipsyncModels = [
     "name": "Kling v2 Avatar Standard",
     "endpoint": "kling-v2-avatar-standard",
     "family": "kling-v2",
+    "provider": "kling",
+    "provider_name": "Kling",
     "category": "image",
     "hasPrompt": true,
+    "required": [
+      "image_url",
+      "audio_url"
+    ],
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/kling-avatar-v2-standard.avif",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/kling-avatar-v2-standard.mp4",
     "description": "AI-Avatar v2 Standard generates a talking-avatar video from a reference image and an audio dialogue."
   },
   {
@@ -39029,8 +40225,16 @@ export const lipsyncModels = [
     "name": "Kling v2 Avatar Pro",
     "endpoint": "kling-v2-avatar-pro",
     "family": "kling-v2",
+    "provider": "kling",
+    "provider_name": "Kling",
     "category": "image",
     "hasPrompt": true,
+    "required": [
+      "image_url",
+      "audio_url"
+    ],
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/kling-avatar-v2-pro.avif",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/kling-avatar-v2-pro.mp4",
     "description": "AI-Avatar v2 Pro takes a reference image of a person/character and an audio dialogue clip, then generates a realistic talking-avatar video."
   },
   {
@@ -39038,10 +40242,25 @@ export const lipsyncModels = [
     "name": "Omnihuman 1 5",
     "endpoint": "omnihuman-1-5",
     "family": "omnihuman",
+    "provider": "bytedance",
+    "provider_name": "ByteDance",
     "category": "image",
     "hasPrompt": true,
-    "description": "Generate realistic talking head video from portrait image and audio using KIE OmniHuman 1.5.",
+    "required": [
+      "image_url",
+      "audio_url"
+    ],
+    "image_url": "https://cdn.muapi.ai/assets/4d081228-47c7-4c42-816f-fb30372090a7.avif",
+    "example_url": "https://cdn.muapi.ai/assets/4d081228-47c7-4c42-816f-fb30372090a7.avif",
+    "description": "Generate realistic talking head video from portrait image and audio using ByteDance OmniHuman 1.5.",
     "inputs": {
+      "prompt": {
+        "type": "string",
+        "title": "Prompt",
+        "name": "prompt",
+        "description": "Optional prompt to guide lipsync style and gestures.",
+        "default": "Make her sing confidently into a microphone with natural lip sync"
+      },
       "output_resolution": {
         "enum": [
           "720",
@@ -39052,75 +40271,89 @@ export const lipsyncModels = [
         "name": "output_resolution",
         "description": "Output video resolution.",
         "default": "1080"
+      },
+      "pe_fast_mode": {
+        "type": "boolean",
+        "title": "Fast Mode",
+        "name": "pe_fast_mode",
+        "description": "Enable fast generation mode.",
+        "default": false
       }
     }
-  }
-,
-{
-  "id": "omnihuman-2-0",
-  "name": "OmniHuman 2.0",
-  "endpoint": "omnihuman-2-0",
-  "family": "omnihuman",
-  "description": "Generate realistic talking and singing avatar video from a portrait image and audio using OmniHuman 2.0. Optional text prompt controls scene, motion and camera.",
-  "inputs": {
-    "prompt": {
-      "type": "string",
-      "title": "Prompt",
-      "name": "prompt",
-      "description": "Optional prompt (max 300 characters) for scene, character motion and camera movement.",
-      "examples": [
-        "A museum guide explains how starlight lets us look into the universe's past in a friendly, engaging manner."
-      ]
-    },
-    "image_url": {
-      "type": "string",
-      "title": "Image URL",
-      "name": "image_url",
-      "description": "URL of the portrait image (jpeg, png, webp, bmp, tiff, gif, heic; under 30 MB; aspect ratio 0.4-2.5).",
-      "field": "image",
-      "examples": [
-        "https://cdn.muapi.ai/assets/omnihuman-1-5.jpg"
-      ]
-    },
-    "audio_url": {
-      "type": "string",
-      "title": "Audio URL",
-      "name": "audio_url",
-      "description": "URL of the audio that drives motion and lip sync (wav or mp3, 4-300 seconds, under 15 MB).",
-      "field": "audio",
-      "examples": [
-        "https://cdn.muapi.ai/assets/omnihuman-1-5.mp3"
-      ]
-    },
-    "enable_watermark": {
-      "type": "boolean",
-      "title": "Watermark",
-      "name": "enable_watermark",
-      "description": "Add a watermark to the output video.",
-      "default": false
-    }
   },
-  "required": [
-    "image_url",
-    "audio_url"
-  ],
-  "category": "image",
-  "hasPrompt": true,
-  "imageField": "image_url",
-  "audioField": "audio_url",
-  "provider": "bytedance",
-  "provider_name": "ByteDance",
-  "example_url": "https://cdn.muapi.ai/assets/omnihuman-1-5.mp4",
-  "image_url": "https://cdn.muapi.ai/assets/omnihuman-1-5.avif"
-},
+  {
+    "id": "omnihuman-2-0",
+    "name": "OmniHuman 2.0",
+    "endpoint": "omnihuman-2-0",
+    "family": "omnihuman",
+    "description": "Generate realistic talking and singing avatar video from a portrait image and audio using OmniHuman 2.0. Optional text prompt controls scene, motion and camera.",
+    "inputs": {
+      "prompt": {
+        "type": "string",
+        "title": "Prompt",
+        "name": "prompt",
+        "description": "Optional prompt (max 300 characters) for scene, character motion and camera movement.",
+        "examples": [
+          "A museum guide explains how starlight lets us look into the universe's past in a friendly, engaging manner."
+        ]
+      },
+      "image_url": {
+        "type": "string",
+        "title": "Image URL",
+        "name": "image_url",
+        "description": "URL of the portrait image (jpeg, png, webp, bmp, tiff, gif, heic; under 30 MB; aspect ratio 0.4-2.5).",
+        "field": "image",
+        "examples": [
+          "https://cdn.muapi.ai/assets/omnihuman-1-5.jpg"
+        ]
+      },
+      "audio_url": {
+        "type": "string",
+        "title": "Audio URL",
+        "name": "audio_url",
+        "description": "URL of the audio that drives motion and lip sync (wav or mp3, 4-300 seconds, under 15 MB).",
+        "field": "audio",
+        "examples": [
+          "https://cdn.muapi.ai/assets/omnihuman-1-5.mp3"
+        ]
+      },
+      "enable_watermark": {
+        "type": "boolean",
+        "title": "Watermark",
+        "name": "enable_watermark",
+        "description": "Add a watermark to the output video.",
+        "default": false
+      }
+    },
+    "required": [
+      "image_url",
+      "audio_url"
+    ],
+    "category": "image",
+    "hasPrompt": true,
+    "imageField": "image_url",
+    "audioField": "audio_url",
+    "provider": "bytedance",
+    "provider_name": "ByteDance",
+    "example_url": "https://cdn.muapi.ai/assets/40ed1665-6a5b-477d-b6c6-75857069bfa3.avif",
+    "image_url": "https://cdn.muapi.ai/assets/40ed1665-6a5b-477d-b6c6-75857069bfa3.avif"
+  },
   {
     "id": "ltx-2.5-fast-audio-to-video",
     "name": "LTX 2.5 Fast Audio to Video",
     "endpoint": "ltx-2.5-fast-audio-to-video",
     "family": "ltx",
+    "provider": "lightricks",
+    "provider_name": "Lightricks",
     "category": "image",
     "hasPrompt": true,
     "hasSeed": true,
+    "required": [
+      "prompt",
+      "audio_url"
+    ],
+    "image_url": "https://cdn.muapi.ai/assets/4d8d9086-a97d-4c6c-a1a9-8525ca80705c.avif",
+    "example_url": "https://cdn.muapi.ai/assets/4d8d9086-a97d-4c6c-a1a9-8525ca80705c.avif",
     "description": "Audio-driven video with native sound from a portrait image (optional) and audio using LTX 2.5 Fast, up to 1440p.",
     "inputs": {
       "resolution": {
@@ -39147,6 +40380,23 @@ export const lipsyncModels = [
         "type": "int",
         "description": "Frame rate. Does not change the price. 48 and 50 fps allow up to 10 seconds.",
         "default": 24
+      },
+      "duration": {
+        "title": "Duration (s)",
+        "name": "duration",
+        "type": "number",
+        "description": "Optional output length in seconds (2-20; max 10 at 1440p or 48/50 fps). Defaults to the audio length.",
+        "minValue": 2,
+        "maxValue": 20,
+        "step": 1
+      },
+      "seed": {
+        "title": "Seed",
+        "name": "seed",
+        "type": "int",
+        "description": "Optional random seed (0-2147483647). Random if omitted.",
+        "minValue": 0,
+        "maxValue": 2147483647
       }
     }
   }
@@ -39173,9 +40423,14 @@ export const recastModels = [
     "name": "Kling 3.0 Pro Motion Control",
     "endpoint": "kling-v3.0-pro-motion-control",
     "family": "kling",
+    "provider": "kling",
+    "provider_name": "Kling AI",
     "videoField": "video_url",
     "imageField": "image_url",
     "hasPrompt": true,
+    "inputs": KLING_3_MOTION_INPUTS,
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/kling-v3.0-pro-motion-control.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/kling-v3.0-pro-motion-control.avif",
     "description": "Transfer the motion from your video onto a character image with maximum fidelity."
   },
   {
@@ -39183,6 +40438,8 @@ export const recastModels = [
     "name": "Runway Act Two",
     "endpoint": "runway-act-two-i2v",
     "family": "runway",
+    "provider": "runway",
+    "provider_name": "Runway",
     "videoField": "video_url",
     "imageField": "image_url",
     "hasPrompt": false,
@@ -39195,17 +40452,38 @@ export const recastModels = [
         "default": "16:9"
       }
     },
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/runway-act-two-i2v.avif",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/runway-act-two-i2v.avif",
     "description": "Recast any character — drive a character image with the motion and performance from your video."
-  }
-,
+  },
   {
     "id": "wan2.2-animate-recast",
     "name": "Wan2.2 Animate",
     "endpoint": "wan2.2-animate",
     "family": "wan2.2",
+    "provider": "alibaba",
+    "provider_name": "Alibaba",
     "videoField": "video_url",
     "imageField": "image_url",
     "hasPrompt": true,
+    "inputs": {
+      "mode": {
+        "type": "string",
+        "title": "Mode",
+        "name": "mode",
+        "enum": ["animate", "replace"],
+        "default": "animate"
+      },
+      "resolution": {
+        "type": "string",
+        "title": "Resolution",
+        "name": "resolution",
+        "enum": ["480p", "720p"],
+        "default": "480p"
+      }
+    },
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/wan2.2-animate-out.mp4",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/wan2.2-animate-image.avif",
     "description": "Wan2.2 Animate is a video-to-video model for animating a character or replacing a character in existing video clips."
   }
 ];
@@ -39233,7 +40511,9 @@ export const motionControlModels = [
     supportsBitrate: true,
     supportsSeed: true,
     aspectRatios: ["adaptive", "16:9", "9:16", "1:1", "4:3", "3:4", "21:9", "9:21"],
-    defaultAspectRatio: "16:9"
+    defaultAspectRatio: "16:9",
+    image_url: "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/seedance-v1.5-pro-t2v.avif",
+    example_url: "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/seedance-v1.5-pro-t2v.mp4"
   },
   {
     id: "seedance-2-motion-control",
@@ -39249,7 +40529,9 @@ export const motionControlModels = [
     supportsQuality: true,
     supportsSeed: true,
     aspectRatios: ["16:9", "9:16", "4:3", "1:1", "3:4", "21:9"],
-    defaultAspectRatio: "16:9"
+    defaultAspectRatio: "16:9",
+    image_url: "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/seedance-v2.0-t2v.avif",
+    example_url: "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/seedance-v2.0-t2v.mp4"
   },
   {
     "id": "seedance-2.5-intl-motion-control",
@@ -39275,7 +40557,9 @@ export const motionControlModels = [
       "21:9",
       "9:21"
     ],
-    "defaultAspectRatio": "16:9"
+    "defaultAspectRatio": "16:9",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/seedance-pro-t2v.avif",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/seedance-v1.5-pro-t2v.mp4"
   },
   {
     "id": "seedance-2.5-spicy-motion-control",
@@ -39301,7 +40585,9 @@ export const motionControlModels = [
       "21:9",
       "9:21"
     ],
-    "defaultAspectRatio": "16:9"
+    "defaultAspectRatio": "16:9",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/seedance-lite-t2v.avif",
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/webassets/videomodels/seedance-v2.0-t2v.mp4"
   }
 ];
 
@@ -39450,7 +40736,9 @@ export const audioModels = [
         "step": 0.05,
         "default": 0.65
       }
-    }
+    },
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/suno-extend-music.avif",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/suno-extend-music.avif"
   },
   {
     "id": "suno-remix-music",
@@ -39598,7 +40886,9 @@ export const audioModels = [
         "step": 0.05,
         "default": 0.65
       }
-    }
+    },
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/suno-extend-music.avif",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/suno-extend-music.avif"
   },
   {
     "id": "suno-extend-music",
@@ -39757,7 +41047,9 @@ export const audioModels = [
         "step": 0.05,
         "default": 0.65
       }
-    }
+    },
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/suno-extend-music.avif",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/suno-extend-music.avif"
   },
   {
     "id": "suno-generate-sounds",
@@ -39846,7 +41138,9 @@ export const audioModels = [
         "description": "Whether to fetch lyric subtitles after generation is completed.",
         "default": false
       }
-    }
+    },
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/suno-extend-music.avif",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/suno-extend-music.avif"
   },
   {
     "id": "suno-add-vocals",
@@ -39953,7 +41247,9 @@ export const audioModels = [
         "description": "Track title",
         "default": "New Vocal Track"
       }
-    }
+    },
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/suno-extend-music.avif",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/suno-extend-music.avif"
   },
   {
     "id": "suno-generate-mashup",
@@ -40056,7 +41352,9 @@ export const audioModels = [
         "description": "Mashup title",
         "default": "New Mashup"
       }
-    }
+    },
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/suno-extend-music.avif",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/suno-extend-music.avif"
   },
   {
     "id": "suno-add-instrumental",
@@ -40153,7 +41451,9 @@ export const audioModels = [
         "description": "Track title",
         "default": "Instrumental Song"
       }
-    }
+    },
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/suno-extend-music.avif",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/suno-extend-music.avif"
   },
   {
     "id": "suno-voice-clone",
@@ -40235,7 +41535,9 @@ export const audioModels = [
         "maxValue": 60,
         "step": 1
       }
-    }
+    },
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/suno-extend-music.avif",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/suno-extend-music.avif"
   },
   {
     "id": "minimax-voice-clone",
@@ -40317,7 +41619,9 @@ export const audioModels = [
         "title": "Prompt",
         "name": "prompt"
       }
-    }
+    },
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/suno-extend-music.avif",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/suno-extend-music.avif"
   },
   {
     "id": "minimax-speech-2.6-hd",
@@ -40976,7 +42280,9 @@ export const audioModels = [
         "description": "Enhance the ability to recognize specified languages and dialects.",
         "default": "auto"
       }
-    }
+    },
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/suno-extend-music.avif",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/suno-extend-music.avif"
   },
   {
     "id": "minimax-speech-2.6-turbo",
@@ -41635,8 +42941,11 @@ export const audioModels = [
         "description": "Enhance the ability to recognize specified languages and dialects.",
         "default": "auto"
       }
-    }
-  },{
+    },
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/suno-extend-music.avif",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/suno-extend-music.avif"
+  },
+  {
     "id": "mmaudio-v2-text-to-audio",
     "name": "MM Audio V2",
     "endpoint": "mmaudio-v2/text-to-audio",
@@ -41665,9 +42974,10 @@ export const audioModels = [
         "maxValue": 30,
         "step": 1
       }
-    }
-  }
-,
+    },
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/mmaudio-v2-text-to-audio.avif",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/mmaudio-v2-text-to-audio.avif"
+  },
   {
     "id": "elevenlabs-text-to-dialogue-v3",
     "name": "ElevenLabs Text to Dialogue V3",
@@ -41897,7 +43207,9 @@ export const audioModels = [
           "cy"
         ]
       }
-    }
+    },
+    "example_url": "https://cdn.muapi.ai/assets/d2736591-101a-4cf9-923a-ed65fbbe5b8a.avif",
+    "image_url": "https://cdn.muapi.ai/assets/d2736591-101a-4cf9-923a-ed65fbbe5b8a.avif"
   },
   {
     "id": "suno-convert-to-wav",
@@ -41928,7 +43240,9 @@ export const audioModels = [
         "title": "Audio ID",
         "name": "audio_id"
       }
-    }
+    },
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/suno-extend-music.avif",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/suno-extend-music.avif"
   },
   {
     "id": "gemini-3-1-flash-tts",
@@ -42136,7 +43450,9 @@ export const audioModels = [
         "minimum": 0,
         "maximum": 2
       }
-    }
+    },
+    "example_url": "https://cdn.muapi.ai/assets/85470f40-de64-4647-b069-ab164f44edb0.avif",
+    "image_url": "https://cdn.muapi.ai/assets/85470f40-de64-4647-b069-ab164f44edb0.avif"
   },
   {
     "id": "gemini-2-5-pro-tts",
@@ -42344,7 +43660,9 @@ export const audioModels = [
         "minimum": 0,
         "maximum": 2
       }
-    }
+    },
+    "example_url": "https://cdn.muapi.ai/assets/be78bd81-872e-47b6-a4a0-b8fb42001d48.avif",
+    "image_url": "https://cdn.muapi.ai/assets/be78bd81-872e-47b6-a4a0-b8fb42001d48.avif"
   },
   {
     "id": "elevenlabs-tts-turbo-2-5",
@@ -42352,7 +43670,9 @@ export const audioModels = [
     "endpoint": "elevenlabs-tts-turbo-2-5",
     "family": "audio-generation",
     "description": "Convert text to natural-sounding speech with adjustable voice stability, similarity, and speed.",
-    "required": ["prompt"],
+    "required": [
+      "prompt"
+    ],
     "inputs": {
       "prompt": {
         "type": "string",
@@ -42366,32 +43686,110 @@ export const audioModels = [
         "name": "voice_id",
         "default": "21m00Tcm4TlvDq8ikWAM",
         "enum": [
-          {"label": "James — Husky, Engaging and Bold", "value": "ZQe5CZNOzWyzPSCn5a3c"},
-          {"label": "Arabella — Mysterious and Emotive", "value": "Z3R5wn05IrDiVCyEkUrK"},
-          {"label": "Bradford — Expressive and Articulate", "value": "NNl6r8mD7vthiJatiJt1"},
-          {"label": "Xavier — Dominating, Metallic Announcer", "value": "YOq2y2Up4RgXP2HyXjE5"},
-          {"label": "Taksh — Calm, Serious and Smooth", "value": "qDuRKMlYmrm8trt5QyBn"},
-          {"label": "Monika Sogam — Deep and Natural", "value": "iP95p4xoKVk53GoZ742B"},
-          {"label": "Mark — Casual, Relaxed and Light", "value": "UgBBYS2sOqTuMpoF3BR0"},
-          {"label": "Adeline — Feminine and Conversational", "value": "5l5f8iK3YPeGga21rQIX"},
-          {"label": "Sam — Support Agent", "value": "yoZ06aMxZJJ28mfd3POQ"},
-          {"label": "Spuds Oxley — Wise and Approachable", "value": "NOpBlnGInO9m6vDvFkFC"},
-          {"label": "Eve — Authentic, Energetic and Happy", "value": "scOwDtmlLZohaFMFCHFe"},
-          {"label": "Callum — Husky Trickster", "value": "N2lVS1w4EtoT3dr4eOWO"},
-          {"label": "Laura — Enthusiast, Quirky Attitude", "value": "FGY2WhTYpPnrIDTdsKH5"},
-          {"label": "Brian — Deep, Resonant and Comforting", "value": "zPhCVfO2NBER7bRLIdbq"},
-          {"label": "Nathan — Virtual Radio Host", "value": "nPczCjzI2devNBz1zQrb"},
-          {"label": "Charlie — Natural", "value": "IKne3meq5aSn9XLyUdCD"},
-          {"label": "George — Warm", "value": "JBFqnCBsd6RMkjVDRZzb"},
-          {"label": "Sarah — Soft", "value": "EXAVITQu4vr4xnSDxMaL"},
-          {"label": "Charlotte — Clear", "value": "XB0fDUnXU5powFXDhCwa"},
-          {"label": "Hope — Bubbly, Gossipy and Girly", "value": "tnSpp4vdxKPjI9w0GnoV"},
-          {"label": "Finn — Youthful, Eager and Energetic", "value": "DYkrAHD8iwork3YSUBbs"},
-          {"label": "Tom — Conversations and Books", "value": "56AoDkrOh6qfVPDXZ7Pt"},
-          {"label": "Lucy — Fresh and Casual", "value": "lcMyyd2HUfFzxdCaC4Ta"},
-          {"label": "Tiffany — Natural and Welcoming", "value": "6aDn1KB0hjpdcocrUkmq"},
-          {"label": "Brock — Commanding and Loud Sergeant", "value": "7ftFdxRlmR6Z9V3nTdUh"},
-          {"label": "Viraj — Rich and Soft", "value": "bajNon13EdhNMndG3z05"}
+          {
+            "label": "James — Husky, Engaging and Bold",
+            "value": "ZQe5CZNOzWyzPSCn5a3c"
+          },
+          {
+            "label": "Arabella — Mysterious and Emotive",
+            "value": "Z3R5wn05IrDiVCyEkUrK"
+          },
+          {
+            "label": "Bradford — Expressive and Articulate",
+            "value": "NNl6r8mD7vthiJatiJt1"
+          },
+          {
+            "label": "Xavier — Dominating, Metallic Announcer",
+            "value": "YOq2y2Up4RgXP2HyXjE5"
+          },
+          {
+            "label": "Taksh — Calm, Serious and Smooth",
+            "value": "qDuRKMlYmrm8trt5QyBn"
+          },
+          {
+            "label": "Monika Sogam — Deep and Natural",
+            "value": "iP95p4xoKVk53GoZ742B"
+          },
+          {
+            "label": "Mark — Casual, Relaxed and Light",
+            "value": "UgBBYS2sOqTuMpoF3BR0"
+          },
+          {
+            "label": "Adeline — Feminine and Conversational",
+            "value": "5l5f8iK3YPeGga21rQIX"
+          },
+          {
+            "label": "Sam — Support Agent",
+            "value": "yoZ06aMxZJJ28mfd3POQ"
+          },
+          {
+            "label": "Spuds Oxley — Wise and Approachable",
+            "value": "NOpBlnGInO9m6vDvFkFC"
+          },
+          {
+            "label": "Eve — Authentic, Energetic and Happy",
+            "value": "scOwDtmlLZohaFMFCHFe"
+          },
+          {
+            "label": "Callum — Husky Trickster",
+            "value": "N2lVS1w4EtoT3dr4eOWO"
+          },
+          {
+            "label": "Laura — Enthusiast, Quirky Attitude",
+            "value": "FGY2WhTYpPnrIDTdsKH5"
+          },
+          {
+            "label": "Brian — Deep, Resonant and Comforting",
+            "value": "zPhCVfO2NBER7bRLIdbq"
+          },
+          {
+            "label": "Nathan — Virtual Radio Host",
+            "value": "nPczCjzI2devNBz1zQrb"
+          },
+          {
+            "label": "Charlie — Natural",
+            "value": "IKne3meq5aSn9XLyUdCD"
+          },
+          {
+            "label": "George — Warm",
+            "value": "JBFqnCBsd6RMkjVDRZzb"
+          },
+          {
+            "label": "Sarah — Soft",
+            "value": "EXAVITQu4vr4xnSDxMaL"
+          },
+          {
+            "label": "Charlotte — Clear",
+            "value": "XB0fDUnXU5powFXDhCwa"
+          },
+          {
+            "label": "Hope — Bubbly, Gossipy and Girly",
+            "value": "tnSpp4vdxKPjI9w0GnoV"
+          },
+          {
+            "label": "Finn — Youthful, Eager and Energetic",
+            "value": "DYkrAHD8iwork3YSUBbs"
+          },
+          {
+            "label": "Tom — Conversations and Books",
+            "value": "56AoDkrOh6qfVPDXZ7Pt"
+          },
+          {
+            "label": "Lucy — Fresh and Casual",
+            "value": "lcMyyd2HUfFzxdCaC4Ta"
+          },
+          {
+            "label": "Tiffany — Natural and Welcoming",
+            "value": "6aDn1KB0hjpdcocrUkmq"
+          },
+          {
+            "label": "Brock — Commanding and Loud Sergeant",
+            "value": "7ftFdxRlmR6Z9V3nTdUh"
+          },
+          {
+            "label": "Viraj — Rich and Soft",
+            "value": "bajNon13EdhNMndG3z05"
+          }
         ]
       },
       "stability": {
@@ -42413,12 +43811,22 @@ export const audioModels = [
         "default": 1
       },
       "language_code": {
-        "enum": ["en", "fr", "de", "ja", "vi", "hu", "no"],
+        "enum": [
+          "en",
+          "fr",
+          "de",
+          "ja",
+          "vi",
+          "hu",
+          "no"
+        ],
         "type": "string",
         "title": "Language Code",
         "name": "language_code"
       }
-    }
+    },
+    "example_url": "https://cdn.muapi.ai/assets/image_download_4.avif",
+    "image_url": "https://cdn.muapi.ai/assets/image_download_4.avif"
   },
   {
     "id": "minimax-music-3.0",
@@ -42435,7 +43843,7 @@ export const audioModels = [
         "type": "string",
         "title": "Prompt",
         "name": "prompt",
-        "description": "Prompt for the music generation \u2014 style, mood, and instrumentation.",
+        "description": "Prompt for the music generation — style, mood, and instrumentation.",
         "examples": [
           "An upbeat synth-pop anthem with driving drums and a soaring chorus"
         ]
@@ -42483,14 +43891,16 @@ export const audioModels = [
         "description": "Whether to generate instrumental music with no vocals.",
         "default": false
       }
-    }
+    },
+    "example_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/mmaudio-v2-text-to-audio.avif",
+    "image_url": "https://d3adwkbyhxyrtq.cloudfront.net/muapi/homepage/mmaudio-v2-text-to-audio.avif"
   },
   {
     "id": "elevenlabs-v4",
     "name": "Eleven v4",
     "endpoint": "elevenlabs-v4",
     "family": "audio-generation",
-    "description": "Eleven v4 is ElevenLabs' latest text-to-speech model, delivering highly expressive, natural single-voice narration. Send up to 2,000 characters and get back a studio-quality MP3 \u2014 ideal for voiceovers, audiobooks, ads and app audio.",
+    "description": "Eleven v4 is ElevenLabs' latest text-to-speech model, delivering highly expressive, natural single-voice narration. Send up to 2,000 characters and get back a studio-quality MP3 — ideal for voiceovers, audiobooks, ads and app audio.",
     "required": [
       "prompt"
     ],
@@ -42516,7 +43926,9 @@ export const audioModels = [
         "description": "Voice to use for the narration.",
         "default": "voice_daniel"
       }
-    }
+    },
+    "example_url": "https://cdn.muapi.ai/assets/3d05bfb2-745e-4827-a9c7-0d6a1832e634.avif",
+    "image_url": "https://cdn.muapi.ai/assets/3d05bfb2-745e-4827-a9c7-0d6a1832e634.avif"
   },
   {
     "id": "fish-s2-1-pro",
@@ -42548,7 +43960,9 @@ export const audioModels = [
         "description": "Voice to use for the narration.",
         "default": "voice_fish_narrator"
       }
-    }
+    },
+    "example_url": "https://cdn.muapi.ai/assets/55399810-cea2-4221-a5d0-27d7dc8a512e.avif",
+    "image_url": "https://cdn.muapi.ai/assets/55399810-cea2-4221-a5d0-27d7dc8a512e.avif"
   },
   {
     "id": "lyria-3-pro",
@@ -42570,14 +43984,16 @@ export const audioModels = [
         "name": "prompt",
         "maxLength": 2000
       }
-    }
+    },
+    "example_url": "https://cdn.muapi.ai/assets/545c6ed9-e3d7-43c2-92e9-364a3bd1687a.avif",
+    "image_url": "https://cdn.muapi.ai/assets/545c6ed9-e3d7-43c2-92e9-364a3bd1687a.avif"
   },
   {
     "id": "lyria-3",
     "name": "Lyria 3",
     "endpoint": "lyria-3",
     "family": "lyria",
-    "description": "Lyria 3 generates short, high-quality music clips of up to 30 seconds from a text prompt \u2014 perfect for jingles, intros, loops and background tracks. Returned as an MP3.",
+    "description": "Lyria 3 generates short, high-quality music clips of up to 30 seconds from a text prompt — perfect for jingles, intros, loops and background tracks. Returned as an MP3.",
     "required": [
       "prompt"
     ],
@@ -42592,7 +44008,9 @@ export const audioModels = [
         "name": "prompt",
         "maxLength": 2000
       }
-    }
+    },
+    "example_url": "https://cdn.muapi.ai/assets/4963fa8d-d291-499c-8c4c-d36df5e47d24.avif",
+    "image_url": "https://cdn.muapi.ai/assets/4963fa8d-d291-499c-8c4c-d36df5e47d24.avif"
   },
   {
     "id": "lyria-2",
@@ -42614,477 +44032,477 @@ export const audioModels = [
         "name": "prompt",
         "maxLength": 2000
       }
-    }
-  }
-,
-{
-  "id": "gemini-3-8-flash-tts",
-  "name": "3.8 Flash",
-  "endpoint": "gemini-3-8-flash-tts",
-  "family": "gemini-tts",
-  "description": "Gemini 3.8 Flash TTS turns written dialogue into expressive, natural multi-speaker speech with studio-grade voice fidelity, expressive acting, and long-form stability. Control voice, accent, emotional style, and pace per speaker for fast, affordable voiceovers, character dialogue, and narration.",
-  "inputs": {
-    "speakers": {
-      "type": "array",
-      "title": "Speakers",
-      "name": "speakers",
-      "description": "List of speaker voice configurations. Each dialogue turn references a speaker by its ID.",
-      "examples": [
-        [
-          {
-            "speaker_id": "Speaker 1",
-            "voice_name": "Fenrir",
-            "audio_profile": "A stern and weary gatekeeper",
-            "accent": "British (RP)",
-            "style": "Deadpan",
-            "pace": "Natural"
-          },
-          {
-            "speaker_id": "Speaker 2",
-            "voice_name": "Puck",
-            "audio_profile": "A determined and courageous traveler seeking answers.",
-            "accent": "American (Gen)",
-            "style": "Empathetic",
-            "pace": "Staccato"
-          }
-        ]
-      ],
-      "items": {
-        "type": "object",
-        "properties": {
-          "speaker_id": {
-            "type": "string",
-            "title": "Speaker ID",
-            "description": "Speaker identifier. Must be in \"Speaker N\" format (e.g. \"Speaker 1\")."
-          },
-          "voice_name": {
-            "type": "string",
-            "title": "Voice",
-            "description": "Prebuilt Gemini voice name.",
-            "enum": [
-              "Achernar",
-              "Achird",
-              "Algenib",
-              "Algieba",
-              "Alnilam",
-              "Aoede",
-              "Autonoe",
-              "Callirrhoe",
-              "Charon",
-              "Despina",
-              "Enceladus",
-              "Erinome",
-              "Fenrir",
-              "Gacrux",
-              "Iapetus",
-              "Kore",
-              "Laomedeia",
-              "Leda",
-              "Orus",
-              "Puck",
-              "Pulcherrima",
-              "Rasalgethi",
-              "Sadachbia",
-              "Sadaltager",
-              "Schedar",
-              "Sulafat",
-              "Umbriel",
-              "Vindemiatrix",
-              "Zephyr",
-              "Zubenelgenubi"
-            ]
-          },
-          "audio_profile": {
-            "type": "string",
-            "title": "Audio Profile",
-            "description": "Optional natural-language description of the persona, e.g. \"A warm and soothing narrator\"."
-          },
-          "accent": {
-            "type": "string",
-            "title": "Accent",
-            "description": "Speaking accent.",
-            "enum": [
-              "Neutral",
-              "American (Gen)",
-              "American (Valley)",
-              "American (South)",
-              "British (RP)",
-              "British (Brixton)",
-              "Transatlantic",
-              "Australian"
-            ],
-            "default": "Neutral"
-          },
-          "style": {
-            "type": "string",
-            "title": "Style",
-            "description": "Emotional delivery style.",
-            "enum": [
-              "Vocal Smile",
-              "Newscaster",
-              "Whisper",
-              "Empathetic",
-              "Promo/Hype",
-              "Deadpan"
-            ],
-            "default": "Empathetic"
-          },
-          "pace": {
-            "type": "string",
-            "title": "Pace",
-            "description": "Speaking pace.",
-            "enum": [
-              "Natural",
-              "Rapid Fire",
-              "The Drift",
-              "Staccato"
-            ],
-            "default": "Natural"
-          }
-        },
-        "required": [
-          "speaker_id",
-          "voice_name",
-          "accent",
-          "style",
-          "pace"
-        ]
-      }
     },
-    "dialogue_turns": {
-      "type": "array",
-      "title": "Dialogue Turns",
-      "name": "dialogue_turns",
-      "description": "Ordered list of dialogue lines. Each turn's speaker_id must match a speaker defined above. Text may include tone tags like [shouting] or [whispers].",
-      "examples": [
-        [
-          {
-            "speaker_id": "Speaker 1",
-            "text": "[shouting] Halt, traveler! The northern pass is sealed by order of the council."
-          },
-          {
-            "speaker_id": "Speaker 2",
-            "text": "[determination] I carry a message for the elder. Step aside, or I will force my way through."
-          },
-          {
-            "speaker_id": "Speaker 1",
-            "text": "[caution] No one passes. [pensive] The elder is... he's no longer receiving visitors."
-          },
-          {
-            "speaker_id": "Speaker 2",
-            "text": "It's too late. [whispers] The shadow... it reached him first. [urgency] You need to leave. [shouting] Now."
-          }
-        ]
-      ],
-      "items": {
-        "type": "object",
-        "properties": {
-          "speaker_id": {
-            "type": "string",
-            "title": "Speaker ID",
-            "description": "ID of the speaker delivering this line (e.g. \"Speaker 1\")."
-          },
-          "text": {
-            "type": "string",
-            "title": "Text",
-            "description": "The line to speak. Supports inline tone tags. Max 10000 characters."
-          }
-        },
-        "required": [
-          "speaker_id",
-          "text"
-        ]
-      }
-    },
-    "scene": {
-      "type": "string",
-      "title": "Scene",
-      "name": "scene",
-      "description": "Optional scene description that sets the acoustic setting, e.g. \"A quiet, warm room with a fireplace crackling softly.\"",
-      "default": ""
-    },
-    "sample_context": {
-      "type": "string",
-      "title": "Sample Context",
-      "name": "sample_context",
-      "description": "Optional overall tone/style, e.g. \"Audiobook style narration. Tone is gentle and inviting.\"",
-      "default": ""
-    },
-    "temperature": {
-      "type": "number",
-      "title": "Temperature",
-      "name": "temperature",
-      "description": "Sampling temperature (0-2). Higher values produce more varied delivery.",
-      "default": 1,
-      "minimum": 0,
-      "maximum": 2
-    }
+    "example_url": "https://cdn.muapi.ai/assets/507cb96f-a8d8-4152-b0af-76dff78af8d7.avif",
+    "image_url": "https://cdn.muapi.ai/assets/507cb96f-a8d8-4152-b0af-76dff78af8d7.avif"
   },
-  "required": [
-    "speakers",
-    "dialogue_turns"
-  ],
-  "hasPrompt": false,
-  "promptRequired": false,
-  "provider": "google",
-  "provider_name": "Google",
-  "example_url": "https://cdn.muapi.ai/assets/3302336b-a140-40d5-8629-42246cc0f40d.avif",
-  "image_url": "https://cdn.muapi.ai/assets/3302336b-a140-40d5-8629-42246cc0f40d.avif"
-},
-{
-  "id": "gemini-3-8-flash-lite-tts",
-  "name": "3.8 Flash Lite",
-  "endpoint": "gemini-3-8-flash-lite-tts",
-  "family": "gemini-tts",
-  "description": "Gemini 3.8 Flash Lite TTS is Google's high-throughput, low-latency, cost-efficient text-to-speech model for expressive multi-speaker conversational audio. Control voice, accent, emotional style, and pace per speaker for high-volume voiceovers, real-time dialogue, and budget-conscious narration.",
-  "inputs": {
-    "speakers": {
-      "type": "array",
-      "title": "Speakers",
-      "name": "speakers",
-      "description": "List of speaker voice configurations. Each dialogue turn references a speaker by its ID.",
-      "examples": [
-        [
-          {
-            "speaker_id": "Speaker 1",
-            "voice_name": "Fenrir",
-            "audio_profile": "A stern and weary gatekeeper",
-            "accent": "British (RP)",
-            "style": "Deadpan",
-            "pace": "Natural"
+  {
+    "id": "gemini-3-8-flash-tts",
+    "name": "3.8 Flash",
+    "endpoint": "gemini-3-8-flash-tts",
+    "family": "gemini-tts",
+    "description": "Gemini 3.8 Flash TTS turns written dialogue into expressive, natural multi-speaker speech with studio-grade voice fidelity, expressive acting, and long-form stability. Control voice, accent, emotional style, and pace per speaker for fast, affordable voiceovers, character dialogue, and narration.",
+    "inputs": {
+      "speakers": {
+        "type": "array",
+        "title": "Speakers",
+        "name": "speakers",
+        "description": "List of speaker voice configurations. Each dialogue turn references a speaker by its ID.",
+        "examples": [
+          [
+            {
+              "speaker_id": "Speaker 1",
+              "voice_name": "Fenrir",
+              "audio_profile": "A stern and weary gatekeeper",
+              "accent": "British (RP)",
+              "style": "Deadpan",
+              "pace": "Natural"
+            },
+            {
+              "speaker_id": "Speaker 2",
+              "voice_name": "Puck",
+              "audio_profile": "A determined and courageous traveler seeking answers.",
+              "accent": "American (Gen)",
+              "style": "Empathetic",
+              "pace": "Staccato"
+            }
+          ]
+        ],
+        "items": {
+          "type": "object",
+          "properties": {
+            "speaker_id": {
+              "type": "string",
+              "title": "Speaker ID",
+              "description": "Speaker identifier. Must be in \"Speaker N\" format (e.g. \"Speaker 1\")."
+            },
+            "voice_name": {
+              "type": "string",
+              "title": "Voice",
+              "description": "Prebuilt Gemini voice name.",
+              "enum": [
+                "Achernar",
+                "Achird",
+                "Algenib",
+                "Algieba",
+                "Alnilam",
+                "Aoede",
+                "Autonoe",
+                "Callirrhoe",
+                "Charon",
+                "Despina",
+                "Enceladus",
+                "Erinome",
+                "Fenrir",
+                "Gacrux",
+                "Iapetus",
+                "Kore",
+                "Laomedeia",
+                "Leda",
+                "Orus",
+                "Puck",
+                "Pulcherrima",
+                "Rasalgethi",
+                "Sadachbia",
+                "Sadaltager",
+                "Schedar",
+                "Sulafat",
+                "Umbriel",
+                "Vindemiatrix",
+                "Zephyr",
+                "Zubenelgenubi"
+              ]
+            },
+            "audio_profile": {
+              "type": "string",
+              "title": "Audio Profile",
+              "description": "Optional natural-language description of the persona, e.g. \"A warm and soothing narrator\"."
+            },
+            "accent": {
+              "type": "string",
+              "title": "Accent",
+              "description": "Speaking accent.",
+              "enum": [
+                "Neutral",
+                "American (Gen)",
+                "American (Valley)",
+                "American (South)",
+                "British (RP)",
+                "British (Brixton)",
+                "Transatlantic",
+                "Australian"
+              ],
+              "default": "Neutral"
+            },
+            "style": {
+              "type": "string",
+              "title": "Style",
+              "description": "Emotional delivery style.",
+              "enum": [
+                "Vocal Smile",
+                "Newscaster",
+                "Whisper",
+                "Empathetic",
+                "Promo/Hype",
+                "Deadpan"
+              ],
+              "default": "Empathetic"
+            },
+            "pace": {
+              "type": "string",
+              "title": "Pace",
+              "description": "Speaking pace.",
+              "enum": [
+                "Natural",
+                "Rapid Fire",
+                "The Drift",
+                "Staccato"
+              ],
+              "default": "Natural"
+            }
           },
-          {
-            "speaker_id": "Speaker 2",
-            "voice_name": "Puck",
-            "audio_profile": "A determined and courageous traveler seeking answers.",
-            "accent": "American (Gen)",
-            "style": "Empathetic",
-            "pace": "Staccato"
-          }
-        ]
-      ],
-      "items": {
-        "type": "object",
-        "properties": {
-          "speaker_id": {
-            "type": "string",
-            "title": "Speaker ID",
-            "description": "Speaker identifier. Must be in \"Speaker N\" format (e.g. \"Speaker 1\")."
+          "required": [
+            "speaker_id",
+            "voice_name",
+            "accent",
+            "style",
+            "pace"
+          ]
+        }
+      },
+      "dialogue_turns": {
+        "type": "array",
+        "title": "Dialogue Turns",
+        "name": "dialogue_turns",
+        "description": "Ordered list of dialogue lines. Each turn's speaker_id must match a speaker defined above. Text may include tone tags like [shouting] or [whispers].",
+        "examples": [
+          [
+            {
+              "speaker_id": "Speaker 1",
+              "text": "[shouting] Halt, traveler! The northern pass is sealed by order of the council."
+            },
+            {
+              "speaker_id": "Speaker 2",
+              "text": "[determination] I carry a message for the elder. Step aside, or I will force my way through."
+            },
+            {
+              "speaker_id": "Speaker 1",
+              "text": "[caution] No one passes. [pensive] The elder is... he's no longer receiving visitors."
+            },
+            {
+              "speaker_id": "Speaker 2",
+              "text": "It's too late. [whispers] The shadow... it reached him first. [urgency] You need to leave. [shouting] Now."
+            }
+          ]
+        ],
+        "items": {
+          "type": "object",
+          "properties": {
+            "speaker_id": {
+              "type": "string",
+              "title": "Speaker ID",
+              "description": "ID of the speaker delivering this line (e.g. \"Speaker 1\")."
+            },
+            "text": {
+              "type": "string",
+              "title": "Text",
+              "description": "The line to speak. Supports inline tone tags. Max 10000 characters."
+            }
           },
-          "voice_name": {
-            "type": "string",
-            "title": "Voice",
-            "description": "Prebuilt Gemini voice name.",
-            "enum": [
-              "Achernar",
-              "Achird",
-              "Algenib",
-              "Algieba",
-              "Alnilam",
-              "Aoede",
-              "Autonoe",
-              "Callirrhoe",
-              "Charon",
-              "Despina",
-              "Enceladus",
-              "Erinome",
-              "Fenrir",
-              "Gacrux",
-              "Iapetus",
-              "Kore",
-              "Laomedeia",
-              "Leda",
-              "Orus",
-              "Puck",
-              "Pulcherrima",
-              "Rasalgethi",
-              "Sadachbia",
-              "Sadaltager",
-              "Schedar",
-              "Sulafat",
-              "Umbriel",
-              "Vindemiatrix",
-              "Zephyr",
-              "Zubenelgenubi"
-            ]
-          },
-          "audio_profile": {
-            "type": "string",
-            "title": "Audio Profile",
-            "description": "Optional natural-language description of the persona, e.g. \"A warm and soothing narrator\"."
-          },
-          "accent": {
-            "type": "string",
-            "title": "Accent",
-            "description": "Speaking accent.",
-            "enum": [
-              "Neutral",
-              "American (Gen)",
-              "American (Valley)",
-              "American (South)",
-              "British (RP)",
-              "British (Brixton)",
-              "Transatlantic",
-              "Australian"
-            ],
-            "default": "Neutral"
-          },
-          "style": {
-            "type": "string",
-            "title": "Style",
-            "description": "Emotional delivery style.",
-            "enum": [
-              "Vocal Smile",
-              "Newscaster",
-              "Whisper",
-              "Empathetic",
-              "Promo/Hype",
-              "Deadpan"
-            ],
-            "default": "Empathetic"
-          },
-          "pace": {
-            "type": "string",
-            "title": "Pace",
-            "description": "Speaking pace.",
-            "enum": [
-              "Natural",
-              "Rapid Fire",
-              "The Drift",
-              "Staccato"
-            ],
-            "default": "Natural"
-          }
-        },
-        "required": [
-          "speaker_id",
-          "voice_name",
-          "accent",
-          "style",
-          "pace"
-        ]
+          "required": [
+            "speaker_id",
+            "text"
+          ]
+        }
+      },
+      "scene": {
+        "type": "string",
+        "title": "Scene",
+        "name": "scene",
+        "description": "Optional scene description that sets the acoustic setting, e.g. \"A quiet, warm room with a fireplace crackling softly.\"",
+        "default": ""
+      },
+      "sample_context": {
+        "type": "string",
+        "title": "Sample Context",
+        "name": "sample_context",
+        "description": "Optional overall tone/style, e.g. \"Audiobook style narration. Tone is gentle and inviting.\"",
+        "default": ""
+      },
+      "temperature": {
+        "type": "number",
+        "title": "Temperature",
+        "name": "temperature",
+        "description": "Sampling temperature (0-2). Higher values produce more varied delivery.",
+        "default": 1,
+        "minimum": 0,
+        "maximum": 2
       }
     },
-    "dialogue_turns": {
-      "type": "array",
-      "title": "Dialogue Turns",
-      "name": "dialogue_turns",
-      "description": "Ordered list of dialogue lines. Each turn's speaker_id must match a speaker defined above. Text may include tone tags like [shouting] or [whispers].",
-      "examples": [
-        [
-          {
-            "speaker_id": "Speaker 1",
-            "text": "[shouting] Halt, traveler! The northern pass is sealed by order of the council."
+    "required": [
+      "speakers",
+      "dialogue_turns"
+    ],
+    "hasPrompt": false,
+    "promptRequired": false,
+    "provider": "google",
+    "provider_name": "Google",
+    "example_url": "https://cdn.muapi.ai/assets/3302336b-a140-40d5-8629-42246cc0f40d.avif",
+    "image_url": "https://cdn.muapi.ai/assets/3302336b-a140-40d5-8629-42246cc0f40d.avif"
+  },
+  {
+    "id": "gemini-3-8-flash-lite-tts",
+    "name": "3.8 Flash Lite",
+    "endpoint": "gemini-3-8-flash-lite-tts",
+    "family": "gemini-tts",
+    "description": "Gemini 3.8 Flash Lite TTS is Google's high-throughput, low-latency, cost-efficient text-to-speech model for expressive multi-speaker conversational audio. Control voice, accent, emotional style, and pace per speaker for high-volume voiceovers, real-time dialogue, and budget-conscious narration.",
+    "inputs": {
+      "speakers": {
+        "type": "array",
+        "title": "Speakers",
+        "name": "speakers",
+        "description": "List of speaker voice configurations. Each dialogue turn references a speaker by its ID.",
+        "examples": [
+          [
+            {
+              "speaker_id": "Speaker 1",
+              "voice_name": "Fenrir",
+              "audio_profile": "A stern and weary gatekeeper",
+              "accent": "British (RP)",
+              "style": "Deadpan",
+              "pace": "Natural"
+            },
+            {
+              "speaker_id": "Speaker 2",
+              "voice_name": "Puck",
+              "audio_profile": "A determined and courageous traveler seeking answers.",
+              "accent": "American (Gen)",
+              "style": "Empathetic",
+              "pace": "Staccato"
+            }
+          ]
+        ],
+        "items": {
+          "type": "object",
+          "properties": {
+            "speaker_id": {
+              "type": "string",
+              "title": "Speaker ID",
+              "description": "Speaker identifier. Must be in \"Speaker N\" format (e.g. \"Speaker 1\")."
+            },
+            "voice_name": {
+              "type": "string",
+              "title": "Voice",
+              "description": "Prebuilt Gemini voice name.",
+              "enum": [
+                "Achernar",
+                "Achird",
+                "Algenib",
+                "Algieba",
+                "Alnilam",
+                "Aoede",
+                "Autonoe",
+                "Callirrhoe",
+                "Charon",
+                "Despina",
+                "Enceladus",
+                "Erinome",
+                "Fenrir",
+                "Gacrux",
+                "Iapetus",
+                "Kore",
+                "Laomedeia",
+                "Leda",
+                "Orus",
+                "Puck",
+                "Pulcherrima",
+                "Rasalgethi",
+                "Sadachbia",
+                "Sadaltager",
+                "Schedar",
+                "Sulafat",
+                "Umbriel",
+                "Vindemiatrix",
+                "Zephyr",
+                "Zubenelgenubi"
+              ]
+            },
+            "audio_profile": {
+              "type": "string",
+              "title": "Audio Profile",
+              "description": "Optional natural-language description of the persona, e.g. \"A warm and soothing narrator\"."
+            },
+            "accent": {
+              "type": "string",
+              "title": "Accent",
+              "description": "Speaking accent.",
+              "enum": [
+                "Neutral",
+                "American (Gen)",
+                "American (Valley)",
+                "American (South)",
+                "British (RP)",
+                "British (Brixton)",
+                "Transatlantic",
+                "Australian"
+              ],
+              "default": "Neutral"
+            },
+            "style": {
+              "type": "string",
+              "title": "Style",
+              "description": "Emotional delivery style.",
+              "enum": [
+                "Vocal Smile",
+                "Newscaster",
+                "Whisper",
+                "Empathetic",
+                "Promo/Hype",
+                "Deadpan"
+              ],
+              "default": "Empathetic"
+            },
+            "pace": {
+              "type": "string",
+              "title": "Pace",
+              "description": "Speaking pace.",
+              "enum": [
+                "Natural",
+                "Rapid Fire",
+                "The Drift",
+                "Staccato"
+              ],
+              "default": "Natural"
+            }
           },
-          {
-            "speaker_id": "Speaker 2",
-            "text": "[determination] I carry a message for the elder. Step aside, or I will force my way through."
+          "required": [
+            "speaker_id",
+            "voice_name",
+            "accent",
+            "style",
+            "pace"
+          ]
+        }
+      },
+      "dialogue_turns": {
+        "type": "array",
+        "title": "Dialogue Turns",
+        "name": "dialogue_turns",
+        "description": "Ordered list of dialogue lines. Each turn's speaker_id must match a speaker defined above. Text may include tone tags like [shouting] or [whispers].",
+        "examples": [
+          [
+            {
+              "speaker_id": "Speaker 1",
+              "text": "[shouting] Halt, traveler! The northern pass is sealed by order of the council."
+            },
+            {
+              "speaker_id": "Speaker 2",
+              "text": "[determination] I carry a message for the elder. Step aside, or I will force my way through."
+            },
+            {
+              "speaker_id": "Speaker 1",
+              "text": "[caution] No one passes. [pensive] The elder is... he's no longer receiving visitors."
+            },
+            {
+              "speaker_id": "Speaker 2",
+              "text": "It's too late. [whispers] The shadow... it reached him first. [urgency] You need to leave. [shouting] Now."
+            }
+          ]
+        ],
+        "items": {
+          "type": "object",
+          "properties": {
+            "speaker_id": {
+              "type": "string",
+              "title": "Speaker ID",
+              "description": "ID of the speaker delivering this line (e.g. \"Speaker 1\")."
+            },
+            "text": {
+              "type": "string",
+              "title": "Text",
+              "description": "The line to speak. Supports inline tone tags. Max 10000 characters."
+            }
           },
-          {
-            "speaker_id": "Speaker 1",
-            "text": "[caution] No one passes. [pensive] The elder is... he's no longer receiving visitors."
-          },
-          {
-            "speaker_id": "Speaker 2",
-            "text": "It's too late. [whispers] The shadow... it reached him first. [urgency] You need to leave. [shouting] Now."
-          }
-        ]
-      ],
-      "items": {
-        "type": "object",
-        "properties": {
-          "speaker_id": {
-            "type": "string",
-            "title": "Speaker ID",
-            "description": "ID of the speaker delivering this line (e.g. \"Speaker 1\")."
-          },
-          "text": {
-            "type": "string",
-            "title": "Text",
-            "description": "The line to speak. Supports inline tone tags. Max 10000 characters."
-          }
-        },
-        "required": [
-          "speaker_id",
-          "text"
-        ]
+          "required": [
+            "speaker_id",
+            "text"
+          ]
+        }
+      },
+      "scene": {
+        "type": "string",
+        "title": "Scene",
+        "name": "scene",
+        "description": "Optional scene description that sets the acoustic setting, e.g. \"A quiet, warm room with a fireplace crackling softly.\"",
+        "default": ""
+      },
+      "sample_context": {
+        "type": "string",
+        "title": "Sample Context",
+        "name": "sample_context",
+        "description": "Optional overall tone/style, e.g. \"Audiobook style narration. Tone is gentle and inviting.\"",
+        "default": ""
+      },
+      "temperature": {
+        "type": "number",
+        "title": "Temperature",
+        "name": "temperature",
+        "description": "Sampling temperature (0-2). Higher values produce more varied delivery.",
+        "default": 1,
+        "minimum": 0,
+        "maximum": 2
       }
     },
-    "scene": {
-      "type": "string",
-      "title": "Scene",
-      "name": "scene",
-      "description": "Optional scene description that sets the acoustic setting, e.g. \"A quiet, warm room with a fireplace crackling softly.\"",
-      "default": ""
-    },
-    "sample_context": {
-      "type": "string",
-      "title": "Sample Context",
-      "name": "sample_context",
-      "description": "Optional overall tone/style, e.g. \"Audiobook style narration. Tone is gentle and inviting.\"",
-      "default": ""
-    },
-    "temperature": {
-      "type": "number",
-      "title": "Temperature",
-      "name": "temperature",
-      "description": "Sampling temperature (0-2). Higher values produce more varied delivery.",
-      "default": 1,
-      "minimum": 0,
-      "maximum": 2
-    }
+    "required": [
+      "speakers",
+      "dialogue_turns"
+    ],
+    "hasPrompt": false,
+    "promptRequired": false,
+    "provider": "google",
+    "provider_name": "Google",
+    "example_url": "https://cdn.muapi.ai/assets/2e022307-018c-4562-9e64-6432d6c7014b.avif",
+    "image_url": "https://cdn.muapi.ai/assets/2e022307-018c-4562-9e64-6432d6c7014b.avif"
   },
-  "required": [
-    "speakers",
-    "dialogue_turns"
-  ],
-  "hasPrompt": false,
-  "promptRequired": false,
-  "provider": "google",
-  "provider_name": "Google",
-  "example_url": "https://cdn.muapi.ai/assets/2e022307-018c-4562-9e64-6432d6c7014b.avif",
-  "image_url": "https://cdn.muapi.ai/assets/2e022307-018c-4562-9e64-6432d6c7014b.avif"
-},
-{
-  "id": "elevenlabs-v4-turbo",
-  "name": "v4 Turbo Text to Speech",
-  "endpoint": "elevenlabs-v4-turbo",
-  "family": "audio-generation",
-  "description": "Eleven v4 Turbo is ElevenLabs' lower-latency, lower-cost text-to-speech model with natural, expressive single-voice narration. Send up to 5,000 characters and get back a studio-quality MP3 — ideal for fast voiceovers, bulk narration and app audio.",
-  "inputs": {
-    "prompt": {
-      "examples": [
-        "Welcome to the future of voice. This is Eleven v4 Turbo, fast and natural."
-      ],
-      "description": "Text to speak (up to 5,000 characters).",
-      "type": "string",
-      "title": "Prompt",
-      "name": "prompt",
-      "maxLength": 5000
+  {
+    "id": "elevenlabs-v4-turbo",
+    "name": "v4 Turbo Text to Speech",
+    "endpoint": "elevenlabs-v4-turbo",
+    "family": "audio-generation",
+    "description": "Eleven v4 Turbo is ElevenLabs' lower-latency, lower-cost text-to-speech model with natural, expressive single-voice narration. Send up to 5,000 characters and get back a studio-quality MP3 — ideal for fast voiceovers, bulk narration and app audio.",
+    "inputs": {
+      "prompt": {
+        "examples": [
+          "Welcome to the future of voice. This is Eleven v4 Turbo, fast and natural."
+        ],
+        "description": "Text to speak (up to 5,000 characters).",
+        "type": "string",
+        "title": "Prompt",
+        "name": "prompt",
+        "maxLength": 5000
+      },
+      "voice_id": {
+        "enum": [
+          "voice_daniel",
+          "voice_liam"
+        ],
+        "title": "Voice",
+        "name": "voice_id",
+        "type": "string",
+        "description": "Voice to use for the narration.",
+        "default": "voice_daniel"
+      }
     },
-    "voice_id": {
-      "enum": [
-        "voice_daniel",
-        "voice_liam"
-      ],
-      "title": "Voice",
-      "name": "voice_id",
-      "type": "string",
-      "description": "Voice to use for the narration.",
-      "default": "voice_daniel"
-    }
+    "required": [
+      "prompt"
+    ],
+    "hasPrompt": true,
+    "promptRequired": true,
+    "provider": "elevenlabs",
+    "provider_name": "ElevenLabs",
+    "example_url": "https://cdn.muapi.ai/assets/554c75b4-8ec7-43ff-ab94-3f0b6f3f235e.avif",
+    "image_url": "https://cdn.muapi.ai/assets/554c75b4-8ec7-43ff-ab94-3f0b6f3f235e.avif"
   },
-  "required": [
-    "prompt"
-  ],
-  "hasPrompt": true,
-  "promptRequired": true,
-  "provider": "elevenlabs",
-  "provider_name": "ElevenLabs",
-  "example_url": "https://cdn.muapi.ai/assets/3d05bfb2-745e-4827-a9c7-0d6a1832e634.avif",
-  "image_url": "https://cdn.muapi.ai/assets/3d05bfb2-745e-4827-a9c7-0d6a1832e634.avif"
-}
-,
   {
     "id": "audio-passthrough",
     "name": "Text to Audio",

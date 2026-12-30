@@ -1,4 +1,5 @@
 import { getModelById, getVideoModelById, getI2IModelById, getI2VModelById, getV2VModelById, getRecastModelById, getLipSyncModelById, getAudioModelById, getMotionControlModelById } from './models.js';
+import { buildLipSyncPayload } from './utils/lipSyncParams.js';
 import {
     buildVideoToolPayload,
     serializeVideoToolOptions,
@@ -72,8 +73,27 @@ async function submitAndPoll(endpoint, payload, key, onRequestId, maxAttempts = 
     });
     if (!response.ok) {
         const errText = await response.text();
-        notifyAuthRequired(response.status, errText);
-        throw new Error(`API Request Failed: ${response.status} ${response.statusText} - ${errText.slice(0, 100)}`);
+        let detail = errText;
+        try {
+            const body = JSON.parse(errText);
+            if (Array.isArray(body.detail)) {
+                detail = body.detail.map((item) => {
+                    const path = Array.isArray(item.loc) ? item.loc.slice(1).join('.') : '';
+                    const message = item.msg || item.message || JSON.stringify(item);
+                    return path ? `${path}: ${message}` : message;
+                }).join('; ');
+            } else if (typeof body.detail === 'string') {
+                detail = body.detail;
+            } else if (body.detail && typeof body.detail === 'object') {
+                detail = body.detail.message || body.detail.error || JSON.stringify(body.detail);
+            } else {
+                detail = body.message || body.error || errText;
+            }
+        } catch {
+            // Keep plain-text upstream errors readable as-is.
+        }
+        notifyAuthRequired(response.status, detail);
+        throw new Error(`API Request Failed: ${response.status} ${response.statusText} - ${detail}`);
     }
     const submitData = await response.json();
     const requestId = submitData.request_id || submitData.id;
@@ -228,11 +248,9 @@ export async function processV2V(apiKey, params) {
     if (modelInfo?.hasPrompt && params.prompt) {
         payload.prompt = params.prompt;
     }
-    if (getGroupedVideoConfiguration(modelInfo?.id)) {
-        for (const field of ['duration', 'aspect_ratio', 'resolution', 'quality']) {
-            if (modelInfo.inputs?.[field] && params[field] !== undefined) {
-                payload[field] = params[field];
-            }
+    for (const field of ['duration', 'aspect_ratio', 'resolution', 'quality']) {
+        if (modelInfo?.inputs?.[field] && params[field] !== undefined) {
+            payload[field] = params[field];
         }
     }
     payload = includeRequiredArrayDefaults(modelInfo, payload);
@@ -290,11 +308,24 @@ export async function processRecast(apiKey, params) {
     if (modelInfo?.hasPrompt && params.prompt) {
         payload.prompt = params.prompt;
     }
-    if (params.aspect_ratio) {
+    if (modelInfo?.inputs?.aspect_ratio && params.aspect_ratio) {
+        payload.aspect_ratio = params.aspect_ratio;
+    } else if (!modelInfo && params.aspect_ratio) {
         payload.aspect_ratio = params.aspect_ratio;
     }
-    if (params.character_orientation) {
+    if (modelInfo?.inputs?.character_orientation && params.character_orientation) {
         payload.character_orientation = params.character_orientation;
+    } else if (!modelInfo && params.character_orientation) {
+        payload.character_orientation = params.character_orientation;
+    }
+    if (modelInfo?.inputs?.keep_original_sound && typeof params.keep_original_sound === 'boolean') {
+        payload.keep_original_sound = params.keep_original_sound;
+    }
+    if (modelInfo?.inputs?.mode && params.mode) {
+        payload.mode = params.mode;
+    }
+    if (modelInfo?.inputs?.resolution && params.resolution) {
+        payload.resolution = params.resolution;
     }
     return submitAndPoll(endpoint, payload, apiKey, params.onRequestId, 900);
 }
@@ -349,13 +380,7 @@ export async function processMotionControl(apiKey, params) {
 export async function processLipSync(apiKey, params) {
     const modelInfo = getLipSyncModelById(params.model);
     const endpoint = modelInfo?.endpoint || params.model;
-    const payload = {};
-    if (params.audio_url) payload.audio_url = params.audio_url;
-    if (params.image_url) payload.image_url = params.image_url;
-    if (params.video_url) payload.video_url = params.video_url;
-    if (modelInfo?.hasPrompt) payload.prompt = params.prompt || '';
-    if (params.resolution) payload.resolution = params.resolution;
-    if (params.seed !== undefined && params.seed !== -1) payload.seed = params.seed;
+    const payload = buildLipSyncPayload(modelInfo, params);
     return submitAndPoll(endpoint, payload, apiKey, params.onRequestId, 900);
 }
 
@@ -366,9 +391,14 @@ export async function generateAudio(apiKey, params) {
     const payload = {};
     const skipKeys = ['_modelId', 'onRequestId'];
     for (const key in params) {
-        if (!skipKeys.includes(key) && params[key] !== undefined && params[key] !== null) {
-            payload[key] = params[key];
+        const value = params[key];
+        if (skipKeys.includes(key) || value === undefined || value === null || value === '') {
+            continue;
         }
+        if (Array.isArray(value) && value.length === 0) {
+            continue;
+        }
+        payload[key] = value;
     }
     return submitAndPoll(endpoint, payload, apiKey, params.onRequestId, 900);
 }
@@ -1013,6 +1043,17 @@ export async function runMotionGraphics(apiKey, params) {
         aspect_ratio: params.aspect_ratio || "16:9",
         duration_seconds: params.duration_seconds || 6,
     };
+    if (params.category && params.category !== "auto") {
+        payload.category = params.category;
+    } else if (params.category === "auto") {
+        payload.category = "auto";
+    }
+    if (Array.isArray(params.images_list) && params.images_list.length > 0) {
+        payload.images_list = params.images_list.slice(0, 6);
+    }
+    if (Array.isArray(params.video_files) && params.video_files.length > 0) {
+        payload.video_files = params.video_files.slice(0, 2);
+    }
     return submitAndPoll("motion-graphics", payload, apiKey, params.onRequestId, 900);
 }
 
