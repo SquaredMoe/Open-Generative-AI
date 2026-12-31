@@ -11,6 +11,17 @@ import { getModelMediaCapabilities, mapReferenceParams } from './modelCapabiliti
 import { buildSupplementalInputPayload } from './modelParameters.js';
 import { getGroupedVideoConfiguration } from './groupedVideoModels.js';
 import { QUOTE_KEY } from './costEstimate.js';
+import {
+    DEFAULT_MIXED_MEDIA_ANCHOR_MODEL,
+    buildMixedMediaFrameEditPayload,
+    buildMixedMediaVideoPayload,
+    getMixedMediaVideoModel,
+} from './utils/mixedMediaConfig.js';
+import {
+    buildStyleGenerationPayload,
+    getStyleModelById,
+    validateStyleInputs,
+} from './utils/stylesConfig.js';
 
 // In an http(s) browser we route through the host app's proxy (Next.js routes
 // under /api/* re-issue the call server-side) so api.muapi.ai CORS is bypassed.
@@ -328,6 +339,68 @@ export async function processRecast(apiKey, params) {
         payload.resolution = params.resolution;
     }
     return submitAndPoll(endpoint, payload, apiKey, params.onRequestId, 900);
+}
+
+export async function processMixedMedia(apiKey, params = {}) {
+    const model = getMixedMediaVideoModel(params.model);
+    let styledFrameUrl = params.styledFrameUrl || null;
+
+    const shouldAnchorFirstFrame =
+        model.supportsImagesList &&
+        (model.requiresImagesList || params.restyleFirstFrame !== false);
+
+    if (shouldAnchorFirstFrame && !styledFrameUrl) {
+        let firstFrameUrl = params.firstFrameUrl || null;
+        if (!firstFrameUrl && params.firstFrameFile) {
+            params.onStageChange?.('uploading_frame');
+            firstFrameUrl = await uploadFile(apiKey, params.firstFrameFile);
+        }
+
+        if (firstFrameUrl) {
+            params.onStageChange?.('styling_frame');
+            const frameEditPayload = buildMixedMediaFrameEditPayload({
+                anchorModelId: params.anchorModelId || DEFAULT_MIXED_MEDIA_ANCHOR_MODEL,
+                firstFrameUrl,
+                lookId: params.lookId,
+                details: params.details,
+                negativePrompt: params.negativePrompt,
+                aspectRatio: params.aspectRatio,
+            });
+            const frameResult = await generateI2I(apiKey, frameEditPayload);
+            styledFrameUrl = frameResult?.url || frameResult?.outputs?.[0] || null;
+            if (styledFrameUrl) {
+                params.onFrameStyled?.(styledFrameUrl);
+            }
+        } else if (model.requiresImagesList) {
+            throw new Error('This model requires a reference frame image. Please upload a local video clip or enable Frame-0 style lock.');
+        }
+    }
+
+    params.onStageChange?.('rendering_video');
+    const videoPayload = buildMixedMediaVideoPayload({
+        modelId: model.id,
+        videoUrl: params.videoUrl || params.video_url,
+        lookId: params.lookId,
+        details: params.details,
+        negativePrompt: params.negativePrompt,
+        styledFrameUrl,
+        resolution: params.resolution,
+        aspectRatio: params.aspectRatio,
+        generateAudio: params.generateAudio,
+        keepOriginalSound: params.keepOriginalSound,
+        highBitrate: params.highBitrate,
+        seed: params.seed,
+    });
+    const modelInfo = getV2VModelById(model.id);
+    const endpoint = modelInfo?.endpoint || model.id;
+    const { model: _unusedModelId, ...requestBody } = videoPayload;
+    const videoResult = await submitAndPoll(endpoint, requestBody, apiKey, params.onRequestId, 900);
+    return {
+        ...videoResult,
+        styledFrameUrl,
+        model: model.id,
+        lookId: params.lookId,
+    };
 }
 
 export async function processMotionControl(apiKey, params) {
@@ -1090,4 +1163,21 @@ export async function expandImage(apiKey, { image_url, onRequestId }) {
     const endpoint = "ai-image-extension";
     const payload = { image_url };
     return submitAndPoll(endpoint, payload, apiKey, onRequestId, 90);
+}
+
+export async function generateImageStyle(apiKey, params = {}) {
+    const validation = validateStyleInputs({ prompt: params.prompt });
+    if (!validation.valid) {
+        throw new Error('Prompt is required.');
+    }
+    const { model: resolvedModelId, endpoint: resolvedEndpoint, ...payload } =
+        buildStyleGenerationPayload(params);
+    const modelInfo = getModelById(resolvedModelId) || getStyleModelById(resolvedModelId);
+    const endpoint = resolvedEndpoint || modelInfo?.endpoint || resolvedModelId;
+    const result = await submitAndPoll(endpoint, payload, apiKey, params.onRequestId, 90);
+    return {
+        ...result,
+        styledPrompt: payload.prompt,
+        modelId: resolvedModelId,
+    };
 }

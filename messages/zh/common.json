@@ -1,6 +1,7 @@
 {
   "tabs": {
     "image": "图像工作室",
+    "styles": "风格",
     "image-effects": "图像特效",
     "layers": "图层工作室",
     "video": "视频工作室",
@@ -17,7 +18,8 @@
     "design-agent": "设计智能体",
     "apps": "探索应用",
     "ai-influencer": "AI 网红工作室",
-    "effects": "AI 特效"
+    "effects": "AI 特效",
+    "mixed-media": "混合媒介"
   },
   "categories": {
     "images": "图像",
@@ -82,6 +84,9 @@
     "effectGroupCount": "{count} 个特效",
     "effectsShowMore": "展开更多",
     "effectsShowLess": "收起",
+    "mixedMediaTitle": "混合媒介",
+    "mixedMediaSubtitle": "同一场景，呈现为 16 种视觉风格。",
+    "mixedMediaCount": "{count} 种风格",
     "effectGroupTitles": {
       "ai-video-effects": "AI 视频特效",
       "motion-controls": "镜头运动",
@@ -168,6 +173,7 @@
       },
       "items": {
         "image": { "title": "图像工作室", "description": "文生图、参考图生图与风格控制" },
+        "styles": { "title": "风格", "description": "9 款 Krea 2 LoRA 艺术风格与图像重绘" },
         "layers": { "title": "图层工作室", "description": "图像分层拆解、重绘与合成" },
         "cinema": { "title": "影院工作室", "description": "专业机身、镜头焦段与电影级布光" },
         "ai-influencer": { "title": "AI 网红工作室", "description": "打造风格统一的数字人物与造型" },
@@ -184,6 +190,7 @@
         "effect-polaroid": { "title": "毛毡 3D 拍立得", "description": "温暖立体羊毛毡微缩相框" },
         "video": { "title": "视频工作室", "description": "文生视频、图生视频与视频重绘" },
         "effects": { "title": "AI 特效", "description": "160+ 动态预设、运镜与视觉特效" },
+        "mixed-media": { "title": "混合媒介", "description": "将任意视频片段重绘为 16 种视觉风格" },
         "lipsync": { "title": "唇形同步", "description": "数字人口型同步与语音驱动视频" },
         "clipping": { "title": "AI 剪辑", "description": "从长视频自动提取高光短视频" },
         "motion-control": { "title": "动作控制", "description": "用参考舞蹈与动作驱动人物形象" },

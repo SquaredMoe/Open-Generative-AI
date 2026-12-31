@@ -8,8 +8,8 @@
 **Community:** Join [Discord](https://discord.com/invite/zpnuBRXhKg) for discussions and support
 
 
-<p align="center"><a href="https://youtu.be/QMpau_yHJ7o"><img src="https://i.ytimg.com/vi/QMpau_yHJ7o/maxresdefault.jpg" width="720"></a></p>
-<p align="center"><a href="https://youtu.be/QMpau_yHJ7o"><b>▶ Watch: How To Run Magi 2.5 API Guide: Uncensored, Spicy, 10x Cheaper Alternative to Seedance 2.6 </b></a></p>
+<p align="center"><a href="https://youtu.be/BCTD3FlYwDU"><img src="https://i.ytimg.com/vi/BCTD3FlYwDU/maxresdefault.jpg" width="720"></a></p>
+<p align="center"><a href="https://youtu.be/BCTD3FlYwDU"><b>▶ Watch: How To Run Magi 2 Uncensored (Spicy) API: Unrestriced, Free, No Limits </b></a></p>
 
 <p align="center">
   <a href="https://github.com/Anil-matcha/awesome-generative-ai-apps">
